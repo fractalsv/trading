@@ -127,11 +127,8 @@
 
   <!-- 5 · NOTICIAS -->
   <section>
-    <div class="sec-title">5 · Noticias · geopolítica · cripto</div>
-    <div class="panel"><div class="ph" id="news">
-      Pendiente: se alimenta con el monitoreo cron (RSS + Google News). Aquí irán titulares
-      con impacto, citados y ordenados por relevancia.
-    </div></div>
+    <div class="sec-title">5 · Noticias · eventos clave (cada 15 min)</div>
+    <div class="panel"><div class="ph" id="news">cargando noticias…</div></div>
   </section>
 
   <footer>trading · central de información · datos en vivo (Binance / CoinGecko / alternative.me) · precios cada 10s</footer>
@@ -240,11 +237,28 @@
     el.innerHTML='GANANCIA <span class="'+cls+'">'+sign+'$'+Math.abs(profit).toFixed(2)+'</span> <span class="'+cls+'">('+sign+Math.abs(pct).toFixed(1)+'%)</span>';
   }
 
+  // 5 · noticias (del monitor cron)
+  async function loadNews(){
+    const el=$('#news');
+    try{
+      const r=await fetch('news.json?ts='+Date.now());
+      const d=await r.json();
+      const items=d.items||[];
+      if(!items.length){ el.innerHTML='<div class="ph">sin noticias todavía</div>'; return; }
+      let html='<div class="act-monitor">📰 '+items.length+' titulares · <span class="up">'+d.alerts+' eventos clave</span> · '+ (d.updated||'').slice(0,16).replace('T',' ')+'</div>';
+      html+='<ul class="act-events">';
+      items.slice(0,12).forEach(x=>{ html+='<li><span class="act-time">'+x.query+'</span>'+x.title+'</li>'; });
+      html+='</ul>';
+      el.innerHTML=html;
+    }catch(e){ el.innerHTML='<div class="ph">error cargando noticias: '+e.message+'</div>'; }
+  }
+
   // Refresh por fuente (cada dato a su velocidad: lo que cambia rápido, rápido; lo que no, lento)
   loadPrices();  setInterval(loadPrices, 10000);   // precios Binance: cada 10s
   loadGlobal();  setInterval(loadGlobal, 60000);   // mercado global CoinGecko: cada 60s (tiene límite)
   loadFG();      setInterval(loadFG, 600000);      // Fear & Greed: cada 10 min (cambia muy lento)
   loadActivity(); setInterval(loadActivity, 300000); // actividad: cada 5 min
+  loadNews(); setInterval(loadNews, 900000);        // noticias: cada 15 min
 </script>
 </body>
 </html>
