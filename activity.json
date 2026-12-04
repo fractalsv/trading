@@ -1,22 +1,25 @@
 {
-  "lastUpdated": "2026-12-04T04:15:00Z",
+  "lastUpdated": "2026-12-04T20:30:00Z",
   "position": {
     "asset": "BTC",
-    "qty": 0.00028308,
-    "entryPrice": 51080,
-    "stopLoss": 48500,
-    "takeProfit": 56000,
-    "status": "ABIERTA (holding)"
+    "qty": 0.00027281,
+    "entryPrice": 48340,
+    "stopLoss": 15000,
+    "takeProfit": 200000,
+    "status": "ABIERTA (hold)"
   },
   "monitor": {
     "active": true,
     "frequency": "15 min",
-    "lastPrice": 50495
+    "lastPrice": 48400
   },
   "events": [
     { "time": "2026-12-04T03:21:00Z", "type": "trade", "text": "Compra: 0.00028308 BTC por $14.46 USD (~$51,080/BTC)" },
     { "time": "2026-12-04T03:30:00Z", "type": "security", "text": "Verifiqué API key: spot activado, retiros desactivados, IP restringida" },
     { "time": "2026-12-04T04:00:00Z", "type": "plan", "text": "Plan definido: stop-loss $48,500 · take-profit $56,000" },
-    { "time": "2026-12-04T04:11:00Z", "type": "system", "text": "Monitor automático activado (revisa BTC cada 15 min)" }
+    { "time": "2026-12-04T04:11:00Z", "type": "system", "text": "Monitor automático activado (revisa BTC cada 15 min)" },
+    { "time": "2026-12-04T20:15:00Z", "type": "trade", "text": "STOP-LOSS: vendí 0.00028 BTC a $48,478 (cayó bajo $48,500)" },
+    { "time": "2026-12-04T20:25:00Z", "type": "trade", "text": "Recompra: 0.00027 BTC a ~$48,340 (reingreso a BTC)" },
+    { "time": "2026-12-04T20:30:00Z", "type": "plan", "text": "Nuevo plan: stop-loss $15,000 · hold (solo vendo si cae a $15k)" }
   ]
 }

@@ -25,6 +25,7 @@ usando a Neko-chan (Hermes) como copiloto (no autopiloto).
 - **CCXT MCP** — `npx -y ccxt-mcp` · 32 tools · solo-lectura (sin cuentas configuradas).
 - **CoinGecko** — `https://mcp.api.coingecko.com/mcp` · 2 tools (execute + search_docs).
 - **Playwright 1.65.2** instalado global + Chromium Headless Shell 159.0 (para renderizar diagramas/imágenes).
+- **Dashboard publicado** — https://fractalsv.github.io/trading/ (GitHub Pages, repo `fractalsv/trading`). Datos en vivo: Binance (precios) + CoinGecko (mercado global) + alternative.me (Fear & Greed). Fuente local: `C:\trading\index.html`.
 
 ## Herramientas / MCPs planificados
 | Necesidad | Herramienta | Costo | Estado |
