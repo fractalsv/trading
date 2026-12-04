@@ -53,7 +53,7 @@ async function main() {
   }
 
   let action = null;
-  if (p <= STOP_LOSS) action = 'STOP-LOSS';
+  if (p < STOP_LOSS) action = 'STOP-LOSS';       // vende SOLO si baja DE $15k (no en $15k)
   else if (p >= TAKE_PROFIT) action = 'TAKE-PROFIT';
   if (!action) return; // dentro del rango, mantener
 
