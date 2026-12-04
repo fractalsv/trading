@@ -23,6 +23,8 @@
   header h1{font-size:18px; letter-spacing:1px; font-weight:700;}
   header h1 span{color:var(--accent);}
   #clock{color:var(--dim); font-size:12px; text-align:right; line-height:1.5;}
+  .head-right{display:flex; flex-direction:column; align-items:flex-end; gap:4px;}
+  .pnl-head{font-size:14px; font-weight:700; letter-spacing:0.5px;}
   .grid{display:grid; gap:12px; grid-template-columns:repeat(auto-fill,minmax(150px,1fr));}
   .card{
     background:var(--panel); border:1px solid var(--line); padding:12px;
@@ -70,7 +72,10 @@
 <body>
   <header>
     <h1>TRADING <span>·</span> CENTRAL DE INFORMACIÓN</h1>
-    <div id="clock">—</div>
+    <div class="head-right">
+      <div id="pnl" class="pnl-head">GANANCIA —</div>
+      <div id="clock">—</div>
+    </div>
   </header>
 
   <!-- 0 · ACTIVIDAD DEL AGENTE -->
@@ -129,10 +134,11 @@
     </div></div>
   </section>
 
-  <footer>trading · central de información · datos en vivo (Binance / CoinGecko / alternative.me) · actualiza cada 60s</footer>
+  <footer>trading · central de información · datos en vivo (Binance / CoinGecko / alternative.me) · precios cada 10s</footer>
 
 <script>
   const $ = s => document.querySelector(s);
+  let btcPrice = null, gPos = null;
   const fmtUSD = n => { n=Number(n); if(!isFinite(n)) return '—';
     if(n>=1e12) return '$'+(n/1e12).toFixed(2)+'T';
     if(n>=1e9) return '$'+(n/1e9).toFixed(2)+'B';
@@ -155,6 +161,8 @@
     try{
       const url='https://api.binance.com/api/v3/ticker/24hr?symbols='+encodeURIComponent(JSON.stringify(COINS));
       const r=await fetch(url); const d=await r.json();
+      const b=d.find(x=>x.symbol==='BTCUSDT'); if(b){ btcPrice=Number(b.lastPrice); }
+      updatePnl();
       el.innerHTML = d.map(x=>{
         const chg=Number(x.priceChangePercent);
         const cls=chg>=0?'up':'down';
@@ -201,6 +209,7 @@
     try{
       const r=await fetch('activity.json?ts='+Date.now());
       const d=await r.json();
+      gPos=d.position||null; updatePnl();
       const pos=d.position||{};
       let html='<div class="act-pos">';
       html+='<span class="act-badge">'+pos.status+'</span>';
@@ -218,6 +227,17 @@
       html+='<div class="act-updated">Última actualización: '+d.lastUpdated+'</div>';
       el.innerHTML=html;
     }catch(e){ el.innerHTML='<div class="ph">error cargando registro: '+e.message+'</div>'; }
+  }
+
+  // ganancia en vivo (PnL)
+  function updatePnl(){
+    const el=$('#pnl');
+    if(!btcPrice || !gPos || !gPos.qty){ el.innerHTML='GANANCIA —'; return; }
+    const qty=Number(gPos.qty), entry=Number(gPos.entryPrice);
+    const cost=qty*entry, val=qty*btcPrice;
+    const profit=val-cost, pct=cost?(profit/cost)*100:0;
+    const cls=profit>=0?'up':'down', sign=profit>=0?'+':'-';
+    el.innerHTML='GANANCIA <span class="'+cls+'">'+sign+'$'+Math.abs(profit).toFixed(2)+'</span> <span class="'+cls+'">('+sign+Math.abs(pct).toFixed(1)+'%)</span>';
   }
 
   // Refresh por fuente (cada dato a su velocidad: lo que cambia rápido, rápido; lo que no, lento)
