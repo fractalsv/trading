@@ -1,0 +1,22 @@
+{
+  "lastUpdated": "2026-12-04T04:15:00Z",
+  "position": {
+    "asset": "BTC",
+    "qty": 0.00028308,
+    "entryPrice": 51080,
+    "stopLoss": 48500,
+    "takeProfit": 56000,
+    "status": "ABIERTA (holding)"
+  },
+  "monitor": {
+    "active": true,
+    "frequency": "15 min",
+    "lastPrice": 50495
+  },
+  "events": [
+    { "time": "2026-12-04T03:21:00Z", "type": "trade", "text": "Compra: 0.00028308 BTC por $14.46 USD (~$51,080/BTC)" },
+    { "time": "2026-12-04T03:30:00Z", "type": "security", "text": "Verifiqué API key: spot activado, retiros desactivados, IP restringida" },
+    { "time": "2026-12-04T04:00:00Z", "type": "plan", "text": "Plan definido: stop-loss $48,500 · take-profit $56,000" },
+    { "time": "2026-12-04T04:11:00Z", "type": "system", "text": "Monitor automático activado (revisa BTC cada 15 min)" }
+  ]
+}

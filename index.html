@@ -53,6 +53,15 @@
   .stat .v{font-size:18px; font-weight:700; margin-top:4px;}
   /* placeholder */
   .ph{color:var(--faint); font-size:11px; line-height:1.6; font-style:italic;}
+  /* actividad del agente */
+  .act-pos{display:flex; align-items:center; gap:8px; flex-wrap:wrap; font-size:12px; margin-bottom:8px;}
+  .act-badge{background:var(--accent); color:#000; font-size:10px; padding:2px 6px; font-weight:700; letter-spacing:1px;}
+  .act-monitor{font-size:11px; color:var(--dim); margin-bottom:10px;}
+  .act-events{list-style:none;}
+  .act-events li{font-size:11px; line-height:1.7; border-left:2px solid var(--line); padding-left:10px; margin-bottom:8px;}
+  .act-time{color:var(--faint); font-size:10px; margin-right:6px;}
+  .act-type{color:var(--accent); font-size:10px; text-transform:uppercase; letter-spacing:1px; margin-right:6px;}
+  .act-updated{font-size:9px; color:var(--faint); margin-top:8px; border-top:1px solid var(--line); padding-top:6px;}
   footer{color:var(--faint); font-size:10px; margin-top:20px; border-top:1px solid var(--line); padding-top:10px;}
   .blink{animation:blink 1.2s infinite;}
   @keyframes blink{50%{opacity:.35;}}
@@ -63,6 +72,12 @@
     <h1>TRADING <span>·</span> CENTRAL DE INFORMACIÓN</h1>
     <div id="clock">—</div>
   </header>
+
+  <!-- 0 · ACTIVIDAD DEL AGENTE -->
+  <section>
+    <div class="sec-title">0 · Registro de actividad (agente)</div>
+    <div class="panel" id="activity"><div class="ph">cargando registro…</div></div>
+  </section>
 
   <!-- 1 · MERCADO CRIPTO -->
   <section>
@@ -180,8 +195,34 @@
     }catch(e){ $('#capTotal').textContent='—'; }
   }
 
+  // 0 · actividad del agente
+  async function loadActivity(){
+    const el=$('#activity');
+    try{
+      const r=await fetch('activity.json?ts='+Date.now());
+      const d=await r.json();
+      const pos=d.position||{};
+      let html='<div class="act-pos">';
+      html+='<span class="act-badge">'+pos.status+'</span>';
+      html+='<b>'+pos.qty+' '+pos.asset+'</b> · entrada $'+pos.entryPrice;
+      html+=' · <span class="down">stop $'+pos.stopLoss+'</span>';
+      html+=' · <span class="up">objetivo $'+pos.takeProfit+'</span></div>';
+      const m=d.monitor||{};
+      html+='<div class="act-monitor">🤖 Monitor '+(m.active?'<span class="up">ACTIVO</span> (cada '+m.frequency+')':'<span class="down">INACTIVO</span>')+(m.lastPrice?' · último precio $'+m.lastPrice:'')+'</div>';
+      html+='<ul class="act-events">';
+      (d.events||[]).slice().reverse().forEach(e=>{
+        const t=(e.time||'').slice(0,16).replace('T',' ');
+        html+='<li><span class="act-time">'+t+'</span><span class="act-type">['+e.type+']</span>'+e.text+'</li>';
+      });
+      html+='</ul>';
+      html+='<div class="act-updated">Última actualización: '+d.lastUpdated+'</div>';
+      el.innerHTML=html;
+    }catch(e){ el.innerHTML='<div class="ph">error cargando registro: '+e.message+'</div>'; }
+  }
+
   async function refresh(){ await Promise.all([loadPrices(), loadFG(), loadGlobal()]); }
   refresh(); setInterval(refresh, 60000);
+  loadActivity(); setInterval(loadActivity, 300000);
 </script>
 </body>
 </html>
