@@ -1,0 +1,7 @@
+# Archivos locales / personales que NO se publican en GitHub Pages
+journal/
+config/
+
+# Ruido
+.DS_Store
+Thumbs.db
