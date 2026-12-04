@@ -220,9 +220,11 @@
     }catch(e){ el.innerHTML='<div class="ph">error cargando registro: '+e.message+'</div>'; }
   }
 
-  async function refresh(){ await Promise.all([loadPrices(), loadFG(), loadGlobal()]); }
-  refresh(); setInterval(refresh, 60000);
-  loadActivity(); setInterval(loadActivity, 300000);
+  // Refresh por fuente (cada dato a su velocidad: lo que cambia rápido, rápido; lo que no, lento)
+  loadPrices();  setInterval(loadPrices, 10000);   // precios Binance: cada 10s
+  loadGlobal();  setInterval(loadGlobal, 60000);   // mercado global CoinGecko: cada 60s (tiene límite)
+  loadFG();      setInterval(loadFG, 600000);      // Fear & Greed: cada 10 min (cambia muy lento)
+  loadActivity(); setInterval(loadActivity, 300000); // actividad: cada 5 min
 </script>
 </body>
 </html>
