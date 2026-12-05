@@ -25,6 +25,7 @@
   #clock{color:var(--dim); font-size:12px; text-align:right; line-height:1.5;}
   .head-right{display:flex; flex-direction:column; align-items:flex-end; gap:4px;}
   .pnl-head{font-size:14px; font-weight:700; letter-spacing:0.5px;}
+  .balance-head{font-size:12px; color:var(--dim); font-weight:600;}
   .grid{display:grid; gap:12px; grid-template-columns:repeat(auto-fill,minmax(150px,1fr));}
   .card{
     background:var(--panel); border:1px solid var(--line); padding:12px;
@@ -74,6 +75,7 @@
     <h1>TRADING <span>·</span> CENTRAL DE INFORMACIÓN</h1>
     <div class="head-right">
       <div id="pnl" class="pnl-head">GANANCIA —</div>
+      <div id="balance" class="balance-head">SALDO —</div>
       <div id="clock">—</div>
     </div>
   </header>
@@ -237,6 +239,15 @@
     el.innerHTML='GANANCIA <span class="'+cls+'">'+sign+'$'+Math.abs(profit).toFixed(2)+'</span> <span class="'+cls+'">('+sign+Math.abs(pct).toFixed(1)+'%)</span>';
   }
 
+  // saldo de la cuenta (balance.json del monitor)
+  async function loadBalance(){
+    try{
+      const r=await fetch('balance.json?ts='+Date.now());
+      const d=await r.json();
+      $('#balance').innerHTML='SALDO <b style="color:var(--txt)">$'+d.total.toFixed(2)+'</b> <span style="color:var(--faint)">('+d.btc.toFixed(8)+' BTC + $'+d.usdt.toFixed(2)+')</span>';
+    }catch(e){ $('#balance').innerHTML='SALDO —'; }
+  }
+
   // 5 · noticias (del monitor cron)
   async function loadNews(){
     const el=$('#news');
@@ -259,6 +270,7 @@
   loadFG();      setInterval(loadFG, 600000);      // Fear & Greed: cada 10 min (cambia muy lento)
   loadActivity(); setInterval(loadActivity, 300000); // actividad: cada 5 min
   loadNews(); setInterval(loadNews, 900000);        // noticias: cada 15 min
+  loadBalance(); setInterval(loadBalance, 900000);  // saldo: cada 15 min
 </script>
 </body>
 </html>

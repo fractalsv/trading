@@ -43,6 +43,16 @@ async function main() {
   const qty = parseFloat(btc ? btc.free : 0);
   const q = Math.floor(qty * 100000) / 100000; // 5 decimales (stepSize BTCUSDT)
 
+  // saldo total de la cuenta para el dashboard (balance.json)
+  try {
+    const usdtFree = parseFloat((acc.balances.find(b => b.asset === 'USDT') || {}).free || 0);
+    const btcValue = qty * p;
+    fs.writeFileSync('C:/trading/balance.json', JSON.stringify({
+      updated: new Date().toISOString(), btc: qty, btcPrice: p,
+      btcValue: btcValue, usdt: usdtFree, total: btcValue + usdtFree
+    }, null, 2));
+  } catch(e) {}
+
   log(`BTC $${p} | tengo ${q} BTC | rango [${STOP_LOSS}, ${TAKE_PROFIT}]`);
   if (VERBOSE) console.log(`[monitor] BTC $${p} | tengo ${q} BTC | rango [${STOP_LOSS}, ${TAKE_PROFIT}]`);
 
