@@ -123,11 +123,21 @@ function main() {
     }
     try { fs.writeFileSync(STATE_FILE, JSON.stringify(seen, null, 2)); } catch (_) {}
 
+    // balanced "latest": most recent ~4 per source (avoids one feed dominating the view)
+    const bySource = {};
+    for (const x of all) { (bySource[x.source] = bySource[x.source] || []).push(x); }
+    const latest = [];
+    for (const src of Object.keys(bySource)) {
+      for (const x of bySource[src].slice(0, 4)) {
+        latest.push({ source: x.source, cat: x.cat, title: x.title, link: x.link, date: x.date });
+      }
+    }
+
     const out = {
       updated: nowIso(),
       feeds: { ok: fetched, failed },
       alerts,
-      latest: all.slice(0, 30).map((x) => ({ source: x.source, cat: x.cat, title: x.title, link: x.link, date: x.date })),
+      latest,
     };
     try { fs.writeFileSync(OUT_FILE, JSON.stringify(out, null, 2)); } catch (_) {}
 
