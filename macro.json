@@ -1,0 +1,41 @@
+{
+  "updated": "2026-12-05T23:46:05.605Z",
+  "series": [
+    {
+      "label": "Inflación (CPI)",
+      "value": "337.476",
+      "date": "2026-10-01",
+      "unit": "índice",
+      "kind": "cpi",
+      "yoy": 3.72
+    },
+    {
+      "label": "Tasa de la Fed",
+      "value": "3.89",
+      "date": "2026-12-03",
+      "unit": "%",
+      "kind": "pct"
+    },
+    {
+      "label": "Crudo WTI",
+      "value": "86.72",
+      "date": "2026-12-01",
+      "unit": "$/barril",
+      "kind": "usd"
+    },
+    {
+      "label": "Crudo Brent",
+      "value": "98.28",
+      "date": "2026-12-01",
+      "unit": "$/barril",
+      "kind": "usd"
+    },
+    {
+      "label": "PIB (EE.UU.)",
+      "value": "33056.203",
+      "date": "2026-07-01",
+      "unit": "miles de millones $",
+      "kind": "big"
+    }
+  ]
+}
