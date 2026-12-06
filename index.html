@@ -58,6 +58,8 @@
   .chart-panel{margin-bottom:12px;}
   .chart-head{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;}
   .chart-head span{font-size:12px; color:var(--dim); font-weight:600;}
+  .chart-left{display:flex; flex-direction:column; gap:2px;}
+  .big-price{font-size:38px; font-weight:700; letter-spacing:-1.5px; line-height:1;}
   .chart-tf{display:flex; gap:4px;}
   .chart-tf button{background:transparent; border:1px solid var(--line); color:var(--dim); font-family:inherit; font-size:10px; padding:4px 10px; cursor:pointer; letter-spacing:1px;}
   .chart-tf button.on{background:var(--accent); color:#000; border-color:var(--accent); font-weight:700;}
@@ -88,18 +90,15 @@
     </div>
   </header>
 
-  <!-- 0 · ACTIVIDAD DEL AGENTE -->
-  <section>
-    <div class="sec-title">0 · Registro de actividad (agente)</div>
-    <div class="panel" id="activity"><div class="ph">cargando registro…</div></div>
-  </section>
-
-  <!-- 1 · MERCADO CRIPTO -->
+  <!-- 1 · MERCADO CRIPTO (gráfico + precio) -->
   <section>
     <div class="sec-title">1 · Mercado cripto · Binance (en vivo)</div>
     <div class="panel chart-panel">
       <div class="chart-head">
-        <span id="chartTitle">BTC/USDT · 7 días</span>
+        <div class="chart-left">
+          <div class="big-price" id="bigPrice">—</div>
+          <span id="chartTitle">BTC/USDT · 7 días</span>
+        </div>
         <div class="chart-tf">
           <button data-tf="24H">24H</button>
           <button data-tf="7D" class="on">7D</button>
@@ -111,9 +110,15 @@
     <div class="grid" id="market">cargando…</div>
   </section>
 
-  <!-- 2 · SENTIMIENTO -->
+  <!-- 2 · ACTIVIDAD DEL AGENTE -->
   <section>
-    <div class="sec-title">2 · Sentimiento</div>
+    <div class="sec-title">2 · Registro de actividad (agente)</div>
+    <div class="panel" id="activity"><div class="ph">cargando registro…</div></div>
+  </section>
+
+  <!-- 3 · SENTIMIENTO -->
+  <section>
+    <div class="sec-title">3 · Sentimiento</div>
     <div class="panel">
       <div class="fg-wrap">
         <div>
@@ -123,17 +128,6 @@
         <div class="gauge"><div class="fill" id="fgFill" style="width:0%"></div></div>
         <div class="fg-label" id="fgLabel">—</div>
       </div>
-    </div>
-  </section>
-
-  <!-- 3 · MERCADO GLOBAL -->
-  <section>
-    <div class="sec-title">3 · Mercado global · CoinGecko</div>
-    <div class="stats">
-      <div class="stat"><div class="k">Dominancia BTC</div><div class="v" id="domBtc">—</div></div>
-      <div class="stat"><div class="k">Dominancia ETH</div><div class="v" id="domEth">—</div></div>
-      <div class="stat"><div class="k">Cap. total mercado</div><div class="v" id="capTotal">—</div></div>
-      <div class="stat"><div class="k">Volumen 24h</div><div class="v" id="volTotal">—</div></div>
     </div>
   </section>
 
@@ -153,6 +147,17 @@
   <section>
     <div class="sec-title">6 · Fuentes oficiales · gobierno · IA · expertos (cada 5 min)</div>
     <div class="panel"><div class="ph" id="official">cargando fuentes oficiales…</div></div>
+  </section>
+
+  <!-- 7 · MERCADO GLOBAL (secundario) -->
+  <section>
+    <div class="sec-title">7 · Mercado global · CoinGecko · info secundaria</div>
+    <div class="stats">
+      <div class="stat"><div class="k">Dominancia BTC</div><div class="v" id="domBtc">—</div></div>
+      <div class="stat"><div class="k">Dominancia ETH</div><div class="v" id="domEth">—</div></div>
+      <div class="stat"><div class="k">Cap. total mercado</div><div class="v" id="capTotal">—</div></div>
+      <div class="stat"><div class="k">Volumen 24h</div><div class="v" id="volTotal">—</div></div>
+    </div>
   </section>
 
   <footer>trading · central de información · datos en vivo (Binance / CoinGecko / alternative.me) · precios cada 10s</footer>
@@ -183,6 +188,7 @@
       const url='https://api.binance.com/api/v3/ticker/24hr?symbols='+encodeURIComponent(JSON.stringify(COINS));
       const r=await fetch(url); const d=await r.json();
       const b=d.find(x=>x.symbol==='BTCUSDT'); if(b){ btcPrice=Number(b.lastPrice); }
+      const bp=$('#bigPrice'); if(b && bp){ bp.textContent=fmtUSD(b.lastPrice); bp.className='big-price '+(Number(b.priceChangePercent)>=0?'up':'down'); }
       updatePnl();
       el.innerHTML = d.map(x=>{
         const chg=Number(x.priceChangePercent);
