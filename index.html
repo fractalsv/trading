@@ -241,11 +241,16 @@
       const r = await fetch('https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval='+tf.interval+'&limit='+tf.limit);
       const d = await r.json();
       const closes = d.map(k => Number(k[4]));
-      if(closes.length) drawChart(closes);
+      const times = d.map(k => Number(k[0]));
+      if(closes.length) drawChart(closes, times);
     }catch(e){}
   }
 
-  function drawChart(data){
+  let chartSeries = { closes: [], times: [] };
+  let chartGeom = { W: 0, H: 240, pad: 20, min: 0, max: 1, labelCol: '#888', gridCol: '#1c1c1c', col: '#00c87a' };
+
+  function drawChart(data, times){
+    chartSeries = { closes: data, times: times || [] };
     const cv = $('#btcChart');
     const dpr = window.devicePixelRatio || 1;
     const W = cv.clientWidth || 600, H = 240;
@@ -265,6 +270,8 @@
     const pad = 20;
     const up = data[data.length-1] >= data[0];
     const col = up ? upCol : downCol;
+
+    chartGeom = { W, H, pad, min, max, labelCol, gridCol, col };
 
     const px = i => pad + (i/(data.length-1)) * (W - pad*2);
     const py = v => pad + (1 - (v-min)/range) * (H - pad*2);
@@ -298,6 +305,49 @@
     ctx.fillText('max $'+max.toLocaleString('en-US',{maximumFractionDigits:0}), pad, pad-6);
     ctx.fillText('min $'+min.toLocaleString('en-US',{maximumFractionDigits:0}), pad, H-4);
   }
+
+  // indicador de selección (crosshair): seguí el dedo/ratón para ver precio + fecha de cada punto
+  function drawCrosshair(clientX){
+    const { closes, times } = chartSeries;
+    const { W, H, pad, min, max, labelCol, col } = chartGeom;
+    if(!closes.length || !W) return;
+    drawChart(closes, times); // redibuja la base para limpiar el crosshair anterior
+    const cv = $('#btcChart');
+    const rect = cv.getBoundingClientRect();
+    const x = clientX - rect.left;
+    const n = closes.length;
+    const i = Math.max(0, Math.min(n-1, Math.round((x - pad)/(W - pad*2) * (n-1))));
+    const cx = pad + (i/(n-1)) * (W - pad*2);
+    const cy = pad + (1 - (closes[i]-min)/(max-min)) * (H - pad*2);
+    const ctx = cv.getContext('2d');
+    // línea vertical punteada
+    ctx.strokeStyle = labelCol; ctx.lineWidth = 1; ctx.setLineDash([4,4]);
+    ctx.beginPath(); ctx.moveTo(cx, pad); ctx.lineTo(cx, H-pad); ctx.stroke();
+    ctx.setLineDash([]);
+    // punto sobre la línea
+    ctx.fillStyle = col; ctx.beginPath(); ctx.arc(cx, cy, 4, 0, Math.PI*2); ctx.fill();
+    // etiqueta con precio + fecha
+    let date = '';
+    if(times[i]) date = new Date(times[i]).toLocaleDateString('es-SV',{day:'2-digit',month:'short',year:'numeric'});
+    const label = '$'+closes[i].toLocaleString('en-US',{maximumFractionDigits:0}) + (date?' · '+date:'');
+    ctx.font = '11px monospace';
+    const tw = ctx.measureText(label).width + 14;
+    let lx = cx + 8; if(lx + tw > W) lx = cx - tw - 8; if(lx < 0) lx = 0;
+    ctx.fillStyle = 'rgba(0,0,0,0.85)';
+    ctx.fillRect(lx, 4, tw, 20);
+    ctx.fillStyle = '#fff';
+    ctx.fillText(label, lx + 7, 18);
+  }
+
+  (function setupCrosshair(){
+    const cv = $('#btcChart');
+    const clear = () => { if(chartSeries.closes.length) drawChart(chartSeries.closes, chartSeries.times); };
+    cv.addEventListener('mousemove', e => drawCrosshair(e.clientX));
+    cv.addEventListener('mouseleave', clear);
+    cv.addEventListener('touchstart', e => { const t=e.touches[0]; if(t) drawCrosshair(t.clientX); }, {passive:true});
+    cv.addEventListener('touchmove', e => { const t=e.touches[0]; if(t) drawCrosshair(t.clientX); }, {passive:true});
+    cv.addEventListener('touchend', clear);
+  })();
 
   // 2 · fear & greed
   async function loadFG(){
