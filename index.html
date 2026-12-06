@@ -69,7 +69,7 @@
   .chart-head span{font-size:12px; color:var(--dim); font-weight:600;}
   .chart-left{display:flex; flex-direction:column; gap:2px;}
   .big-price{font-size:38px; font-weight:700; letter-spacing:-1.5px; line-height:1;}
-  .chart-tf{display:flex; gap:4px;}
+  .chart-tf{display:flex; gap:4px; flex-wrap:wrap;}
   .chart-tf button{background:transparent; border:1px solid var(--line); color:var(--dim); font-family:inherit; font-size:10px; padding:4px 10px; cursor:pointer; letter-spacing:1px;}
   .chart-tf button.on{background:var(--accent); color:var(--accent-ink); border-color:var(--accent); font-weight:700;}
   #btcChart{width:100%; height:240px; display:block;}
@@ -113,6 +113,12 @@
           <button data-tf="24H">24H</button>
           <button data-tf="7D" class="on">7D</button>
           <button data-tf="30D">30D</button>
+          <button data-tf="3M">3M</button>
+          <button data-tf="6M">6M</button>
+          <button data-tf="1Y">1Y</button>
+          <button data-tf="3Y">3Y</button>
+          <button data-tf="5Y">5Y</button>
+          <button data-tf="MAX">MAX</button>
         </div>
       </div>
       <canvas id="btcChart" height="240"></canvas>
@@ -216,9 +222,15 @@
 
   // 1b · gráfico BTC (velas/klines de Binance)
   const CHART_TF = {
-    '24H': { interval: '1h', limit: 24,  label: '24 horas' },
-    '7D':  { interval: '1h', limit: 168, label: '7 días' },
-    '30D': { interval: '4h', limit: 180, label: '30 días' },
+    '24H': { interval: '1h', limit: 24,   label: '24 horas' },
+    '7D':  { interval: '1h', limit: 168,  label: '7 días' },
+    '30D': { interval: '4h', limit: 180,  label: '30 días' },
+    '3M':  { interval: '1d', limit: 90,   label: '3 meses' },
+    '6M':  { interval: '1d', limit: 180,  label: '6 meses' },
+    '1Y':  { interval: '1d', limit: 365,  label: '1 año' },
+    '3Y':  { interval: '1w', limit: 156,  label: '3 años' },
+    '5Y':  { interval: '1w', limit: 260,  label: '5 años' },
+    'MAX': { interval: '1w', limit: 1000, label: 'histórico total' },
   };
   let chartTf = '7D';
 
