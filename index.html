@@ -54,6 +54,14 @@
   .stat{border:1px solid var(--line); background:var(--panel2); padding:12px;}
   .stat .k{font-size:10px; color:var(--dim); letter-spacing:1px; text-transform:uppercase;}
   .stat .v{font-size:18px; font-weight:700; margin-top:4px;}
+  /* gráfico BTC */
+  .chart-panel{margin-bottom:12px;}
+  .chart-head{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;}
+  .chart-head span{font-size:12px; color:var(--dim); font-weight:600;}
+  .chart-tf{display:flex; gap:4px;}
+  .chart-tf button{background:transparent; border:1px solid var(--line); color:var(--dim); font-family:inherit; font-size:10px; padding:4px 10px; cursor:pointer; letter-spacing:1px;}
+  .chart-tf button.on{background:var(--accent); color:#000; border-color:var(--accent); font-weight:700;}
+  #btcChart{width:100%; height:240px; display:block;}
   /* placeholder */
   .ph{color:var(--faint); font-size:11px; line-height:1.6; font-style:italic;}
   /* actividad del agente */
@@ -89,6 +97,17 @@
   <!-- 1 · MERCADO CRIPTO -->
   <section>
     <div class="sec-title">1 · Mercado cripto · Binance (en vivo)</div>
+    <div class="panel chart-panel">
+      <div class="chart-head">
+        <span id="chartTitle">BTC/USDT · 7 días</span>
+        <div class="chart-tf">
+          <button data-tf="24H">24H</button>
+          <button data-tf="7D" class="on">7D</button>
+          <button data-tf="30D">30D</button>
+        </div>
+      </div>
+      <canvas id="btcChart" height="240"></canvas>
+    </div>
     <div class="grid" id="market">cargando…</div>
   </section>
 
@@ -177,6 +196,73 @@
         '</div>';
       }).join('');
     }catch(e){ el.innerHTML='<div class="ph">error cargando precios: '+e.message+'</div>'; }
+  }
+
+  // 1b · gráfico BTC (velas/klines de Binance)
+  const CHART_TF = {
+    '24H': { interval: '1h', limit: 24,  label: '24 horas' },
+    '7D':  { interval: '1h', limit: 168, label: '7 días' },
+    '30D': { interval: '4h', limit: 180, label: '30 días' },
+  };
+  let chartTf = '7D';
+
+  async function loadChart(){
+    const tf = CHART_TF[chartTf];
+    $('#chartTitle').textContent = 'BTC/USDT · ' + tf.label;
+    try{
+      const r = await fetch('https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval='+tf.interval+'&limit='+tf.limit);
+      const d = await r.json();
+      const closes = d.map(k => Number(k[4]));
+      if(closes.length) drawChart(closes);
+    }catch(e){}
+  }
+
+  function drawChart(data){
+    const cv = $('#btcChart');
+    const dpr = window.devicePixelRatio || 1;
+    const W = cv.clientWidth || 600, H = 240;
+    cv.width = W * dpr; cv.height = H * dpr;
+    const ctx = cv.getContext('2d');
+    ctx.scale(dpr, dpr);
+    ctx.clearRect(0, 0, W, H);
+
+    const min = Math.min(...data), max = Math.max(...data);
+    const range = (max - min) || 1;
+    const pad = 20;
+    const up = data[data.length-1] >= data[0];
+    const col = up ? '#00c87a' : '#ff3b30';
+
+    const px = i => pad + (i/(data.length-1)) * (W - pad*2);
+    const py = v => pad + (1 - (v-min)/range) * (H - pad*2);
+
+    // grid
+    ctx.strokeStyle = '#1c1c1c'; ctx.lineWidth = 1;
+    for(let g=0; g<=3; g++){
+      const y = pad + g*(H-pad*2)/3;
+      ctx.beginPath(); ctx.moveTo(pad, y); ctx.lineTo(W-pad, y); ctx.stroke();
+    }
+
+    // área
+    ctx.beginPath();
+    ctx.moveTo(px(0), py(data[0]));
+    for(let i=1;i<data.length;i++) ctx.lineTo(px(i), py(data[i]));
+    ctx.lineTo(px(data.length-1), H-pad);
+    ctx.lineTo(px(0), H-pad);
+    ctx.closePath();
+    ctx.fillStyle = col + '22';
+    ctx.fill();
+
+    // línea
+    ctx.beginPath();
+    ctx.moveTo(px(0), py(data[0]));
+    for(let i=1;i<data.length;i++) ctx.lineTo(px(i), py(data[i]));
+    ctx.strokeStyle = col; ctx.lineWidth = 2;
+    ctx.stroke();
+
+    // etiquetas min/max
+    ctx.fillStyle = '#8a8a8a'; ctx.font = '10px monospace';
+    ctx.fillText('max $'+max.toLocaleString('en-US',{maximumFractionDigits:0}), pad, pad-6);
+    ctx.fillText('min $'+min.toLocaleString('en-US',{maximumFractionDigits:0}), pad, H-4);
   }
 
   // 2 · fear & greed
@@ -329,6 +415,13 @@
   loadBalance(); setInterval(loadBalance, 900000);  // saldo: cada 15 min
   loadOfficial(); setInterval(loadOfficial, 300000); // fuentes oficiales: cada 5 min
   loadMacro(); setInterval(loadMacro, 43200000);    // macro FRED: cada 12h (datos mensuales)
+  loadChart(); setInterval(loadChart, 60000);       // gráfico BTC: cada 60s
+  document.querySelectorAll('.chart-tf button').forEach(b=>{
+    b.addEventListener('click', ()=>{
+      document.querySelectorAll('.chart-tf button').forEach(x=>x.classList.remove('on'));
+      b.classList.add('on'); chartTf = b.dataset.tf; loadChart();
+    });
+  });
 </script>
 </body>
 </html>
