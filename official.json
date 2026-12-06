@@ -1,39 +1,11 @@
 {
-  "updated": "2026-12-06T23:16:48.306Z",
+  "updated": "2026-12-06T23:22:48.370Z",
   "feeds": {
     "ok": 7,
     "failed": 0
   },
   "alerts": [],
   "latest": [
-    {
-      "source": "Reserva Federal",
-      "cat": "gobierno",
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "date": "Fri, 4 Dec 2026 21:30:00 GMT"
-    },
-    {
-      "source": "Reserva Federal",
-      "cat": "gobierno",
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "date": "Tue, 1 Dec 2026 21:00:00 GMT"
-    },
-    {
-      "source": "Reserva Federal",
-      "cat": "gobierno",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
-    },
-    {
-      "source": "Reserva Federal",
-      "cat": "gobierno",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
-    },
     {
       "source": "CISA",
       "cat": "gobierno",
@@ -145,6 +117,34 @@
       "title": "Fact Sheet: President Donald J. Trump Preserves American Icon John Wayne’s Legacy Against Radicals Who Seek to Tear Down American Culture",
       "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-preserves-american-icon-john-waynes-legacy-against-radicals-who-seek-to-tear-down-american-culture/",
       "date": "Sat, 05 Dec 2026 01:24:08 +0000"
+    },
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "date": "Fri, 4 Dec 2026 21:30:00 GMT"
+    },
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "date": "Tue, 1 Dec 2026 21:00:00 GMT"
+    },
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
+    },
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
     },
     {
       "source": "OpenAI",
