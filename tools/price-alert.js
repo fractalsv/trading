@@ -37,7 +37,7 @@ function main() {
     // 1) salto brusco desde el chequeo anterior (~5 min)
     if (last && Math.abs(price - last) / last * 100 >= MOVE_PCT) {
       const pct = (price - last) / last * 100;
-      alerts.push(`📈 BTC $${price.toFixed(0)} — ${pct >= 0 ? '▲' : '▼'} ${Math.abs(pct).toFixed(1)}% en ~5 min (de $${last.toFixed(0)})`);
+      alerts.push(`📈 BTC $${price.toFixed(0)} — ${pct >= 0 ? '▲' : '▼'} ${Math.abs(pct).toFixed(1)}% (de $${last.toFixed(0)})`);
     }
 
     // 2) cruce de nivel redondo ($1k) desde el chequeo anterior
