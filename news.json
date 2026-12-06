@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T19:50:52.995Z",
-  "total": 770,
-  "alerts": 249,
+  "updated": "2026-12-06T20:06:53.372Z",
+  "total": 762,
+  "alerts": 246,
   "items": [
     {
       "title": "El miedo por Bitcoin cae por debajo de los niveles del colapso de FTX: ¿ya tocó fondo? - Yahoo",
@@ -34,15 +34,15 @@
       "query": "bitcoin"
     },
     {
-      "title": "Wallet de Satoshi mueve 50 BTC de 2009: ¿es realmente él? - Yahoo",
-      "pub": "Sat, 05 Dec 2026 11:44:38 GMT",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdHJCdjBJZk9HNHh5VHNoWUZfdzNhSzBjbk9RbXJnMW94NG9EOTFyU0M2UzV0NzF3Z1F0RXdqWmZRbXVaWmV1XzYyQUl3VWZaU0tKWGppZk5rdmhEQk44aEk1QXNhRHFrbzhfUEtXNi1QanFwMVNMeTg0SHZ0Uml6WWJERGJQa00?oc=5",
+      "title": "El alcista de Bitcoin Willy Woo vende el 80% de sus holdings meses después de declarar el suelo - Yahoo",
+      "pub": "Sat, 05 Dec 2026 07:11:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT0dpYnBUMzhvTGt5aEotQ3Q5dkE5QVlDX1VndFFkdEdyM21rTGw4anA0MUIxT2t6aXJPODAwbmxYaTBIMk5ONExCVU5ld2JMTktwOEVEN3BzQ2lIbzZ0WDZUc1pvUU1VbGRZcUZUWUNBWGN1WDRCUnUzclk4Zm9WT1FNdmFiRmxBbTlMVA?oc=5",
       "query": "bitcoin"
     },
     {
-      "title": "El alcista de Bitcoin Willy Woo vende el 80% de sus holdings meses después de declarar el suelo - Yahoo",
-      "pub": "Sat, 05 Dec 2026 07:11:08 GMT",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT0dpYnBUMzhvTGt5aEotQ3Q5dkE5QVlDX1VndFFkdEdyM21rTGw4anA0MUIxT2t6aXJPODAwbmxYaTBIMk5ONExCVU5ld2JMTktwOEVEN3BzQ2lIbzZ0WDZUc1pvUU1VbGRZcUZUWUNBWGN1WDRCUnUzclk4Zm9WT1FNdmFiRmxBbTlMVA?oc=5",
+      "title": "Wallet de Satoshi mueve 50 BTC de 2009: ¿es realmente él? - Yahoo",
+      "pub": "Sat, 05 Dec 2026 11:44:38 GMT",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdHJCdjBJZk9HNHh5VHNoWUZfdzNhSzBjbk9RbXJnMW94NG9EOTFyU0M2UzV0NzF3Z1F0RXdqWmZRbXVaWmV1XzYyQUl3VWZaU0tKWGppZk5rdmhEQk44aEk1QXNhRHFrbzhfUEtXNi1QanFwMVNMeTg0SHZ0Uml6WWJERGJQa00?oc=5",
       "query": "bitcoin"
     },
     {
@@ -118,21 +118,15 @@
       "query": "bitcoin"
     },
     {
-      "title": "Bitcoin cae por debajo de 50,000 dólares. ¿Ahora ya se despejó el FUD cuántico? - Yahoo",
-      "pub": "Fri, 04 Dec 2026 18:11:02 GMT",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaXYwczk1WGhzZHZwN1NNbTZwVHZaaEFvaTQ4SzdNRmZMS0tXNDZ3eTZRdm9OMXVqWjNMSEhNRXdrU2FJYVVYXzBUck5YelJ2RkQwVmlJNWJuc2xnQ0gxX1h6NXFTS3dTdEdrbldhM3N2dE10eUg3VG1wR3ZzTjRlbWRtdnE?oc=5",
-      "query": "bitcoin"
-    },
-    {
-      "title": "OpenAI y Anthropic confirman fallos secretos de cifrado. ¿Está en riesgo Bitcoin? - BeInCrypto",
-      "pub": "Sun, 06 Dec 2026 11:09:22 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZUdWelFRdlNNN21hZjNPaTNpcVNqNDFHSmM1M2xzZFNTbXZiV1VQZnY4THluN2tKLUFNTTVlNExCRG9mR3lpVmVmbm8zeVIzdERHOXc5NEJoNkR5YlAyOGVScldoTmxmcDBRaGlOVmFCaGJidURsSS1MdFk0LTlDNmFn?oc=5",
-      "query": "bitcoin"
-    },
-    {
       "title": "Bitcoin cae bajo el costo promedio de compra y revive el fantasma de otros mercados bajistas - Yahoo",
       "pub": "Fri, 04 Dec 2026 15:24:09 GMT",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZzBZbmdZcFU1dWxrVTI4TEZ5MFhSRnM5d0lFdHJTV1l2alg1emNEVUVReGFfMjhfYnJUWkVxVG1DZXFHXzFyaGcwclZqbktNLVE3UC01SjJOSEVmaTJiWFQ0Rkd4Q2xkY1RtXzhaSG1hQjJoclJjQXdXbklaYkRuQTMzWnItZ3c5QXRLaWZlTQ?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "Bitcoin cae por debajo de 50,000 dólares. ¿Ahora ya se despejó el FUD cuántico? - Yahoo",
+      "pub": "Fri, 04 Dec 2026 18:11:02 GMT",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaXYwczk1WGhzZHZwN1NNbTZwVHZaaEFvaTQ4SzdNRmZMS0tXNDZ3eTZRdm9OMXVqWjNMSEhNRXdrU2FJYVVYXzBUck5YelJ2RkQwVmlJNWJuc2xnQ0gxX1h6NXFTS3dTdEdrbldhM3N2dE10eUg3VG1wR3ZzTjRlbWRtdnE?oc=5",
       "query": "bitcoin"
     },
     {
@@ -160,9 +154,9 @@
       "query": "bitcoin"
     },
     {
-      "title": "El desplome del bitcóin eleva el riesgo de liquidación del préstamo de 200 millones de dólares de Trump Media - CoinDesk",
-      "pub": "Fri, 04 Dec 2026 20:22:40 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZjRPVUtTMEl1QmRhemg0V2FiTllZZ2M3WUc2OVdKcjJtZ1FxZFVqdm1teWtJd0FVY3JKa05nT29BdjU3NmYzdVdNS2lfUkRLTWJyRlhnMS1rcDQzZTBCS1BHazVsRDlidG8zVG5uNUFQSjBBd1VVSmZrNi1tRVlWWEtuNnQxM1FWcmZJMlpDTWl3TmQ4UktnaDFXcFF2cjIyeVFSMlVxRmxOTnVXMmcwcndhd0dlclhzQlE5dUpneHU4d1U?oc=5",
+      "title": "OpenAI y Anthropic confirman fallos secretos de cifrado. ¿Está en riesgo Bitcoin? - BeInCrypto",
+      "pub": "Sun, 06 Dec 2026 11:09:22 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZUdWelFRdlNNN21hZjNPaTNpcVNqNDFHSmM1M2xzZFNTbXZiV1VQZnY4THluN2tKLUFNTTVlNExCRG9mR3lpVmVmbm8zeVIzdERHOXc5NEJoNkR5YlAyOGVScldoTmxmcDBRaGlOVmFCaGJidURsSS1MdFk0LTlDNmFn?oc=5",
       "query": "bitcoin"
     },
     {
@@ -241,6 +235,12 @@
       "title": "Los ETF de Bitcoin registraron la segunda mayor salida semanal de la historia, mientras que los fondos de Ethereum acumularon su décima semana consecutiva de pérdidas - Incrypted",
       "pub": "Sun, 06 Dec 2026 15:12:34 GMT",
       "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxObG1LWTBXMEZ5ZksxODZrNFNQZVdlemViTzVmOTNlMHRKOWhwV0U2aEsxUjBRU2g3aGszNjU1NXlfWktvQWN1ejNWZko4SzVGTVhBU21GeEhJTXdjRUpMZHNRaVhsV0lXZ0ZZeXpaX0pqNURCVHRPcnVhRzhmTjJ0ZVRpSXJLQnd4N1pXVXdiZkhGQWdDUWUwaWRuSlVKZVYxWnF3OEVvQzFVMm82SUQxVzQzb1k0Y0JpTDU4ZFpzM3RYN0VVRzl6cnVERXJwMjBYSmhxcEF4NG1WN2FOWWlVdXNZdVdxQzBKMnQtZGxOY3huR25pRl9WUDVDVFVwNzIzVU1OazQxN2pwZnN2UThlR3djczNvTDVGc3U0?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "Bitcoin Sinks Into the $40Ks. MARA Freed Its Pledged Coins Just in Time. The 2027 Puts Are Next - TIKR.com",
+      "pub": "Sun, 06 Dec 2026 14:59:34 GMT",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaTROd1dXSzBkeVBQUi1RTC1FYUg5LTJMZ2lXbWYxTUtCdDBXZnhNRXVfMl91NWUwaEphTjQyY3VXeE9rVC1FQUVOVXQ0bjZ4NTUzT1RpclVWbzRtOW5zUW9KQlViTHM2V1FIYWtsUGNHOHg5Y3M3X3AwcFZ2WlBxM1B1Qm9xaERad281dkk3THpiVjl0Snc1MGVNZVpEYjFXVU94Tk9sVzlDNmNFVTV1ZVczZ2tBOG8xMW9FUTFB?oc=5",
       "query": "bitcoin"
     }
   ],
