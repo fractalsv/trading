@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:10:47.275Z",
+  "updated": "2026-12-06T14:16:47.141Z",
   "feeds": {
     "ok": 7,
     "failed": 0
@@ -177,6 +177,13 @@
     {
       "source": "Ethereum Foundation",
       "cat": "cripto",
+      "title": "A security warning about the BN254 curve",
+      "link": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "source": "Ethereum Foundation",
+      "cat": "cripto",
       "title": "Glamsterdam Hoodi Testnet Reschedule",
       "link": "https://blog.ethereum.org/en/2026/12/01/glamsterdam-hoodi-reschedule",
       "date": "Tue, 01 Dec 2026 00:00:00 GMT"
@@ -194,13 +201,6 @@
       "title": "PQAI #1: One hash to rule them all — Keccak-256 for Ethereum's post-quantum, post-AI era",
       "link": "https://blog.ethereum.org/en/2026/11/24/pqai-1",
       "date": "Tue, 24 Nov 2026 00:00:00 GMT"
-    },
-    {
-      "source": "Ethereum Foundation",
-      "cat": "cripto",
-      "title": "PQAI #0: Preparing Ethereum for a post-quantum, post-AI world",
-      "link": "https://blog.ethereum.org/en/2026/11/23/pqai-0",
-      "date": "Mon, 23 Nov 2026 00:00:00 GMT"
     }
   ]
 }
