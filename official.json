@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T04:28:47.150Z",
+  "updated": "2026-12-06T04:34:47.275Z",
   "feeds": {
     "ok": 7,
     "failed": 0
@@ -147,34 +147,6 @@
       "date": "Sat, 05 Dec 2026 01:24:08 +0000"
     },
     {
-      "source": "Ethereum Foundation",
-      "cat": "cripto",
-      "title": "Glamsterdam Hoodi Testnet Reschedule",
-      "link": "https://blog.ethereum.org/en/2026/12/01/glamsterdam-hoodi-reschedule",
-      "date": "Tue, 01 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "source": "Ethereum Foundation",
-      "cat": "cripto",
-      "title": "Devcon 8 India Recap: Four Days in Mumbai, and What's Next",
-      "link": "https://blog.ethereum.org/en/2026/11/25/devcon-mumbai-wrap",
-      "date": "Wed, 25 Nov 2026 00:00:00 GMT"
-    },
-    {
-      "source": "Ethereum Foundation",
-      "cat": "cripto",
-      "title": "PQAI #1: One hash to rule them all — Keccak-256 for Ethereum's post-quantum, post-AI era",
-      "link": "https://blog.ethereum.org/en/2026/11/24/pqai-1",
-      "date": "Tue, 24 Nov 2026 00:00:00 GMT"
-    },
-    {
-      "source": "Ethereum Foundation",
-      "cat": "cripto",
-      "title": "PQAI #0: Preparing Ethereum for a post-quantum, post-AI world",
-      "link": "https://blog.ethereum.org/en/2026/11/23/pqai-0",
-      "date": "Mon, 23 Nov 2026 00:00:00 GMT"
-    },
-    {
       "source": "OpenAI",
       "cat": "IA",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -201,6 +173,34 @@
       "title": "How we measure alignment",
       "link": "https://openai.com/index/how-we-measure-alignment",
       "date": "Thu, 03 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "source": "Ethereum Foundation",
+      "cat": "cripto",
+      "title": "Glamsterdam Hoodi Testnet Reschedule",
+      "link": "https://blog.ethereum.org/en/2026/12/01/glamsterdam-hoodi-reschedule",
+      "date": "Tue, 01 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "source": "Ethereum Foundation",
+      "cat": "cripto",
+      "title": "Devcon 8 India Recap: Four Days in Mumbai, and What's Next",
+      "link": "https://blog.ethereum.org/en/2026/11/25/devcon-mumbai-wrap",
+      "date": "Wed, 25 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "source": "Ethereum Foundation",
+      "cat": "cripto",
+      "title": "PQAI #1: One hash to rule them all — Keccak-256 for Ethereum's post-quantum, post-AI era",
+      "link": "https://blog.ethereum.org/en/2026/11/24/pqai-1",
+      "date": "Tue, 24 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "source": "Ethereum Foundation",
+      "cat": "cripto",
+      "title": "PQAI #0: Preparing Ethereum for a post-quantum, post-AI world",
+      "link": "https://blog.ethereum.org/en/2026/11/23/pqai-0",
+      "date": "Mon, 23 Nov 2026 00:00:00 GMT"
     }
   ]
 }
