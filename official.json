@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T03:10:47.529Z",
+  "updated": "2026-12-06T03:16:47.041Z",
   "feeds": {
     "ok": 7,
     "failed": 0
@@ -7,32 +7,32 @@
   "alerts": [],
   "latest": [
     {
-      "source": "Reserva Federal",
+      "source": "SEC",
       "cat": "gobierno",
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "date": "Fri, 4 Dec 2026 21:30:00 GMT"
+      "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+      "date": "Fri, 04 Dec 2026 08:55:00 -0500"
     },
     {
-      "source": "Reserva Federal",
+      "source": "SEC",
       "cat": "gobierno",
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "date": "Tue, 1 Dec 2026 21:00:00 GMT"
+      "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+      "date": "Fri, 04 Dec 2026 06:47:02 -0500"
     },
     {
-      "source": "Reserva Federal",
+      "source": "SEC",
       "cat": "gobierno",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
+      "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+      "date": "Wed, 02 Dec 2026 13:15:00 -0500"
     },
     {
-      "source": "Reserva Federal",
+      "source": "SEC",
       "cat": "gobierno",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
+      "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+      "date": "Tue, 01 Dec 2026 16:00:52 -0500"
     },
     {
       "source": "CISA",
@@ -63,60 +63,32 @@
       "date": "Mon, 02 Nov 26 12:00:00 +0000"
     },
     {
-      "source": "SEC",
+      "source": "Reserva Federal",
       "cat": "gobierno",
-      "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
-      "date": "Fri, 04 Dec 2026 08:55:00 -0500"
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "date": "Fri, 4 Dec 2026 21:30:00 GMT"
     },
     {
-      "source": "SEC",
+      "source": "Reserva Federal",
       "cat": "gobierno",
-      "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
-      "date": "Fri, 04 Dec 2026 06:47:02 -0500"
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "date": "Tue, 1 Dec 2026 21:00:00 GMT"
     },
     {
-      "source": "SEC",
+      "source": "Reserva Federal",
       "cat": "gobierno",
-      "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
-      "date": "Wed, 02 Dec 2026 13:15:00 -0500"
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
     },
     {
-      "source": "SEC",
+      "source": "Reserva Federal",
       "cat": "gobierno",
-      "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
-      "date": "Tue, 01 Dec 2026 16:00:52 -0500"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "President Trump Delivers Historic Investment in American Technological Dominance",
-      "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/",
-      "date": "Sun, 06 Dec 2026 01:55:30 +0000"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
-      "link": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/",
-      "date": "Sat, 05 Dec 2026 02:12:58 +0000"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
-      "link": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/",
-      "date": "Sat, 05 Dec 2026 01:40:31 +0000"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "Fact Sheet: President Donald J. Trump Preserves American Icon John Wayne’s Legacy Against Radicals Who Seek to Tear Down American Culture",
-      "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-preserves-american-icon-john-waynes-legacy-against-radicals-who-seek-to-tear-down-american-culture/",
-      "date": "Sat, 05 Dec 2026 01:24:08 +0000"
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
     },
     {
       "source": "Bruce Schneier",
@@ -173,6 +145,34 @@
       "title": "How we measure alignment",
       "link": "https://openai.com/index/how-we-measure-alignment",
       "date": "Thu, 03 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "President Trump Delivers Historic Investment in American Technological Dominance",
+      "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/",
+      "date": "Sun, 06 Dec 2026 01:55:30 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
+      "link": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/",
+      "date": "Sat, 05 Dec 2026 02:12:58 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
+      "link": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/",
+      "date": "Sat, 05 Dec 2026 01:40:31 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "Fact Sheet: President Donald J. Trump Preserves American Icon John Wayne’s Legacy Against Radicals Who Seek to Tear Down American Culture",
+      "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-preserves-american-icon-john-waynes-legacy-against-radicals-who-seek-to-tear-down-american-culture/",
+      "date": "Sat, 05 Dec 2026 01:24:08 +0000"
     },
     {
       "source": "Ethereum Foundation",
