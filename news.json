@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07T01:58:53.516Z",
+  "updated": "2026-12-07T02:14:53.432Z",
   "total": 766,
-  "alerts": 248,
+  "alerts": 247,
   "items": [
     {
       "title": "La NSA evalúa límites a la criptografía con IA ante crecientes temores para la economía digital global - Yahoo",
@@ -184,6 +184,18 @@
       "query": "bitcoin"
     },
     {
+      "title": "Bitcoin cae por debajo del mínimo señalado por Cathie Wood: ¿es posible un próximo mínimo de 20,000 dólares? - BeInCrypto",
+      "pub": "Mon, 07 Dec 2026 00:56:37 GMT",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcDVQOFh6c1U2VXNnWmFHNlNSMjVmcUpQYXNFaGtaRmNhM2NrMUhxdlN0UHB2RFFhbkhNaVlKQVN4ekdOR2lfR0ExTkRHT3hkVFhrMHFYckNuSzNNT1hQeURmWVA5SnRlZUNuR2VVb3NpMTQzSlFNTUc5TTJPS0VIaw?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "Coinbase presta USD $250 millones a Trump Media con respaldo en Bitcoin y crece el escrutinio - DiarioBitcoin",
+      "pub": "Sun, 06 Dec 2026 22:05:38 GMT",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSFNsNFR6blZ3Zms2Z2hUbEw1eFc5UzBjY0o0eXRLM3QzTDN5blVLVmdxbnVnQ0JWVE04aE5YR053UXpldmt1aU5DcVJkQkhmUGFXY2hBLUpuMVk1cWtnTXZ5TTI0YllsdEFTQWdzN0VzYVd0VmRBX1BwcXJoR0QxOExJcGFpOXVGdGJQbF9PcmlCRjdQX2tPdnJpU1lmVVYtOXlCZXVXNm9zLXh5WjZGZ3d6dkhmMndTQzZSUDk2NXZCUEdETU9kRnJsSmtLenM?oc=5",
+      "query": "bitcoin"
+    },
+    {
       "title": "La japonesa Metaplanet podría vender 400 millones de dólares en bitcoin y abandona su objetivo de 100.000 BTC - CoinDesk",
       "pub": "Fri, 04 Dec 2026 04:16:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWnhvRXNRNVh0R1I2ckgwckx3eXJlczA1SWJHVE5ZcDk0RG84YVQxNUhGNEd4YkIwSTZ3R1k4NGdKUTFTX2l3c3FCY0Rya3RscjU1cUsxUV9EXzFMeVJwZDlORGMyYzExZmx0N0p5OWkxdkVMWTZIcjk0b0JvVi1KVTFHNl9hS1hpdi1EdlctOFM5NEZCMlE1SVhtNmlKMTk0VVlzdDVsR1JESG0wQ0FuMVR5ZndLdWRJOXRybkZRTGVLcm8?oc=5",
@@ -220,12 +232,6 @@
       "query": "bitcoin"
     },
     {
-      "title": "Coinbase presta USD $250 millones a Trump Media con respaldo en Bitcoin y crece el escrutinio - DiarioBitcoin",
-      "pub": "Sun, 06 Dec 2026 22:05:38 GMT",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSFNsNFR6blZ3Zms2Z2hUbEw1eFc5UzBjY0o0eXRLM3QzTDN5blVLVmdxbnVnQ0JWVE04aE5YR053UXpldmt1aU5DcVJkQkhmUGFXY2hBLUpuMVk1cWtnTXZ5TTI0YllsdEFTQWdzN0VzYVd0VmRBX1BwcXJoR0QxOExJcGFpOXVGdGJQbF9PcmlCRjdQX2tPdnJpU1lmVVYtOXlCZXVXNm9zLXh5WjZGZ3d6dkhmMndTQzZSUDk2NXZCUEdETU9kRnJsSmtLenM?oc=5",
-      "query": "bitcoin"
-    },
-    {
       "title": "6 palabras del CEO de Cloudflare asustaron a Bitcoin: ¿la IA acaba de romper el cifrado? - Yahoo",
       "pub": "Thu, 03 Dec 2026 06:49:54 GMT",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZUlEZF91UGJtLUxfY3llaXRFbUxPbXR5RzVDcVg0MVlSM3NrM3lwV21YbDc2a2NEZDBKSFhYR09TNGM5ZVJuWkk4bVBnSWxicmpUY01vYkJYOFR5U1VodHVQc1E0ZEJWUXdtaV94NVZ3Nk5NNEc3UC10QUFCblJyckJMQ0pZZjJNdWZJQVdJRWdsZw?oc=5",
@@ -235,12 +241,6 @@
       "title": "Bitcoin cae a su nivel más bajo en más de dos años por temores sobre la IA y la computación cuántica - Bloomberg Línea",
       "pub": "Thu, 03 Dec 2026 11:31:20 GMT",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT2Y1eGxWS1hmdmtzVU9OeGpycHp5cGpzOUNKczNkazFfb3h1WnVrRExGdlRuak9NaG9VYzYxOWlVeGhMb01aYWJEZWNOZlA5ZkJWYW82RzZmbHJOUC1XbHhVOGFpRW9UQWRQS2E1ZEdXcGdncmkxbmw1UjB4eUlIOFNLdTJrV21KWG9kb21mVzhRb1dKcTFaWmxlNFJWc0FOaWMyVHN6WU9VNzlPTWJQR3Y4WEFFR1BsV1NKR1pRTTVMZXfSAdcBQVVfeXFMT2s3SFFwbGZJcVJwT08xU1Z6YkFyYThxWTNQc2lfN05xcUstYkNDc0FMY212aG5Sc0NCcmgxOW5yR1U2ZW0zaFJkcTlld2d0QnJ0ejhiN21NYXBiRDNXSGh3OHFXenRiOWRGZTYxSXJXelMzQkVESUJwRDhWak1YREx5RVhxRUNtRXExQ25QU05lMHdqNk1XRTIxNG5XNXlTb2phdTdJOUNfR2xoN3hGTUpFX0VsMkRlODh1TTQ2TU9pLUk1d2U5RFRWVVNpaTQxZlFwQnB0ZFE?oc=5",
-      "query": "bitcoin"
-    },
-    {
-      "title": "Robert Kiyosaki menciona un precio de compra de Bitcoin que los datos de mercado no respaldan - BeInCrypto",
-      "pub": "Sun, 06 Dec 2026 06:01:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tb1F4NTAyc0NBeFd0TzQ3SUZaeXBFcEw0TXk3RzJhS192cFZFTTJ2cUxJellsRGxseEJKUGhQQ2lzR05nUU1JS1lkTFA1SGxaeS02aHVRcEhreWpkSkFYWUlvT3JfeHVEVzUydGhZRFFXSWVmUE9EemY5cw?oc=5",
       "query": "bitcoin"
     }
   ],
