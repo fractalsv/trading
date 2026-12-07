@@ -144,6 +144,12 @@
     <div class="panel" id="activity"><div class="ph">cargando registro…</div></div>
   </section>
 
+  <!-- BÓVEDA BLUEWALLET (autocustodia) -->
+  <section>
+    <div class="sec-title">🔐 Bóveda BlueWallet · autocustodia · on-chain (cada 5 min)</div>
+    <div class="panel" id="bluewallet"><div class="ph">cargando bóveda…</div></div>
+  </section>
+
   <!-- 3 · SENTIMIENTO -->
   <section>
     <div class="sec-title">3 · Sentimiento</div>
@@ -484,6 +490,36 @@
     }catch(e){ $('#balance').innerHTML='SALDO —'; }
   }
 
+  // 🔐 bóveda BlueWallet (del monitor cron, bluewallet.json)
+  async function loadBluewallet(){
+    const el=$('#bluewallet');
+    try{
+      const r=await fetch('bluewallet.json?ts='+Date.now());
+      const d=await r.json();
+      const btc=Number(d.balance_btc||0), usd=Number(d.balance_usd||0);
+      const a=d.address||'';
+      const short=a.slice(0,6)+'…'+a.slice(-6);
+      let html='<div class="act-pos"><span class="act-badge">BÓVEDA</span>';
+      html+='<b>'+btc.toFixed(8)+' BTC</b>';
+      html+=' · <span class="up">$'+usd.toFixed(2)+'</span>';
+      html+=' · <span style="color:var(--dim)">'+short+'</span></div>';
+      html+='<div class="act-monitor">📡 '+d.tx_count+' transacciones · BTC $'+d.btc_price+'</div>';
+      if(d.recent && d.recent.length){
+        html+='<ul class="act-events">';
+        d.recent.forEach(t=>{
+          const dir=t.incoming?'📥 ENTRADA':'📤 SALIDA';
+          const val=((t.value||0)).toFixed(8)+' BTC';
+          html+='<li><span class="act-type">['+dir+']</span>'+val+' · <span class="act-time">'+((t.txid||'')+'').slice(0,10)+'…</span></li>';
+        });
+        html+='</ul>';
+      }else{
+        html+='<div class="ph">sin movimientos todavía — esperando tu primer depósito 🟢</div>';
+      }
+      html+='<div class="act-updated">Actualizado: '+d.updated+'</div>';
+      el.innerHTML=html;
+    }catch(e){ el.innerHTML='<div class="ph">error cargando bóveda: '+e.message+'</div>'; }
+  }
+
   // 5 · noticias (del monitor cron)
   async function loadNews(){
     const el=$('#news');
@@ -560,6 +596,7 @@
   loadActivity(); setInterval(loadActivity, 300000); // actividad: cada 5 min
   loadNews(); setInterval(loadNews, 900000);        // noticias: cada 15 min
   loadBalance(); setInterval(loadBalance, 900000);  // saldo: cada 15 min
+  loadBluewallet(); setInterval(loadBluewallet, 300000); // bóveda BlueWallet: cada 5 min
   loadOfficial(); setInterval(loadOfficial, 300000); // fuentes oficiales: cada 5 min
   loadMacro(); setInterval(loadMacro, 43200000);    // macro FRED: cada 12h (datos mensuales)
   loadChart(); setInterval(loadChart, 60000);       // gráfico BTC: cada 60s
