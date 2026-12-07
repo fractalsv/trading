@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:10:17.448Z",
+  "updated": "2026-12-07T17:16:17.288Z",
   "feeds": {
     "ok": 7,
     "failed": 0
@@ -93,6 +93,13 @@
     {
       "source": "SEC",
       "cat": "gobierno",
+      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+      "date": "Mon, 07 Dec 2026 12:09:00 -0500"
+    },
+    {
+      "source": "SEC",
+      "cat": "gobierno",
       "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
       "date": "Fri, 04 Dec 2026 08:55:00 -0500"
@@ -110,13 +117,6 @@
       "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
       "date": "Wed, 02 Dec 2026 13:15:00 -0500"
-    },
-    {
-      "source": "SEC",
-      "cat": "gobierno",
-      "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
-      "date": "Tue, 01 Dec 2026 16:00:52 -0500"
     },
     {
       "source": "Casa Blanca",
