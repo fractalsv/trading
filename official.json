@@ -1,11 +1,39 @@
 {
-  "updated": "2026-12-07T03:46:48.293Z",
+  "updated": "2026-12-07T03:52:48.731Z",
   "feeds": {
     "ok": 7,
     "failed": 0
   },
   "alerts": [],
   "latest": [
+    {
+      "source": "CISA",
+      "cat": "gobierno",
+      "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+      "link": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+      "date": "Wed, 02 Dec 26 12:00:00 +0000"
+    },
+    {
+      "source": "CISA",
+      "cat": "gobierno",
+      "title": "CISA Announces Enhanced Reporting Form for Cyber Incidents",
+      "link": "https://www.cisa.gov/news-events/news/cisa-announces-enhanced-reporting-form-cyber-incidents",
+      "date": "Mon, 09 Nov 26 12:00:00 +0000"
+    },
+    {
+      "source": "CISA",
+      "cat": "gobierno",
+      "title": "CISA, FBI, HHS, USDA, and DOT Urge Critical Infrastructure To Strengthen Industrial Refrigeration and Cold Chain Monitoring Systems Cybersecurity",
+      "link": "https://www.cisa.gov/news-events/news/cisa-fbi-hhs-usda-and-dot-urge-critical-infrastructure-strengthen-industrial-refrigeration-and-cold",
+      "date": "Thu, 05 Nov 26 12:00:00 +0000"
+    },
+    {
+      "source": "CISA",
+      "cat": "gobierno",
+      "title": "CISA Kicks Off Critical Infrastructure Security and Resilience Month 2026",
+      "link": "https://www.cisa.gov/news-events/news/cisa-kicks-critical-infrastructure-security-and-resilience-month-2026",
+      "date": "Mon, 02 Nov 26 12:00:00 +0000"
+    },
     {
       "source": "Reserva Federal",
       "cat": "gobierno",
@@ -33,34 +61,6 @@
       "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "date": "Wed, 25 Nov 2026 20:00:00 GMT"
-    },
-    {
-      "source": "SEC",
-      "cat": "gobierno",
-      "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
-      "date": "Fri, 04 Dec 2026 08:55:00 -0500"
-    },
-    {
-      "source": "SEC",
-      "cat": "gobierno",
-      "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
-      "date": "Fri, 04 Dec 2026 06:47:02 -0500"
-    },
-    {
-      "source": "SEC",
-      "cat": "gobierno",
-      "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
-      "date": "Wed, 02 Dec 2026 13:15:00 -0500"
-    },
-    {
-      "source": "SEC",
-      "cat": "gobierno",
-      "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
-      "date": "Tue, 01 Dec 2026 16:00:52 -0500"
     },
     {
       "source": "Bruce Schneier",
@@ -91,60 +91,32 @@
       "date": "Thu, 03 Dec 2026 12:07:51 +0000"
     },
     {
-      "source": "CISA",
+      "source": "SEC",
       "cat": "gobierno",
-      "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
-      "link": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
-      "date": "Wed, 02 Dec 26 12:00:00 +0000"
+      "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+      "date": "Fri, 04 Dec 2026 08:55:00 -0500"
     },
     {
-      "source": "CISA",
+      "source": "SEC",
       "cat": "gobierno",
-      "title": "CISA Announces Enhanced Reporting Form for Cyber Incidents",
-      "link": "https://www.cisa.gov/news-events/news/cisa-announces-enhanced-reporting-form-cyber-incidents",
-      "date": "Mon, 09 Nov 26 12:00:00 +0000"
+      "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+      "date": "Fri, 04 Dec 2026 06:47:02 -0500"
     },
     {
-      "source": "CISA",
+      "source": "SEC",
       "cat": "gobierno",
-      "title": "CISA, FBI, HHS, USDA, and DOT Urge Critical Infrastructure To Strengthen Industrial Refrigeration and Cold Chain Monitoring Systems Cybersecurity",
-      "link": "https://www.cisa.gov/news-events/news/cisa-fbi-hhs-usda-and-dot-urge-critical-infrastructure-strengthen-industrial-refrigeration-and-cold",
-      "date": "Thu, 05 Nov 26 12:00:00 +0000"
+      "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+      "date": "Wed, 02 Dec 2026 13:15:00 -0500"
     },
     {
-      "source": "CISA",
+      "source": "SEC",
       "cat": "gobierno",
-      "title": "CISA Kicks Off Critical Infrastructure Security and Resilience Month 2026",
-      "link": "https://www.cisa.gov/news-events/news/cisa-kicks-critical-infrastructure-security-and-resilience-month-2026",
-      "date": "Mon, 02 Nov 26 12:00:00 +0000"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "date": "Sat, 05 Dec 2026 09:00:00 GMT"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Expanding AI access for California’s public servants",
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
-      "date": "Fri, 04 Dec 2026 16:00:00 GMT"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "How we measure alignment",
-      "link": "https://openai.com/index/how-we-measure-alignment",
-      "date": "Thu, 03 Dec 2026 12:00:00 GMT"
+      "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+      "date": "Tue, 01 Dec 2026 16:00:52 -0500"
     },
     {
       "source": "Casa Blanca",
@@ -173,6 +145,34 @@
       "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
       "link": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/",
       "date": "Sat, 05 Dec 2026 01:40:31 +0000"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "date": "Sat, 05 Dec 2026 09:00:00 GMT"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Expanding AI access for California’s public servants",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "date": "Fri, 04 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "date": "Fri, 04 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "How we measure alignment",
+      "link": "https://openai.com/index/how-we-measure-alignment",
+      "date": "Thu, 03 Dec 2026 12:00:00 GMT"
     },
     {
       "source": "Ethereum Foundation",
