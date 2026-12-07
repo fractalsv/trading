@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:34:18.777Z",
+  "updated": "2026-12-07T23:40:19.376Z",
   "feeds": {
     "ok": 7,
     "failed": 0
@@ -35,34 +35,6 @@
       "date": "Wed, 25 Nov 2026 20:00:00 GMT"
     },
     {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "Privacy Violations in LLMs",
-      "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-      "date": "Mon, 07 Dec 2026 12:03:20 +0000"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
-      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
-      "date": "Fri, 04 Dec 2026 22:03:12 +0000"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
-      "link": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-      "date": "Fri, 04 Dec 2026 12:02:30 +0000"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
-      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "date": "Thu, 03 Dec 2026 12:25:37 +0000"
-    },
-    {
       "source": "SEC",
       "cat": "gobierno",
       "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
@@ -91,32 +63,32 @@
       "date": "Fri, 04 Dec 2026 06:47:02 -0500"
     },
     {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary",
-      "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/",
-      "date": "Mon, 07 Dec 2026 21:49:31 +0000"
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "Privacy Violations in LLMs",
+      "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "date": "Mon, 07 Dec 2026 12:03:20 +0000"
     },
     {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
-      "link": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
-      "date": "Sun, 06 Dec 2026 23:41:50 +0000"
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+      "date": "Fri, 04 Dec 2026 22:03:12 +0000"
     },
     {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "President Trump Delivers Historic Investment in American Technological Dominance",
-      "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/",
-      "date": "Sun, 06 Dec 2026 01:55:30 +0000"
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+      "link": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+      "date": "Fri, 04 Dec 2026 12:02:30 +0000"
     },
     {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
-      "link": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/",
-      "date": "Sat, 05 Dec 2026 02:12:58 +0000"
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "date": "Thu, 03 Dec 2026 12:25:37 +0000"
     },
     {
       "source": "CISA",
@@ -201,6 +173,34 @@
       "title": "PQAI #1: One hash to rule them all — Keccak-256 for Ethereum's post-quantum, post-AI era",
       "link": "https://blog.ethereum.org/en/2026/11/24/pqai-1",
       "date": "Tue, 24 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary",
+      "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/",
+      "date": "Mon, 07 Dec 2026 21:49:31 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
+      "link": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
+      "date": "Sun, 06 Dec 2026 23:41:50 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "President Trump Delivers Historic Investment in American Technological Dominance",
+      "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/",
+      "date": "Sun, 06 Dec 2026 01:55:30 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
+      "link": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/",
+      "date": "Sat, 05 Dec 2026 02:12:58 +0000"
     }
   ]
 }
