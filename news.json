@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07T20:22:23.169Z",
-  "total": 761,
-  "alerts": 253,
+  "updated": "2026-12-07T20:38:23.551Z",
+  "total": 763,
+  "alerts": 251,
   "items": [
     {
       "title": "Robert Kiyosaki menciona un precio de compra de Bitcoin que los datos de mercado no respaldan - Yahoo",
@@ -76,15 +76,15 @@
       "query": "bitcoin"
     },
     {
-      "title": "MicroStrategy compra Bitcoin a su precio más bajo desde 2024 - Yahoo",
-      "pub": "Mon, 07 Dec 2026 13:05:53 GMT",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOXQ3cURONXF4ejBveVZNV0lySEEzWHlsSTFaa0c1dzlEWEcxVXVlZ1BXY0o2bXdqTG9nelZGOFItMmNzdGNUX0tBMTJPQTN3MHdhTkw4STVMTkozS3l0ZjE0VmU4MnZtRVZpWkJLMDRGYW1hSXBFTHNEVUQ3dlVHaUItQ3k4TU5wUWlVVmtaUjZQUWI2WmZJdA?oc=5",
-      "query": "bitcoin"
-    },
-    {
       "title": "Cómo CZ manejó la caída del 37% del precio de Bitcoin mientras Willy Woo y Kiyosaki salían del mercado - BeInCrypto",
       "pub": "Mon, 07 Dec 2026 18:26:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IeUwyNHVGcVFMR1RKU3YtdkFCZGZTaW5GVUNpZDFrSWZwbFREUWNha1N5bHdPVzFjOHhwTFAtRVVEanBBRTh6UTZCN3BZLVNpbjhuTmIzRThzREVBOGJaX2JmTWI5OFZ6X3VSdDQ3cmNBMC13RkNKQw?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "MicroStrategy compra Bitcoin a su precio más bajo desde 2024 - Yahoo",
+      "pub": "Mon, 07 Dec 2026 13:05:53 GMT",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOXQ3cURONXF4ejBveVZNV0lySEEzWHlsSTFaa0c1dzlEWEcxVXVlZ1BXY0o2bXdqTG9nelZGOFItMmNzdGNUX0tBMTJPQTN3MHdhTkw4STVMTkozS3l0ZjE0VmU4MnZtRVZpWkJLMDRGYW1hSXBFTHNEVUQ3dlVHaUItQ3k4TU5wUWlVVmtaUjZQUWI2WmZJdA?oc=5",
       "query": "bitcoin"
     },
     {
@@ -208,6 +208,12 @@
       "query": "bitcoin"
     },
     {
+      "title": "El rebote del bitcoin sigue siendo frágil mientras operadores evalúan riesgos de la IA - Bloomberg Línea",
+      "pub": "Mon, 07 Dec 2026 09:16:54 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSjZWWlRaeFRzZmhNRU9ycDlPVWpqdFVEYjJHdmFvZ29BcDlEOU5rckpoMG1VcDQ0VXg2ZXlSU0pGb0VXa1NjSXNSd0xvWVVaSGVJTXJ1MExtM0RQTkhndTQtUlZmWjYzOGVoZ3ROYldjWFdMRzE0Q25DVnJwWW5kanZjeExCYXd2bUZOZ2hGUlZCLUx2TERyTHdscHkxbmFKQXVPVnFqaDdzRUtZY0NwWjZ0bXYyVjJBdy1fdGlOTnk0OUHSAdcBQVVfeXFMUGVkUVVRTmZ1cmhyN0lVRDI5UXJock95MWszb2hDXy1rUkNBclhYd3RKWV9MS2JnTURnSGZ6Tk5qNWpLZEFNVjNtUTNoMFNPdlRjclhLZTA1Zk1KVlhWTDlZTHo0MnM3RmQzcUVmWE9FZVFKdnNaZE9SZUp5TW1vZG02bUh3ZVVWN1ByTUZRdHAwZE1yNy0wNmN3cGFiWlVab0oweGtfSnFFdGNLbWo5WDlkVWRaV0kyRk5zaFJrR0VBd3Atc3JRNHk4T3VUWnpKZElsazlTVTA?oc=5",
+      "query": "bitcoin"
+    },
+    {
       "title": "BitGo reta a Anthropic con 100 bitcoin y 4 meses después siguen ahí - Pasquale Pillitteri",
       "pub": "Mon, 07 Dec 2026 19:19:29 GMT",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVVUzWmtKT3BDZVZSVUVhZUJxdXd2ZV9iZTNNcGhJOThDRVFmSjFKeUNyR1oxQ3dsT3o2MXMxUXRQb1VOc0Q5d2ctbEJzX2luYTY3ekZ3TmNYLWJtY0x6NEVacDZKQlFOMlhXV3U5Nkx1aFVSZks0NEEtbVk4bGNBU0d3?oc=5",
@@ -235,12 +241,6 @@
       "title": "Bitcoin (BTC) el 7 de diciembre de 2026: rebote frágil tras una semana de liquidaciones - DiarioBitcoin",
       "pub": "Mon, 07 Dec 2026 17:06:07 GMT",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaUFCd0pLcWJoLXpaeURJd21WNTZMQmFRekMydkdGMC1NQndSV1d2QkJWeUIwV0N2MmNiV0Vxd1ZWOXB5UnFDRmJuMkVCekhFU1pMZGVDWjdCbGl4RmRsNm15RWhmaXZsNGhvMmwwSXhLVUloX2llYkFMbXAyOFJIQVJ3UEU4TTl1bGkwWDhQaTMzSWdHdnExb2xydHIySV90cEpkbktJQjNyR3Bvc1BZblprZmRwMVZIWmtkdURyZElrUQ?oc=5",
-      "query": "bitcoin"
-    },
-    {
-      "title": "Bitcoin se mantiene por debajo de los 50.000 $ mientras las acciones de Tesla caen tras el colapso de las conversaciones de fusión con SpaceX - TradingView",
-      "pub": "Mon, 07 Dec 2026 17:17:35 GMT",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FdURGX1dKZlBWSE1kU3RIeklrazVEQWhnZzZDakJpcjNuLUdrX1FxdnZQX0R6Yy1QVnUwNE5mMlVXNUpnR241MDJQTk5qcHBDYlluVXlSVVgyaHlCX2trS3pQV0lxNm1EVFJ2emdNaw?oc=5",
       "query": "bitcoin"
     }
   ],
