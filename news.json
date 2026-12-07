@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07T00:54:53.729Z",
-  "total": 765,
-  "alerts": 247,
+  "updated": "2026-12-07T01:10:53.370Z",
+  "total": 768,
+  "alerts": 249,
   "items": [
     {
       "title": "Robert Kiyosaki menciona un precio de compra de Bitcoin que los datos de mercado no respaldan - Yahoo",
@@ -46,6 +46,12 @@
       "query": "bitcoin"
     },
     {
+      "title": "OTC de criptomonedas: cómo protegerse antes de enviar fondos o tokens - Bitcoin News",
+      "pub": "Sun, 06 Dec 2026 04:31:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTTFPU20xekVDenQ0NExkbGF3bUVnMjM4MHhnLXVJQ09XX214RmVqTHFHdWFpbkVOWnhEbnZVcG5xbjJkazRnM2hickNneVBzMmFVMHdkOW5uMUZCNURXbEg2dF9LS0hTenZHR2d5eGlNcEtpR2NtNENRRnJZbUphX01aTWhDUU1NRUNld1Q5NGFVRExnVGZmWUpwWUx4MExkdVNRMWEwLWpoeEwyZVhadzFKZWl6b3lBcWc?oc=5",
+      "query": "bitcoin"
+    },
+    {
       "title": "Ola de liquidaciones de Bitcoin, «código rojo» de Coinbase: resumen semanal - Bitcoin News",
       "pub": "Sun, 06 Dec 2026 16:31:40 GMT",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSkFsOU1fdTdPLVdHWFRPbWd5UzU2ZVQzTURsRGFvV2hsREluX3hHQVhlMDQzS3RtNE1GbS1BMzZoSFpaQ3c4aHZCRzljOW1KRURhalhFR29WSVk0dEVkMW1CdmtGcF9ndWw3ZkJqQnlvRV9qTjlxU1lVVUJJbDU1VnFtUDltcnpSY0RfZFdOa2tZaUplejdKaWl6UTRMdUpiMFU0WHNCR0U4cG16Snc?oc=5",
@@ -55,12 +61,6 @@
       "title": "John Deaton: compradores de ETF de bitcoin pueden demandar por «FUD» - Bitcoin News",
       "pub": "Sun, 06 Dec 2026 14:31:40 GMT",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVTZDNG1LdEJQNG80ZFNmSklPX2VJRlBqUEVaYnFCdU9BeVhkTU15eTIxVUJmRm05UFJUX0x2MnFxaDdNR1Q2TFVUSVVvU3l1ZVFXTWVoajBvck5HZmp4eFZLUE5hMGFYMzVBaTJLd1lod04zeWN0MXV1eWttWDBXTTB5R2tTbnpPVXg3VVU3d2JPS09lUEJraEFEN3lNMnAxUXhqNGdXV0FhQlpyV0djeFRrclQ4Zw?oc=5",
-      "query": "bitcoin"
-    },
-    {
-      "title": "La defensa cuántica del bitcoin avanza tras pruebas de grandes mineros - Bitcoin News",
-      "pub": "Sun, 06 Dec 2026 20:31:40 GMT",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcHFvSDkwRlNCMjVOdzBLd0FVSTBYcTNqX1dYX2pQOTlGRnJLNnpjWW1reE4wOGVHWlQ4SXFxdjhOSTl4cm5kQW1jQks1NU9DdG1OOWZhV1ZUNXo4MDl6c3VDYVNIakVzR29TVkZFSEN4cGFldS1RZjZtMnJjc3E3akFRSExGS0UxcjBsclc5N2V0UlpjOW9KNDVhQjlBaEQzNWtlak8yc0hsZUNfd0VJ?oc=5",
       "query": "bitcoin"
     },
     {
@@ -100,27 +100,27 @@
       "query": "bitcoin"
     },
     {
+      "title": "El miedo por Bitcoin cae por debajo de los niveles del colapso de FTX: ¿ya tocó fondo? - Yahoo",
+      "pub": "Sun, 06 Dec 2026 18:39:04 GMT",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPanI3cWNVWU5SNVhpck1VNmNkU0dOOTh5NkFka0xraDhmVkdhX3dPV0ZRUGdQRzg2NVlKSGZPS2Vlb0lzai02TUZuZ1l6c1RScmV5cExDREZYMDhlc2VobnJ5WWotN0M4cmRBY2JWcV9DWThoWTl6TEY0S3AyOERqblFLSGN2WW9sU0VuWUJB?oc=5",
+      "query": "bitcoin"
+    },
+    {
       "title": "Bitcoin cae bajo el costo promedio de compra y revive el fantasma de otros mercados bajistas - Yahoo",
       "pub": "Fri, 04 Dec 2026 15:24:09 GMT",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZzBZbmdZcFU1dWxrVTI4TEZ5MFhSRnM5d0lFdHJTV1l2alg1emNEVUVReGFfMjhfYnJUWkVxVG1DZXFHXzFyaGcwclZqbktNLVE3UC01SjJOSEVmaTJiWFQ0Rkd4Q2xkY1RtXzhaSG1hQjJoclJjQXdXbklaYkRuQTMzWnItZ3c5QXRLaWZlTQ?oc=5",
       "query": "bitcoin"
     },
     {
-      "title": "El miedo por Bitcoin cae por debajo de los niveles del colapso de FTX: ¿ya tocó fondo? - BeInCrypto",
-      "pub": "Sun, 06 Dec 2026 18:39:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGajJrSGZxR1FoazNKb1dvVTRXZWE5NW85UFhQbjNoREU5SF9CZ2tSclhZalpFeXNvNDlGd2p1VHZreXM1YzRCMTF6NGtsY1JsQXh1ME51UkNiZHA2bFFBTUxwTVhYdXV3T19ZR0lBVjlEc1d1NEFN?oc=5",
+      "title": "Elon Musk está de acuerdo en que Bitcoin es “extremadamente seguro” frente al riesgo de cifrado cuántico e IA - BeInCrypto",
+      "pub": "Sun, 06 Dec 2026 12:03:41 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMRDctRnBHVWIxdlVwa0pyWm0wWkxaSnV1ekV2X09xNmFrU21tZE9pbDR1YVNPMzNWNzROMVFBQlRLeElLRlhYRTk1ZEwzWlV6MzV3ZlRJMmhRRlJmdWZfVjBsTjhtTThDaE43SGI0c1ZuLUNzT1FDa19B?oc=5",
       "query": "bitcoin"
     },
     {
       "title": "Bitcoin cae por debajo de 50,000 dólares. ¿Ahora ya se despejó el FUD cuántico? - Yahoo",
       "pub": "Fri, 04 Dec 2026 18:11:02 GMT",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaXYwczk1WGhzZHZwN1NNbTZwVHZaaEFvaTQ4SzdNRmZMS0tXNDZ3eTZRdm9OMXVqWjNMSEhNRXdrU2FJYVVYXzBUck5YelJ2RkQwVmlJNWJuc2xnQ0gxX1h6NXFTS3dTdEdrbldhM3N2dE10eUg3VG1wR3ZzTjRlbWRtdnE?oc=5",
-      "query": "bitcoin"
-    },
-    {
-      "title": "Elon Musk está de acuerdo en que Bitcoin es “extremadamente seguro” frente al riesgo de cifrado cuántico e IA - BeInCrypto",
-      "pub": "Sun, 06 Dec 2026 12:03:41 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMRDctRnBHVWIxdlVwa0pyWm0wWkxaSnV1ekV2X09xNmFrU21tZE9pbDR1YVNPMzNWNzROMVFBQlRLeElLRlhYRTk1ZEwzWlV6MzV3ZlRJMmhRRlJmdWZfVjBsTjhtTThDaE43SGI0c1ZuLUNzT1FDa19B?oc=5",
       "query": "bitcoin"
     },
     {
@@ -202,12 +202,6 @@
       "query": "bitcoin"
     },
     {
-      "title": "Bitcoin quantum safe en 64 días, Fisch revela las cuentas - Pasquale Pillitteri",
-      "pub": "Sun, 06 Dec 2026 16:19:49 GMT",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRy03X3RkTHNXX21YRmpOX1MtdDVXQmowdlJucjFibW1USTlScTU3UzR1eEdoNlNGUTZ0ckRRUnVVRHBnNzRWZ05kY2g4dEFoREU0Z0dadEZDRG5odkRXZG1USEZkdGdSa3dCQ2lTckc1Wnc3ZUZVSkpISEVubnlOZnRhQ2xOSlhPSXRnUg?oc=5",
-      "query": "bitcoin"
-    },
-    {
       "title": "¿Qué nos revela el reciente desplome del precio de Bitcoin? - Yahoo Finanzas",
       "pub": "Fri, 04 Dec 2026 06:50:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUUNMMFV4UUNTUnpsbDlvNml3d3QwRWNzcndlcDEtMFBzTk5fRTJ1SDhadlFaYU5HS2Q5enJ3QnIyOGpEZTdQV3ZqbHI3N0JEMU9KS0h6YWVXTENzQjFUX0FJSF9ZdVpBeVk3NURfaDd2bkQ0TDhSYllHUGlwY3NfXzVjTUdYODYtZWJwLTJlSHFqakxFc2lKTUhkaGs?oc=5",
@@ -217,6 +211,12 @@
       "title": "Bitcoin cae por debajo de 54.000 dólares mientras se activan wallets de la era Satoshi: ¿Quién realmente vendió? - Yahoo",
       "pub": "Thu, 03 Dec 2026 09:45:48 GMT",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONElJTXRTWV9sYUhlMVdRX0wtZ2ZvdWJQWjczODlGOWV4QlFKZWRhRmxNbXJtTGZKekVzRGxpZWFqWEo2a1FhZWpVSmlPRFFNMnRkdERpZ05NUVpwNnAwUmNFLXRQTmJMdlZFYXRkWm4zbC0yTG0taml1R2RnWXU4REx5Mjk?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "Bitcoin quantum safe en 64 días, Fisch revela las cuentas - Pasquale Pillitteri",
+      "pub": "Sun, 06 Dec 2026 16:19:49 GMT",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRy03X3RkTHNXX21YRmpOX1MtdDVXQmowdlJucjFibW1USTlScTU3UzR1eEdoNlNGUTZ0ckRRUnVVRHBnNzRWZ05kY2g4dEFoREU0Z0dadEZDRG5odkRXZG1USEZkdGdSa3dCQ2lTckc1Wnc3ZUZVSkpISEVubnlOZnRhQ2xOSlhPSXRnUg?oc=5",
       "query": "bitcoin"
     },
     {
