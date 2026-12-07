@@ -1,39 +1,11 @@
 {
-  "updated": "2026-12-07T11:58:48.214Z",
+  "updated": "2026-12-07T12:04:48.311Z",
   "feeds": {
     "ok": 7,
     "failed": 0
   },
   "alerts": [],
   "latest": [
-    {
-      "source": "Reserva Federal",
-      "cat": "gobierno",
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "date": "Fri, 4 Dec 2026 21:30:00 GMT"
-    },
-    {
-      "source": "Reserva Federal",
-      "cat": "gobierno",
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "date": "Tue, 1 Dec 2026 21:00:00 GMT"
-    },
-    {
-      "source": "Reserva Federal",
-      "cat": "gobierno",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
-    },
-    {
-      "source": "Reserva Federal",
-      "cat": "gobierno",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
-    },
     {
       "source": "CISA",
       "cat": "gobierno",
@@ -93,6 +65,13 @@
     {
       "source": "Bruce Schneier",
       "cat": "experto",
+      "title": "Privacy Violations in LLMs",
+      "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "date": "Mon, 07 Dec 2026 12:03:20 +0000"
+    },
+    {
+      "source": "Bruce Schneier",
+      "cat": "experto",
       "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
       "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
       "date": "Fri, 04 Dec 2026 22:03:12 +0000"
@@ -110,13 +89,6 @@
       "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
       "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
       "date": "Thu, 03 Dec 2026 12:25:37 +0000"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
-      "link": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
-      "date": "Thu, 03 Dec 2026 12:07:51 +0000"
     },
     {
       "source": "Casa Blanca",
@@ -145,6 +117,34 @@
       "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
       "link": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/",
       "date": "Sat, 05 Dec 2026 01:40:31 +0000"
+    },
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "date": "Fri, 4 Dec 2026 21:30:00 GMT"
+    },
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "date": "Tue, 1 Dec 2026 21:00:00 GMT"
+    },
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
+    },
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
     },
     {
       "source": "OpenAI",
