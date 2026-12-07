@@ -27,12 +27,12 @@
     border:2px solid var(--accent); padding:14px 16px; margin-bottom:16px;
     display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;
   }
-  header h1{font-size:18px; letter-spacing:1px; font-weight:700;}
+  header h1{font-size:20px; letter-spacing:1px; font-weight:700;}
   header h1 span{color:var(--accent);}
-  #clock{color:var(--dim); font-size:12px; text-align:right; line-height:1.5;}
+  #clock{color:var(--dim); font-size:14px; text-align:right; line-height:1.5;}
   .head-right{display:flex; flex-direction:column; align-items:flex-end; gap:4px;}
-  .pnl-head{font-size:14px; font-weight:700; letter-spacing:0.5px;}
-  .balance-head{font-size:12px; color:var(--dim); font-weight:600;}
+  .pnl-head{font-size:20px; font-weight:700; letter-spacing:0.5px;}
+  .balance-head{font-size:16px; color:var(--dim); font-weight:600;}
   .theme-btn{background:var(--panel2); border:1px solid var(--line); color:var(--txt); font-family:inherit; font-size:11px; padding:5px 10px; cursor:pointer; letter-spacing:1px; border-radius:3px;}
   .theme-btn:hover{border-color:var(--accent);}
   .grid{display:grid; gap:12px; grid-template-columns:repeat(auto-fill,minmax(150px,1fr));}
@@ -40,14 +40,14 @@
     background:var(--panel); border:1px solid var(--line); padding:12px;
     display:flex; flex-direction:column; gap:6px; min-height:96px;
   }
-  .card .sym{font-size:11px; color:var(--dim); letter-spacing:1px; text-transform:uppercase;}
-  .card .price{font-size:20px; font-weight:700; letter-spacing:-0.5px;}
-  .card .chg{font-size:12px; font-weight:600;}
-  .card .hl{font-size:9px; color:var(--faint); line-height:1.5;}
+  .card .sym{font-size:13px; color:var(--dim); letter-spacing:1px; text-transform:uppercase;}
+  .card .price{font-size:24px; font-weight:700; letter-spacing:-0.5px;}
+  .card .chg{font-size:14px; font-weight:600;}
+  .card .hl{font-size:11px; color:var(--faint); line-height:1.5;}
   .up{color:var(--up);} .down{color:var(--down);}
   section{margin-bottom:16px;}
   .sec-title{
-    font-size:11px; color:var(--dim); letter-spacing:2px; text-transform:uppercase;
+    font-size:13px; color:var(--dim); letter-spacing:2px; text-transform:uppercase;
     border-left:3px solid var(--accent); padding-left:8px; margin-bottom:10px;
   }
   .panel{background:var(--panel); border:1px solid var(--line); padding:14px;}
@@ -61,14 +61,14 @@
   /* stats row */
   .stats{display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px;}
   .stat{border:1px solid var(--line); background:var(--panel2); padding:12px;}
-  .stat .k{font-size:10px; color:var(--dim); letter-spacing:1px; text-transform:uppercase;}
-  .stat .v{font-size:18px; font-weight:700; margin-top:4px;}
+  .stat .k{font-size:12px; color:var(--dim); letter-spacing:1px; text-transform:uppercase;}
+  .stat .v{font-size:22px; font-weight:700; margin-top:4px;}
   /* gráfico BTC */
   .chart-panel{margin-bottom:12px;}
   .chart-head{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;}
-  .chart-head span{font-size:12px; color:var(--dim); font-weight:600;}
+  .chart-head span{font-size:14px; color:var(--dim); font-weight:600;}
   .chart-left{display:flex; flex-direction:column; gap:2px;}
-  .big-price{font-size:38px; font-weight:700; letter-spacing:-1.5px; line-height:1;}
+  .big-price{font-size:52px; font-weight:700; letter-spacing:-1.5px; line-height:1;}
   .chart-tf{display:flex; gap:4px; flex-wrap:wrap;}
   .chart-tf button{background:transparent; border:1px solid var(--line); color:var(--dim); font-family:inherit; font-size:10px; padding:4px 10px; cursor:pointer; letter-spacing:1px;}
   .chart-tf button.on{background:var(--accent); color:var(--accent-ink); border-color:var(--accent); font-weight:700;}
@@ -80,13 +80,25 @@
   .act-badge{background:var(--accent); color:var(--accent-ink); font-size:10px; padding:2px 6px; font-weight:700; letter-spacing:1px;}
   .act-monitor{font-size:11px; color:var(--dim); margin-bottom:10px;}
   .act-events{list-style:none;}
-  .act-events li{font-size:11px; line-height:1.7; border-left:2px solid var(--line); padding-left:10px; margin-bottom:8px;}
+  .act-events li{font-size:13px; line-height:1.7; border-left:2px solid var(--line); padding-left:10px; margin-bottom:8px;}
   .act-time{color:var(--faint); font-size:10px; margin-right:6px;}
   .act-type{color:var(--accent); font-size:10px; text-transform:uppercase; letter-spacing:1px; margin-right:6px;}
   .act-updated{font-size:9px; color:var(--faint); margin-top:8px; border-top:1px solid var(--line); padding-top:6px;}
   footer{color:var(--faint); font-size:10px; margin-top:20px; border-top:1px solid var(--line); padding-top:10px;}
   .blink{animation:blink 1.2s infinite;}
   @keyframes blink{50%{opacity:.35;}}
+  /* móvil: letras más grandes + layout apilado */
+  @media (max-width:640px){
+    body{padding:10px;}
+    header{flex-direction:column; align-items:stretch;}
+    .head-right{width:100%; flex-direction:row; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;}
+    .pnl-head{font-size:22px;}
+    .big-price{font-size:44px;}
+    .chart-tf button{font-size:13px; padding:8px 12px;}
+    .grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));}
+    .card .price{font-size:26px;}
+    .theme-btn{font-size:13px; padding:8px 12px;}
+  }
 </style>
 </head>
 <body>
@@ -234,6 +246,17 @@
   };
   let chartTf = '7D';
 
+  // Entradas de compra de Leo (para marcar en el gráfico)
+  const BUYS = [
+    { time: '2026-12-04T03:21:00Z', price: 51080, label: 'Compra #1' },
+    { time: '2026-12-04T20:25:00Z', price: 48340, label: 'Compra #2' },
+    { time: '2026-12-06T12:42:00Z', price: 47275, label: 'Chivo' },
+  ];
+  const ENTRY_LINES = [
+    { price: 48340, label: 'Binance' },
+    { price: 47275, label: 'Chivo' },
+  ];
+
   async function loadChart(){
     const tf = CHART_TF[chartTf];
     $('#chartTitle').textContent = 'BTC/USDT · ' + tf.label;
@@ -247,7 +270,7 @@
   }
 
   let chartSeries = { closes: [], times: [] };
-  let chartGeom = { W: 0, H: 240, pad: 20, min: 0, max: 1, labelCol: '#888', gridCol: '#1c1c1c', col: '#00c87a' };
+  let chartGeom = { W: 0, H: 240, pad: 20, min: 0, max: 1, range: 1, labelCol: '#888', gridCol: '#1c1c1c', col: '#00c87a', amberCol: '#ffb020' };
 
   function drawChart(data, times){
     chartSeries = { closes: data, times: times || [] };
@@ -264,6 +287,7 @@
     const labelCol = (cs.getPropertyValue('--chart-label')||'#8a8a8a').trim();
     const upCol = (cs.getPropertyValue('--up')||'#00c87a').trim();
     const downCol = (cs.getPropertyValue('--down')||'#ff3b30').trim();
+    const amberCol = (cs.getPropertyValue('--amber')||'#ffb020').trim();
 
     const min = Math.min(...data), max = Math.max(...data);
     const range = (max - min) || 1;
@@ -271,7 +295,7 @@
     const up = data[data.length-1] >= data[0];
     const col = up ? upCol : downCol;
 
-    chartGeom = { W, H, pad, min, max, labelCol, gridCol, col };
+    chartGeom = { W, H, pad, min, max, range, labelCol, gridCol, col, amberCol };
 
     const px = i => pad + (i/(data.length-1)) * (W - pad*2);
     const py = v => pad + (1 - (v-min)/range) * (H - pad*2);
@@ -304,6 +328,45 @@
     ctx.fillStyle = labelCol; ctx.font = '10px monospace';
     ctx.fillText('max $'+max.toLocaleString('en-US',{maximumFractionDigits:0}), pad, pad-6);
     ctx.fillText('min $'+min.toLocaleString('en-US',{maximumFractionDigits:0}), pad, H-4);
+
+    // líneas de entrada + puntos de compra
+    drawEntries(ctx, times);
+  }
+
+  // dibuja líneas horizontales de entrada + puntos de compra
+  function drawEntries(ctx, times){
+    const { W, H, pad, min, max, range, amberCol } = chartGeom;
+    const t0 = times[0], t1 = times[times.length-1];
+    const span = (t1 - t0) || 1;
+    // líneas horizontales de entrada
+    ENTRY_LINES.forEach(en => {
+      if(en.price < min || en.price > max) return;
+      const y = pad + (1 - (en.price-min)/range) * (H - pad*2);
+      ctx.strokeStyle = amberCol; ctx.setLineDash([5,4]); ctx.lineWidth = 1.2;
+      ctx.beginPath(); ctx.moveTo(pad, y); ctx.lineTo(W-pad, y); ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.font = 'bold 10px monospace';
+      const lbl = en.label+' $'+en.price.toLocaleString('en-US',{maximumFractionDigits:0});
+      const tw = ctx.measureText(lbl).width + 10;
+      ctx.fillStyle = amberCol;
+      ctx.fillText(lbl, W-pad-tw, y-4);
+    });
+    // puntos de compra
+    BUYS.forEach(b => {
+      const bt = new Date(b.time).getTime();
+      if(isNaN(bt) || bt < t0 || bt > t1) return;
+      if(b.price < min || b.price > max) return;
+      const x = pad + ((bt - t0)/span) * (W - pad*2);
+      const y = pad + (1 - (b.price-min)/range) * (H - pad*2);
+      ctx.beginPath(); ctx.arc(x, y, 5, 0, Math.PI*2);
+      ctx.fillStyle = amberCol; ctx.fill();
+      ctx.lineWidth = 2; ctx.strokeStyle = '#ffffff'; ctx.stroke();
+      ctx.font = 'bold 9px monospace';
+      ctx.fillStyle = amberCol;
+      const lw = ctx.measureText(b.label).width;
+      let lx = x + 8; if(lx + lw > W - pad) lx = x - lw - 8;
+      ctx.fillText(b.label, lx, y - 6);
+    });
   }
 
   // indicador de selección (crosshair): seguí el dedo/ratón para ver precio + fecha de cada punto
