@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T09:58:48.376Z",
+  "updated": "2026-12-07T10:04:48.151Z",
   "feeds": {
     "ok": 7,
     "failed": 0
@@ -119,34 +119,6 @@
       "date": "Sat, 05 Dec 2026 01:40:31 +0000"
     },
     {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "date": "Sat, 05 Dec 2026 09:00:00 GMT"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Expanding AI access for California’s public servants",
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
-      "date": "Fri, 04 Dec 2026 16:00:00 GMT"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "How we measure alignment",
-      "link": "https://openai.com/index/how-we-measure-alignment",
-      "date": "Thu, 03 Dec 2026 12:00:00 GMT"
-    },
-    {
       "source": "SEC",
       "cat": "gobierno",
       "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
@@ -173,6 +145,34 @@
       "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
       "date": "Tue, 01 Dec 2026 16:00:52 -0500"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "date": "Sat, 05 Dec 2026 09:00:00 GMT"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Expanding AI access for California’s public servants",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "date": "Fri, 04 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "date": "Fri, 04 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "How we measure alignment",
+      "link": "https://openai.com/index/how-we-measure-alignment",
+      "date": "Thu, 03 Dec 2026 12:00:00 GMT"
     },
     {
       "source": "Ethereum Foundation",
