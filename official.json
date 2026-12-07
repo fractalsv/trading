@@ -1,11 +1,39 @@
 {
-  "updated": "2026-12-06T23:58:48.213Z",
+  "updated": "2026-12-07T00:04:48.124Z",
   "feeds": {
-    "ok": 6,
-    "failed": 1
+    "ok": 7,
+    "failed": 0
   },
   "alerts": [],
   "latest": [
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "date": "Fri, 4 Dec 2026 21:30:00 GMT"
+    },
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "date": "Tue, 1 Dec 2026 21:00:00 GMT"
+    },
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
+    },
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
+    },
     {
       "source": "CISA",
       "cat": "gobierno",
@@ -93,6 +121,13 @@
     {
       "source": "Casa Blanca",
       "cat": "gobierno",
+      "title": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
+      "link": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
+      "date": "Sun, 06 Dec 2026 23:41:50 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
       "title": "President Trump Delivers Historic Investment in American Technological Dominance",
       "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/",
       "date": "Sun, 06 Dec 2026 01:55:30 +0000"
@@ -110,13 +145,6 @@
       "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
       "link": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/",
       "date": "Sat, 05 Dec 2026 01:40:31 +0000"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "Fact Sheet: President Donald J. Trump Preserves American Icon John Wayne’s Legacy Against Radicals Who Seek to Tear Down American Culture",
-      "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-preserves-american-icon-john-waynes-legacy-against-radicals-who-seek-to-tear-down-american-culture/",
-      "date": "Sat, 05 Dec 2026 01:24:08 +0000"
     },
     {
       "source": "OpenAI",
