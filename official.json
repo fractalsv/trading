@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:22:19.152Z",
+  "updated": "2026-12-08T15:28:18.838Z",
   "feeds": {
     "ok": 7,
     "failed": 0
@@ -91,34 +91,6 @@
       "date": "Mon, 02 Nov 26 12:00:00 +0000"
     },
     {
-      "source": "SEC",
-      "cat": "gobierno",
-      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-      "date": "Tue, 08 Dec 2026 07:10:05 -0500"
-    },
-    {
-      "source": "SEC",
-      "cat": "gobierno",
-      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-      "date": "Mon, 07 Dec 2026 12:58:00 -0500"
-    },
-    {
-      "source": "SEC",
-      "cat": "gobierno",
-      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-      "date": "Mon, 07 Dec 2026 12:09:00 -0500"
-    },
-    {
-      "source": "SEC",
-      "cat": "gobierno",
-      "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
-      "date": "Fri, 04 Dec 2026 08:55:00 -0500"
-    },
-    {
       "source": "Casa Blanca",
       "cat": "gobierno",
       "title": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary",
@@ -147,32 +119,32 @@
       "date": "Sat, 05 Dec 2026 02:12:58 +0000"
     },
     {
-      "source": "Ethereum Foundation",
-      "cat": "cripto",
-      "title": "A security warning about the BN254 curve",
-      "link": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT"
+      "source": "SEC",
+      "cat": "gobierno",
+      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "date": "Tue, 08 Dec 2026 09:06:33 -0500"
     },
     {
-      "source": "Ethereum Foundation",
-      "cat": "cripto",
-      "title": "Glamsterdam Hoodi Testnet Reschedule",
-      "link": "https://blog.ethereum.org/en/2026/12/01/glamsterdam-hoodi-reschedule",
-      "date": "Tue, 01 Dec 2026 00:00:00 GMT"
+      "source": "SEC",
+      "cat": "gobierno",
+      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "date": "Tue, 08 Dec 2026 07:10:05 -0500"
     },
     {
-      "source": "Ethereum Foundation",
-      "cat": "cripto",
-      "title": "Devcon 8 India Recap: Four Days in Mumbai, and What's Next",
-      "link": "https://blog.ethereum.org/en/2026/11/25/devcon-mumbai-wrap",
-      "date": "Wed, 25 Nov 2026 00:00:00 GMT"
+      "source": "SEC",
+      "cat": "gobierno",
+      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+      "date": "Mon, 07 Dec 2026 12:58:00 -0500"
     },
     {
-      "source": "Ethereum Foundation",
-      "cat": "cripto",
-      "title": "PQAI #1: One hash to rule them all — Keccak-256 for Ethereum's post-quantum, post-AI era",
-      "link": "https://blog.ethereum.org/en/2026/11/24/pqai-1",
-      "date": "Tue, 24 Nov 2026 00:00:00 GMT"
+      "source": "SEC",
+      "cat": "gobierno",
+      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+      "date": "Mon, 07 Dec 2026 12:09:00 -0500"
     },
     {
       "source": "OpenAI",
@@ -201,6 +173,34 @@
       "title": "Sierra completes 3 months of work in 2 days with Codex",
       "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
       "date": "Fri, 04 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "source": "Ethereum Foundation",
+      "cat": "cripto",
+      "title": "A security warning about the BN254 curve",
+      "link": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "source": "Ethereum Foundation",
+      "cat": "cripto",
+      "title": "Glamsterdam Hoodi Testnet Reschedule",
+      "link": "https://blog.ethereum.org/en/2026/12/01/glamsterdam-hoodi-reschedule",
+      "date": "Tue, 01 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "source": "Ethereum Foundation",
+      "cat": "cripto",
+      "title": "Devcon 8 India Recap: Four Days in Mumbai, and What's Next",
+      "link": "https://blog.ethereum.org/en/2026/11/25/devcon-mumbai-wrap",
+      "date": "Wed, 25 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "source": "Ethereum Foundation",
+      "cat": "cripto",
+      "title": "PQAI #1: One hash to rule them all — Keccak-256 for Ethereum's post-quantum, post-AI era",
+      "link": "https://blog.ethereum.org/en/2026/11/24/pqai-1",
+      "date": "Tue, 24 Nov 2026 00:00:00 GMT"
     }
   ]
 }
