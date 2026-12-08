@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T23:48:11.344Z",
+  "updated": "2026-12-08T23:54:11.415Z",
   "feeds": {
     "ok": 7,
     "failed": 0
@@ -119,34 +119,6 @@
       "date": "Mon, 02 Nov 26 12:00:00 +0000"
     },
     {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "ICYMI: VP’s Task Force Exposes Another Massive Fraud Scheme Run by Illegal Aliens",
-      "link": "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens/",
-      "date": "Tue, 08 Dec 2026 22:40:12 +0000"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children’s National Hospital",
-      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/",
-      "date": "Tue, 08 Dec 2026 21:31:59 +0000"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
-      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/",
-      "date": "Tue, 08 Dec 2026 19:27:48 +0000"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.",
-      "link": "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/",
-      "date": "Tue, 08 Dec 2026 17:37:53 +0000"
-    },
-    {
       "source": "OpenAI",
       "cat": "IA",
       "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -201,6 +173,34 @@
       "title": "Devcon 8 India Recap: Four Days in Mumbai, and What's Next",
       "link": "https://blog.ethereum.org/en/2026/11/25/devcon-mumbai-wrap",
       "date": "Wed, 25 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "ICYMI: VP’s Task Force Exposes Another Massive Fraud Scheme Run by Illegal Aliens",
+      "link": "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens/",
+      "date": "Tue, 08 Dec 2026 22:40:12 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children’s National Hospital",
+      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/",
+      "date": "Tue, 08 Dec 2026 21:31:59 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
+      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/",
+      "date": "Tue, 08 Dec 2026 19:27:48 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.",
+      "link": "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/",
+      "date": "Tue, 08 Dec 2026 17:37:53 +0000"
     }
   ]
 }
