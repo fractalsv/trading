@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T21:12:11.362Z",
+  "updated": "2026-12-08T21:18:11.524Z",
   "feeds": {
     "ok": 7,
     "failed": 0
@@ -91,34 +91,6 @@
       "date": "Mon, 02 Nov 26 12:00:00 +0000"
     },
     {
-      "source": "SEC",
-      "cat": "gobierno",
-      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-      "date": "Tue, 08 Dec 2026 09:06:33 -0500"
-    },
-    {
-      "source": "SEC",
-      "cat": "gobierno",
-      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-      "date": "Tue, 08 Dec 2026 07:10:05 -0500"
-    },
-    {
-      "source": "SEC",
-      "cat": "gobierno",
-      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-      "date": "Mon, 07 Dec 2026 12:58:00 -0500"
-    },
-    {
-      "source": "SEC",
-      "cat": "gobierno",
-      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-      "date": "Mon, 07 Dec 2026 12:09:00 -0500"
-    },
-    {
       "source": "Casa Blanca",
       "cat": "gobierno",
       "title": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
@@ -145,6 +117,34 @@
       "title": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
       "link": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
       "date": "Sun, 06 Dec 2026 23:41:50 +0000"
+    },
+    {
+      "source": "SEC",
+      "cat": "gobierno",
+      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "date": "Tue, 08 Dec 2026 09:06:33 -0500"
+    },
+    {
+      "source": "SEC",
+      "cat": "gobierno",
+      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "date": "Tue, 08 Dec 2026 07:10:05 -0500"
+    },
+    {
+      "source": "SEC",
+      "cat": "gobierno",
+      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+      "date": "Mon, 07 Dec 2026 12:58:00 -0500"
+    },
+    {
+      "source": "SEC",
+      "cat": "gobierno",
+      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+      "date": "Mon, 07 Dec 2026 12:09:00 -0500"
     },
     {
       "source": "OpenAI",
