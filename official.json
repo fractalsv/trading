@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:16:18.681Z",
+  "updated": "2026-12-08T08:22:18.764Z",
   "feeds": {
     "ok": 7,
     "failed": 0
@@ -63,34 +63,6 @@
       "date": "Fri, 04 Dec 2026 06:47:02 -0500"
     },
     {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "Privacy Violations in LLMs",
-      "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-      "date": "Mon, 07 Dec 2026 12:03:20 +0000"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
-      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
-      "date": "Fri, 04 Dec 2026 22:03:12 +0000"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
-      "link": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-      "date": "Fri, 04 Dec 2026 12:02:30 +0000"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
-      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "date": "Thu, 03 Dec 2026 12:25:37 +0000"
-    },
-    {
       "source": "Casa Blanca",
       "cat": "gobierno",
       "title": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary",
@@ -145,6 +117,34 @@
       "title": "CISA Kicks Off Critical Infrastructure Security and Resilience Month 2026",
       "link": "https://www.cisa.gov/news-events/news/cisa-kicks-critical-infrastructure-security-and-resilience-month-2026",
       "date": "Mon, 02 Nov 26 12:00:00 +0000"
+    },
+    {
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "Privacy Violations in LLMs",
+      "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "date": "Mon, 07 Dec 2026 12:03:20 +0000"
+    },
+    {
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+      "date": "Fri, 04 Dec 2026 22:03:12 +0000"
+    },
+    {
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+      "link": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+      "date": "Fri, 04 Dec 2026 12:02:30 +0000"
+    },
+    {
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "date": "Thu, 03 Dec 2026 12:25:37 +0000"
     },
     {
       "source": "OpenAI",
