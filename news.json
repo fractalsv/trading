@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-08T13:10:23.027Z",
-  "total": 761,
-  "alerts": 249,
+  "updated": "2026-12-08T13:26:23.235Z",
+  "total": 763,
+  "alerts": 255,
   "items": [
     {
       "title": "¿Por qué el minero de Bitcoin Ionic Digital vendió todos sus BTC? - Yahoo",
@@ -34,27 +34,27 @@
       "query": "bitcoin"
     },
     {
-      "title": "Bitcoin se blinda ante la computación cuántica con un sistema que responde en dos segundos - Infobae",
-      "pub": "Mon, 07 Dec 2026 11:48:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU1NIelFsR1J5QVF0U0psN3ZieVU4N1EwZm9vWmhzQUpLZFVGWktzMUpRQWNVRVB5Q0REX3FPVEpZZ3dpQmV5OV9sUUlyREpBWGNhNjJvWndJMnRTYndnd2daSW1PbE01ZWtUS2JqU08wYk5sWjRXRUZlRHJiLS1zcHNGejc3bWo4LWdjWFpCWDhaRThMNGN6WWJfNnN2dU9DZzdQdldhbF9rOVM2amZPZXZXT3Nsc0R2M3Y3dW1pR3RFY1pYTy0wMm9vQVPSAecBQVVfeXFMTUV5a2ZfdnNKYm9kMXc0c05VbExFbDdZVEZPT1plbnpRYUI4aHl0OGN2Nmw4QWhZRHpYQldSbFdHQ2xySndEenZSSVlxR095THlFNjE0NUktdnJNSEZwSDFodTFKanVFeWZ3cmliRmdNb2FCT0I2MW1CSUVPZFd0elJKa0l0bzRyWlR4X2F0dlczTF9abVg1U1M3NUJIRTdCN19MQ2xtOV91M01mZG1RUlNITzBrQlFVeDIweWtRV1R1dXRJR3Z6SEhuUjBtZ0pvVFJESlg5WWo5NHFkSXJXZE1ZQ3MtV3Y0?oc=5",
-      "query": "bitcoin"
-    },
-    {
       "title": "El mercado bajista más largo de Bitcoin podría tardar años en recuperarse. - Quartz",
       "pub": "Tue, 08 Dec 2026 12:54:33 GMT",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsWTF1emgtSlFNLWNTYldHc05FY0VGanR1dE8xV0hxdHNqOGhnS1VldGplMUxETGw1eW9nc0NMNExvZ1M3d05XMzM0QW83WVhVZlFfYkUwdnQzSU9IUHRaQUFJb2VKcm4xVEFRT3dwWHpMaE5UdEE?oc=5",
       "query": "bitcoin"
     },
     {
-      "title": "Bitcoin Core developers prioritize post-quantum signature proposals by January - TradingView",
-      "pub": "Sun, 06 Dec 2026 20:11:30 GMT",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWWlXMU9VZWpJcHhtNzZxS3pMcWRJQVh6R0dLQlZjakI4bF9DQmRZdm5lX1ZQYlZKRGhtUTFvanR0QnlSNHRPbzY0cWtjcUZRVXhKX1VYS2VtZzdUb0JuckhZRm93Tm9UbUNKQnA0MVczYllqR2tFXzJEWkI0UUNsT05rTGt3UmxLZDBscjM2bDZiNy1UNkRvdzB0ajBVUnRkY2pFWnhZX0pKVXZTTkdaeG1TTmRBRVltZkdjbFViZzVHUzl3SlJJblkwc1N5VFpISF9JZ01XVzBnb2s?oc=5",
+      "title": "Bitcoin se blinda ante la computación cuántica con un sistema que responde en dos segundos - Infobae",
+      "pub": "Mon, 07 Dec 2026 11:48:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU1NIelFsR1J5QVF0U0psN3ZieVU4N1EwZm9vWmhzQUpLZFVGWktzMUpRQWNVRVB5Q0REX3FPVEpZZ3dpQmV5OV9sUUlyREpBWGNhNjJvWndJMnRTYndnd2daSW1PbE01ZWtUS2JqU08wYk5sWjRXRUZlRHJiLS1zcHNGejc3bWo4LWdjWFpCWDhaRThMNGN6WWJfNnN2dU9DZzdQdldhbF9rOVM2amZPZXZXT3Nsc0R2M3Y3dW1pR3RFY1pYTy0wMm9vQVPSAecBQVVfeXFMTUV5a2ZfdnNKYm9kMXc0c05VbExFbDdZVEZPT1plbnpRYUI4aHl0OGN2Nmw4QWhZRHpYQldSbFdHQ2xySndEenZSSVlxR095THlFNjE0NUktdnJNSEZwSDFodTFKanVFeWZ3cmliRmdNb2FCT0I2MW1CSUVPZFd0elJKa0l0bzRyWlR4X2F0dlczTF9abVg1U1M3NUJIRTdCN19MQ2xtOV91M01mZG1RUlNITzBrQlFVeDIweWtRV1R1dXRJR3Z6SEhuUjBtZ0pvVFJESlg5WWo5NHFkSXJXZE1ZQ3MtV3Y0?oc=5",
       "query": "bitcoin"
     },
     {
       "title": "Diez desarrolladores de Bitcoin dan a conocer un plan para retirar el diseño «Curve» de Bitcoin - Bitcoin News",
       "pub": "Tue, 08 Dec 2026 04:45:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWG5GeWlOMWM0b1ljVGRTZ19fMXlQd0U5UWF0S0xPZTJJMEVLTVczQmFjdV9LT1ktNERoU1NLN1otcHJjREdrVXR4Vmp0ZWhsTmU5VDI2ZUZKVjZHTFZ2SFgzODFVYmlINlNqTDlKZGR3LXFUTGlQTjhhUFhlMVctdTZYTFZSWWNIQ1VNMmtqV3A5VUlYaDZOWVBXWk03RE9aWTZrUHJFdTVlZkZRZlo4V0pDN3hjR0pzbUZNZk5GaE5RU3FQRl9GSHpCRQ?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "Bitcoin Core developers prioritize post-quantum signature proposals by January - TradingView",
+      "pub": "Sun, 06 Dec 2026 20:11:30 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWWlXMU9VZWpJcHhtNzZxS3pMcWRJQVh6R0dLQlZjakI4bF9DQmRZdm5lX1ZQYlZKRGhtUTFvanR0QnlSNHRPbzY0cWtjcUZRVXhKX1VYS2VtZzdUb0JuckhZRm93Tm9UbUNKQnA0MVczYllqR2tFXzJEWkI0UUNsT05rTGt3UmxLZDBscjM2bDZiNy1UNkRvdzB0ajBVUnRkY2pFWnhZX0pKVXZTTkdaeG1TTmRBRVltZkdjbFViZzVHUzl3SlJJblkwc1N5VFpISF9JZ01XVzBnb2s?oc=5",
       "query": "bitcoin"
     },
     {
@@ -172,15 +172,15 @@
       "query": "bitcoin"
     },
     {
-      "title": "El alcista de Bitcoin Willy Woo vende el 80% de sus holdings meses después de declarar el suelo - Yahoo",
-      "pub": "Sat, 05 Dec 2026 07:11:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT0dpYnBUMzhvTGt5aEotQ3Q5dkE5QVlDX1VndFFkdEdyM21rTGw4anA0MUIxT2t6aXJPODAwbmxYaTBIMk5ONExCVU5ld2JMTktwOEVEN3BzQ2lIbzZ0WDZUc1pvUU1VbGRZcUZUWUNBWGN1WDRCUnUzclk4Zm9WT1FNdmFiRmxBbTlMVA?oc=5",
-      "query": "bitcoin"
-    },
-    {
       "title": "Más de 100 personas buscan Bitcoin en la basura al final de la Semana del Arte de Miami - López-Dóriga Digital",
       "pub": "Tue, 08 Dec 2026 06:04:13 GMT",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdGppX1BvcmtGOTNuNnhwYlk1X0lhaDFlYzdXWlRSREJBVHlrTnd4RWpIdHR0SjVEZFhlYmFiWEM2QlFiTkZHVE5PazZiVlJFbE9pbHk0alBxYVBKWjlSQ29lbk5Iakl2QTVHdHlvTkpYb1ZWbGo2a05sRW5MS1c1WHRlbzltZURhemNFR0xORHhCVGR4bE9NWlFMZVBSZFQ0UzFHZldCZXUwWWFaM1BoTGVXQ3BxVURxWXlFbXhZT0lXc3Nk?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "El alcista de Bitcoin Willy Woo vende el 80% de sus holdings meses después de declarar el suelo - Yahoo",
+      "pub": "Sat, 05 Dec 2026 07:11:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT0dpYnBUMzhvTGt5aEotQ3Q5dkE5QVlDX1VndFFkdEdyM21rTGw4anA0MUIxT2t6aXJPODAwbmxYaTBIMk5ONExCVU5ld2JMTktwOEVEN3BzQ2lIbzZ0WDZUc1pvUU1VbGRZcUZUWUNBWGN1WDRCUnUzclk4Zm9WT1FNdmFiRmxBbTlMVA?oc=5",
       "query": "bitcoin"
     },
     {
@@ -202,15 +202,15 @@
       "query": "bitcoin"
     },
     {
-      "title": "Analistas advirtieron sobre el riesgo de que Bitcoin se desplome hasta $36.000 y toque fondo en 2027 - Incrypted",
-      "pub": "Tue, 08 Dec 2026 12:51:27 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTm5yVWVwNTZZRmdRdEVUd3BPN252UjVxVGpGZ1h6R0ZlalNaWjItM192V1BvaGZza2c3bktfNkRBYVZJYUdoNk1tT3RybUtER1RsT0o4Vmp3MVRrRUNZRDZoRTZMekE4UUhxdFZOT3huTVJYYWJycndmS3d4U2ozcEd5N005ellvNVNQSFBVQ0ZXS0R6Qk1sTjRWMnJGN25na3RsbkEwTUtGUkdPZmtRbmVXdHVDak1pZkJQSVJxeGlCRmc?oc=5",
-      "query": "bitcoin"
-    },
-    {
       "title": "El saldo de Bitcoin con claves públicas visibles cae 3.7 % en una semana, según Galaxy - https://fomoera.com/",
       "pub": "Tue, 08 Dec 2026 04:54:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lLVNmUWVOYU1RT3FsVzI3M0RsN05DbGFEazZuOHlSbDI0cGRBMVY0UlFJNi1qNFFiaFJKV0tnYnpJbGRtLVlWY3NrUUk3aFpJSms5WXdzeXB3eDdodDFFZDdTYi1aLXRkNm9FZm5B?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "Analistas advirtieron sobre el riesgo de que Bitcoin se desplome hasta $36.000 y toque fondo en 2027 - Incrypted",
+      "pub": "Tue, 08 Dec 2026 12:51:27 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTm5yVWVwNTZZRmdRdEVUd3BPN252UjVxVGpGZ1h6R0ZlalNaWjItM192V1BvaGZza2c3bktfNkRBYVZJYUdoNk1tT3RybUtER1RsT0o4Vmp3MVRrRUNZRDZoRTZMekE4UUhxdFZOT3huTVJYYWJycndmS3d4U2ozcEd5N005ellvNVNQSFBVQ0ZXS0R6Qk1sTjRWMnJGN25na3RsbkEwTUtGUkdPZmtRbmVXdHVDak1pZkJQSVJxeGlCRmc?oc=5",
       "query": "bitcoin"
     },
     {
@@ -226,15 +226,15 @@
       "query": "bitcoin"
     },
     {
-      "title": "Justin Mateen declara una participación del 6.1% en American Bitcoin Corp. - TradingView",
-      "pub": "Tue, 08 Dec 2026 02:06:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GaG52VjlfRTN3S0Roa3JORXQ0cmsxbFRLVlZCQmlZVVJlMEI3YVcyc3cwZFNtby04Q2U5ZFBidGNXTzFlTktZbXk2ZzZ2WnVvdXlhSkw1Q2dfaEFxS24yc3lpYmRFX3lOSWdoMw?oc=5",
-      "query": "bitcoin"
-    },
-    {
       "title": "Bitcoin rebota en la apertura de Wall Street mientras los CEOs cripto calman los temores sobre el cifrado - Yahoo",
       "pub": "Thu, 03 Dec 2026 17:29:54 GMT",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdVRGdnZoRnQ4Z01xaEtUUG1qV0N3cWg4cGZ5UUZNd183QlR2M051eU14SnVROXRpbnViRTlBS1hNY3NTQ1Jlekp3d3NiT21xYnkzZkUxTnp1Z2pzcVhSUzZEVGlGLV9XSWhnd1llZTJLLVh3VWllTms5cjJraldJZjA1OWhYcFI0d0ZTdllVT3AzZw?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "Justin Mateen declara una participación del 6.1% en American Bitcoin Corp. - TradingView",
+      "pub": "Tue, 08 Dec 2026 02:06:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GaG52VjlfRTN3S0Roa3JORXQ0cmsxbFRLVlZCQmlZVVJlMEI3YVcyc3cwZFNtby04Q2U5ZFBidGNXTzFlTktZbXk2ZzZ2WnVvdXlhSkw1Q2dfaEFxS24yc3lpYmRFX3lOSWdoMw?oc=5",
       "query": "bitcoin"
     },
     {
@@ -288,12 +288,6 @@
       "query": "bitcoin"
     },
     {
-      "title": "MicroStrategy compra Bitcoin a su precio más bajo desde 2024 - BeInCrypto",
-      "pub": "Mon, 07 Dec 2026 13:35:03 GMT",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdDFVUk9YMHNvUElvS1VuQU5uOHV4VFJjX2FlR1hRWnIwQ09uMm5HcEVUdUlHU2d6Q2xnMkpGdXFuMXdEZnlWLTVkVV9HVy1qN2VQMGZkcV9wUEhSamIzc2hzbzQ4TF9BVENzTEVPcmhTNFdYdjZ0NS1ESXRjSzZiXw?oc=5",
-      "query": "bitcoin"
-    },
-    {
       "title": "BlackRock and other Bitcoin ETF issuers see $715.6 million in outflows - TradingView",
       "pub": "Fri, 04 Dec 2026 05:19:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ2h5dHRpQ3Q2b1JYWll6WFdGZ3pBRDJHTHRQRjNPLU1TZEM0Y0trRVlmYXk2LVd1S0N2elZlSEdaR2NxdnhUT0ZGejJ0UDVRaExaUGRoSUVpay0xc0RRQ19nZEFXQ2hDdzVjUE13R0xfLS1FNzE5WXNKUWlkZDIwQXFtNlhLaGt2RllrMVRlelJYbVN5WnNqTUg0TXNvMWNwbU1DelVvV1ZFOEtLQnJvWkxid21CYVlCdU5BUk05OVFUcENWYmhFZGRLRkctZw?oc=5",
@@ -333,6 +327,12 @@
       "title": "Precio de Bitcoin: ballenas venden $10 billion en BTC, ¿caída por debajo de $40,000? - Invezz",
       "pub": "Tue, 08 Dec 2026 11:21:27 GMT",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeTBYT1VfemZDUGpleUlSN1V4VE9WMlZLSWtycEt2OUw4M1pVSmNZczFzaHlyb0JoX2NuVUtGVXBaMXpHaDVoUWdWRUk3Q2xoR1Z1YUZxZEhBcjhDdUJjQ2s1bC1OMk5FMG9YbGN6X3lTYzBCc2pPZnJ0SkhsS29JZzc5WWc5dmpJb01jVFBEb1BwdlA4S0ZjUWdBWU9uQlFlNFpMaHVULVA4N0FmMkdLYmw3OFVsUDMwbEhpZ0dHcm9RS2tIS0s1T0xrQk0?oc=5",
+      "query": "bitcoin etf"
+    },
+    {
+      "title": "Bitcoin-ETFs verlieren in zwei Wochen 2,35 Mrd. US-Dollar, BlackRocks Verlustserie erreicht 11 Tage - TradingView",
+      "pub": "Sat, 14 Nov 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XU3diNVJESzB6d2pEajVOMzB1S2hBNnBMcWJEOEhiSnZhdlNvQWNiWHVUeHNTZUlha3QzMGN0U1J5NEc1eDZabnNrYWdLeXpNTFp2WXNPZGFvdy1MajVOdmZpaW9GMWxNUXQ2X0ZnTQ?oc=5",
       "query": "bitcoin etf"
     }
   ]
