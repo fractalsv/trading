@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-08T15:34:23.754Z",
+  "updated": "2026-12-08T15:50:23.229Z",
   "total": 767,
-  "alerts": 251,
+  "alerts": 252,
   "items": [
     {
       "title": "El temor a una ruptura del cifrado amenaza el futuro del bitcoin: ¿Qué debes saber? - Yahoo",
@@ -112,6 +112,12 @@
       "query": "bitcoin"
     },
     {
+      "title": "Bitcoin, diez programadores proponen firmas sin la histórica secp256k1 - Pasquale Pillitteri",
+      "pub": "Tue, 08 Dec 2026 14:02:28 GMT",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFR2andzcFQyZ2NGYUlkaHhBOTUxSjdxcmpfa3F0enpncXJ0MHF2bnR1NDhlQWFGTGttRi1GOGxjSkc2d3pGVHI5S05vZTU3RmJrSW5NWTltUXNuTHMyU0x3QlU3UVRhM1NCNlZObEJ5ZWNEbHQ5Wlpkck45QUp1Zk1BcjA?oc=5",
+      "query": "bitcoin"
+    },
+    {
       "title": "Más de 100 personas buscan Bitcoin en la basura al final de la Semana del Arte de Miami - Yahoo",
       "pub": "Tue, 08 Dec 2026 04:35:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTE9DNUN4OXFtZ2JtOWhqYlNiRU56bE9jV3VKbnFaVExnRnp1TEJiaDFVd2tvQXhxaEhpbzY0cVdsdzJmeTE4bjhlRHNSaGt6ZklHb29JYXhGQlRmQUIwaWszQU5fWnBoYVdIQnhHVE5GenZmOXAtLWNKUHNVS0F6SUcxWktUb1NKUGc?oc=5",
@@ -160,18 +166,6 @@
       "query": "bitcoin"
     },
     {
-      "title": "Bitcoin ha bajado un 31% desde que Jim Cramer dijo que vendería. ¿Tenía razón o solo se adelantó? - Yahoo",
-      "pub": "Mon, 07 Dec 2026 07:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ3RMZHBJa0NRZ3J1SlBLWEVMTFNVaUgzTVNvQkV5QzZIYnhqR21DREN1RzAzM2FaQUNPdmVYTWt5UzhrTEZFOGJybWNFM3dPMnhTN0s0djlTbTBwSWNvaVg4b2VVbldqQURkdGdENHpVVkptMGpvNlpEcDNRVFhOTWFQUnBfQTJZ?oc=5",
-      "query": "bitcoin"
-    },
-    {
-      "title": "Bitcoin, diez programadores proponen firmas sin la histórica secp256k1 - Pasquale Pillitteri",
-      "pub": "Tue, 08 Dec 2026 14:02:28 GMT",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFR2andzcFQyZ2NGYUlkaHhBOTUxSjdxcmpfa3F0enpncXJ0MHF2bnR1NDhlQWFGTGttRi1GOGxjSkc2d3pGVHI5S05vZTU3RmJrSW5NWTltUXNuTHMyU0x3QlU3UVRhM1NCNlZObEJ5ZWNEbHQ5Wlpkck45QUp1Zk1BcjA?oc=5",
-      "query": "bitcoin"
-    },
-    {
       "title": "Cómo CZ manejó la caída del 37% del precio de Bitcoin mientras Willy Woo y Kiyosaki salían del mercado - Yahoo",
       "pub": "Mon, 07 Dec 2026 18:26:40 GMT",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUi1TSmlYUTVZSWZUdDEzSkdteEQwclpNWEZHVWNlQ0xsdHY0Q3ZOYmN1UkpuX2RkLUMzb2Q2WXdJeFdieDEyanF2cGJIcWxQY1RJNHpIV0x6eG0tNDhNaGF2VEdMd1QwdllFTy1QTmh2N25BTWVJd0p6YzBlM3hLdGNpbHhUTDZkZ2YtN3UxaVk0QQ?oc=5",
@@ -184,27 +178,27 @@
       "query": "bitcoin"
     },
     {
-      "title": "Bitcoin tuvo 3 actualizaciones importantes antes: ¿Podrá SHRINCS enfrentar el riesgo cuántico en 2028? - Yahoo",
-      "pub": "Tue, 08 Dec 2026 03:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaVJSbEtxZXhjci04UDFhWEFfT3NoMkVRNTdDY2s0THhBcFYxc1NTVU9fVGhCLWstZlRzWDRubmUzZEtNWEEwTkNVcjYyekhuNTAwdmxPUnc5bU9VNXAycGtfRGF2dHVodVNNZVpzNlI3emV2TElQX1RYbm5GdzlZXzF1dW9mUWZFTE1kV3dMOU80M3VqbWVPR0xuYkpuVzg?oc=5",
-      "query": "bitcoin"
-    },
-    {
       "title": "Mineros pioneros de bitcoin trasladan 183 millones de dólares en BTC a nuevas direcciones en un aparente giro defensivo - CoinDesk",
       "pub": "Fri, 04 Dec 2026 11:20:46 GMT",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeG83TnRwb1lGbVB4QVFmNXBRUTJuSDVFaGNYRE9UbmVTN2xoWlVnNXlPNnVjS3A1SnJDMGUzbndhX2hINzEzR0w3SmZwX2dMdGhETUhFOUdITEthWFh6M1dseG40SUlNVkxUTEFPaEtnNEFFZTJ0Uk9vZmZjSGNwanB1c19sNVI1Sm05bmYzZ0hxUi1mMHc5a1JTbElUX2tQVFZSQ0RTOU1QUW56TExFdVhmdWVTWXV6NmVXODVWdXJpdE42VnFUcmJoa1pXNGFqZGdBaDZUelFIdw?oc=5",
       "query": "bitcoin"
     },
     {
-      "title": "CZ compró Bitcoin en medio de una «zona histórica de oportunidad» - Incrypted",
-      "pub": "Tue, 08 Dec 2026 11:16:57 GMT",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOVNxTFktYkMzX2o2cklNREFzeUx4ZUVzaXZjRTllMzlHZFduWnBsQVJfdEZpb0lNdTFBXzllYzVNbWtkTmJGWUlER3lSaWNnYkx0UFFKZU9SNFc1TnlXX1FIWGgtU3RmcWFVVlZfR25jV1NoNmlJdmdMdm1zaWNNQUpIYlYyaU4yajlMekM5RVZrWU0?oc=5",
+      "title": "Bitcoin tuvo 3 actualizaciones importantes antes: ¿Podrá SHRINCS enfrentar el riesgo cuántico en 2028? - Yahoo",
+      "pub": "Tue, 08 Dec 2026 03:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaVJSbEtxZXhjci04UDFhWEFfT3NoMkVRNTdDY2s0THhBcFYxc1NTVU9fVGhCLWstZlRzWDRubmUzZEtNWEEwTkNVcjYyekhuNTAwdmxPUnc5bU9VNXAycGtfRGF2dHVodVNNZVpzNlI3emV2TElQX1RYbm5GdzlZXzF1dW9mUWZFTE1kV3dMOU80M3VqbWVPR0xuYkpuVzg?oc=5",
       "query": "bitcoin"
     },
     {
       "title": "El ciclo de 4 años de Bitcoin parece intacto: ¿cuán bajo podría llegar BTC próximamente? - Yahoo",
       "pub": "Sun, 06 Dec 2026 01:21:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPckpFOUlxdjBxZm5vaHFYR19VV0wwa3plRmJSSTRoSm5VcXBRTzJrRTdpZGl1bDhfbm9QVkVMVWE3cmxXaEotV2R1X1E3TVhMRUlIYzRYc1ktS3BKTDFxNGUyc0xFQjIwVE1id1h5VFFyWVhzcEt0dzZyN2trcDh2cXViZk9LSnVZSS1fWUIzcw?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "CZ compró Bitcoin en medio de una «zona histórica de oportunidad» - Incrypted",
+      "pub": "Tue, 08 Dec 2026 11:16:57 GMT",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOVNxTFktYkMzX2o2cklNREFzeUx4ZUVzaXZjRTllMzlHZFduWnBsQVJfdEZpb0lNdTFBXzllYzVNbWtkTmJGWUlER3lSaWNnYkx0UFFKZU9SNFc1TnlXX1FIWGgtU3RmcWFVVlZfR25jV1NoNmlJdmdMdm1zaWNNQUpIYlYyaU4yajlMekM5RVZrWU0?oc=5",
       "query": "bitcoin"
     },
     {
@@ -238,9 +232,15 @@
       "query": "bitcoin"
     },
     {
-      "title": "Más de 100 personas buscan Bitcoin en la basura al final de la Semana del Arte de Miami - López-Dóriga Digital",
-      "pub": "Tue, 08 Dec 2026 06:04:13 GMT",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdGppX1BvcmtGOTNuNnhwYlk1X0lhaDFlYzdXWlRSREJBVHlrTnd4RWpIdHR0SjVEZFhlYmFiWEM2QlFiTkZHVE5PazZiVlJFbE9pbHk0alBxYVBKWjlSQ29lbk5Iakl2QTVHdHlvTkpYb1ZWbGo2a05sRW5MS1c1WHRlbzltZURhemNFR0xORHhCVGR4bE9NWlFMZVBSZFQ0UzFHZldCZXUwWWFaM1BoTGVXQ3BxVURxWXlFbXhZT0lXc3Nk?oc=5",
+      "title": "El legendario trader GCR rompe el silencio sobre Bitcoin después de 2 años - Yahoo",
+      "pub": "Thu, 03 Dec 2026 23:47:47 GMT",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVWdQTUNiX3NvdlliLVcxWVBqUm1tazBJM0hxZjJoWkJIaXFIREJVME1NQ3FZUzZtTmZUYWU0MEhNQXRTSnJWQXI1ZlJHRkptVVA1LXFDVVhMOXI5WnY2b1pvb2NfQWhZMlY4NzJJV2h4TWxTVU1oVDgtb1BSY0tjUTVTMWdVTzMzRnVBYXFMSG9wcE0?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "Bitcoin divide a los analistas: rally de fin de año o nuevas pérdidas - DiarioBitcoin",
+      "pub": "Tue, 08 Dec 2026 15:31:22 GMT",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVHlndlhNWHQ2bFFQMmpzcWpQTDZfbFJTVl9aZndXOHdvRVJVY2VKMmNtcVMwaU5kcTBXdkNGRC1BNnl4WjN4X1RVaDFvM0NCTEl6X0JBVmlqSXpDd3NNdzlVYXJJMF9PNVJXb0l3VXVSMlhLOVRqYVIzdGhSY3MzOWJfS3JvQmpHVGZHcnJJRHhOX2tCRVJLMWtyZ19YV0lFek9DZ3FLeXJSR1FQMmhlWFhZR2Q?oc=5",
       "query": "bitcoin"
     }
   ],
