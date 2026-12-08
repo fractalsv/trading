@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T13:40:18.752Z",
+  "updated": "2026-12-08T13:46:19.015Z",
   "feeds": {
     "ok": 7,
     "failed": 0
@@ -33,34 +33,6 @@
       "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "date": "Wed, 25 Nov 2026 20:00:00 GMT"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "What Apple Knows About Its Users",
-      "link": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-      "date": "Tue, 08 Dec 2026 12:07:27 +0000"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "Privacy Violations in LLMs",
-      "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-      "date": "Mon, 07 Dec 2026 12:03:20 +0000"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
-      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
-      "date": "Fri, 04 Dec 2026 22:03:12 +0000"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
-      "link": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-      "date": "Fri, 04 Dec 2026 12:02:30 +0000"
     },
     {
       "source": "SEC",
@@ -119,32 +91,32 @@
       "date": "Mon, 02 Nov 26 12:00:00 +0000"
     },
     {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "link": "https://openai.com/index/millennium-expands-openai-access",
-      "date": "Tue, 08 Dec 2026 05:00:00 GMT"
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "What Apple Knows About Its Users",
+      "link": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+      "date": "Tue, 08 Dec 2026 12:07:27 +0000"
     },
     {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "date": "Sat, 05 Dec 2026 09:00:00 GMT"
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "Privacy Violations in LLMs",
+      "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "date": "Mon, 07 Dec 2026 12:03:20 +0000"
     },
     {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Expanding AI access for California’s public servants",
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
-      "date": "Fri, 04 Dec 2026 16:00:00 GMT"
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+      "date": "Fri, 04 Dec 2026 22:03:12 +0000"
     },
     {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "date": "Fri, 04 Dec 2026 00:00:00 GMT"
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+      "link": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+      "date": "Fri, 04 Dec 2026 12:02:30 +0000"
     },
     {
       "source": "Casa Blanca",
@@ -173,6 +145,34 @@
       "title": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
       "link": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/",
       "date": "Sat, 05 Dec 2026 02:12:58 +0000"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "date": "Tue, 08 Dec 2026 05:00:00 GMT"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "date": "Sat, 05 Dec 2026 09:00:00 GMT"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Expanding AI access for California’s public servants",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "date": "Fri, 04 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "date": "Fri, 04 Dec 2026 00:00:00 GMT"
     },
     {
       "source": "Ethereum Foundation",
