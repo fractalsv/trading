@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:51:19.991Z",
+  "updated": "2026-12-08T23:52:12.632Z",
   "series": [
     {
       "label": "Inflación (CPI)",
@@ -12,7 +12,7 @@
     {
       "label": "Tasa de la Fed",
       "value": "3.89",
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "unit": "%",
       "kind": "pct"
     },
