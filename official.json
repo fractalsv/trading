@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T22:24:11.253Z",
+  "updated": "2026-12-08T22:30:11.886Z",
   "feeds": {
     "ok": 7,
     "failed": 0
@@ -33,34 +33,6 @@
       "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "date": "Wed, 25 Nov 2026 20:00:00 GMT"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children’s National Hospital",
-      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/",
-      "date": "Tue, 08 Dec 2026 21:31:59 +0000"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
-      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/",
-      "date": "Tue, 08 Dec 2026 19:27:48 +0000"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.",
-      "link": "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/",
-      "date": "Tue, 08 Dec 2026 17:37:53 +0000"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary",
-      "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/",
-      "date": "Mon, 07 Dec 2026 21:49:31 +0000"
     },
     {
       "source": "CISA",
@@ -117,6 +89,34 @@
       "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
       "date": "Mon, 07 Dec 2026 12:09:00 -0500"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children’s National Hospital",
+      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/",
+      "date": "Tue, 08 Dec 2026 21:31:59 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
+      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/",
+      "date": "Tue, 08 Dec 2026 19:27:48 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.",
+      "link": "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/",
+      "date": "Tue, 08 Dec 2026 17:37:53 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary",
+      "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/",
+      "date": "Mon, 07 Dec 2026 21:49:31 +0000"
     },
     {
       "source": "Bruce Schneier",
