@@ -5,8 +5,8 @@ const fs = require('fs');
 const https = require('https');
 
 const STATE = 'C:/trading/config/price-alert-state.json';
-const MOVE_PCT = parseFloat(process.env.MOVE_PCT || '2'); // % de salto brusco entre chequeos (~5 min)
-const LEVEL_STEP = parseFloat(process.env.LEVEL_STEP || '1000'); // cruce de niveles redondos ($1k)
+const MOVE_PCT = parseFloat(process.env.MOVE_PCT || '1'); // % de salto brusco entre chequeos
+const LEVEL_STEP = parseFloat(process.env.LEVEL_STEP || '500'); // cruce de niveles redondos ($500)
 
 function fetchTicker() {
   return new Promise((resolve, reject) => {
