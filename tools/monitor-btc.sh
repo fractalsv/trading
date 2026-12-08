@@ -14,7 +14,7 @@ fi
 
 git add balance.json 2>/dev/null
 git -c user.name="Leonel Portillo" -c user.email="fractalconstructora.sv@gmail.com" \
-  commit -q -m "balance auto: $(date -u +%Y-%m-%dT%H:%M:%SZ)" 2>/dev/null
+  commit -q -m "balance auto: $(date -u +%Y-%m-%dT%H:%M:%SZ)" >/dev/null 2>&1
 
 if [ -n "$TOKEN" ]; then
   git push "https://x-access-token:${TOKEN}@github.com/fractalsv/trading.git" main 2>>C:/trading/config/balance-push.log
