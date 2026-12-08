@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T00:04:18.685Z",
+  "updated": "2026-12-08T00:10:18.619Z",
   "feeds": {
     "ok": 7,
     "failed": 0
@@ -35,32 +35,32 @@
       "date": "Wed, 25 Nov 2026 20:00:00 GMT"
     },
     {
-      "source": "SEC",
+      "source": "Casa Blanca",
       "cat": "gobierno",
-      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-      "date": "Mon, 07 Dec 2026 12:58:00 -0500"
+      "title": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary",
+      "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/",
+      "date": "Mon, 07 Dec 2026 21:49:31 +0000"
     },
     {
-      "source": "SEC",
+      "source": "Casa Blanca",
       "cat": "gobierno",
-      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-      "date": "Mon, 07 Dec 2026 12:09:00 -0500"
+      "title": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
+      "link": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
+      "date": "Sun, 06 Dec 2026 23:41:50 +0000"
     },
     {
-      "source": "SEC",
+      "source": "Casa Blanca",
       "cat": "gobierno",
-      "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
-      "date": "Fri, 04 Dec 2026 08:55:00 -0500"
+      "title": "President Trump Delivers Historic Investment in American Technological Dominance",
+      "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/",
+      "date": "Sun, 06 Dec 2026 01:55:30 +0000"
     },
     {
-      "source": "SEC",
+      "source": "Casa Blanca",
       "cat": "gobierno",
-      "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
-      "date": "Fri, 04 Dec 2026 06:47:02 -0500"
+      "title": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
+      "link": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/",
+      "date": "Sat, 05 Dec 2026 02:12:58 +0000"
     },
     {
       "source": "CISA",
@@ -91,60 +91,32 @@
       "date": "Mon, 02 Nov 26 12:00:00 +0000"
     },
     {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "Privacy Violations in LLMs",
-      "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-      "date": "Mon, 07 Dec 2026 12:03:20 +0000"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
-      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
-      "date": "Fri, 04 Dec 2026 22:03:12 +0000"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
-      "link": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-      "date": "Fri, 04 Dec 2026 12:02:30 +0000"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
-      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "date": "Thu, 03 Dec 2026 12:25:37 +0000"
-    },
-    {
-      "source": "Casa Blanca",
+      "source": "SEC",
       "cat": "gobierno",
-      "title": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary",
-      "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/",
-      "date": "Mon, 07 Dec 2026 21:49:31 +0000"
+      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+      "date": "Mon, 07 Dec 2026 12:58:00 -0500"
     },
     {
-      "source": "Casa Blanca",
+      "source": "SEC",
       "cat": "gobierno",
-      "title": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
-      "link": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
-      "date": "Sun, 06 Dec 2026 23:41:50 +0000"
+      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+      "date": "Mon, 07 Dec 2026 12:09:00 -0500"
     },
     {
-      "source": "Casa Blanca",
+      "source": "SEC",
       "cat": "gobierno",
-      "title": "President Trump Delivers Historic Investment in American Technological Dominance",
-      "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/",
-      "date": "Sun, 06 Dec 2026 01:55:30 +0000"
+      "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+      "date": "Fri, 04 Dec 2026 08:55:00 -0500"
     },
     {
-      "source": "Casa Blanca",
+      "source": "SEC",
       "cat": "gobierno",
-      "title": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
-      "link": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/",
-      "date": "Sat, 05 Dec 2026 02:12:58 +0000"
+      "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+      "date": "Fri, 04 Dec 2026 06:47:02 -0500"
     },
     {
       "source": "OpenAI",
@@ -173,6 +145,34 @@
       "title": "How we measure alignment",
       "link": "https://openai.com/index/how-we-measure-alignment",
       "date": "Thu, 03 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "Privacy Violations in LLMs",
+      "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "date": "Mon, 07 Dec 2026 12:03:20 +0000"
+    },
+    {
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+      "date": "Fri, 04 Dec 2026 22:03:12 +0000"
+    },
+    {
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+      "link": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+      "date": "Fri, 04 Dec 2026 12:02:30 +0000"
+    },
+    {
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "date": "Thu, 03 Dec 2026 12:25:37 +0000"
     },
     {
       "source": "Ethereum Foundation",
