@@ -1,11 +1,39 @@
 {
-  "updated": "2026-12-08T23:30:11.435Z",
+  "updated": "2026-12-08T23:36:11.474Z",
   "feeds": {
     "ok": 7,
     "failed": 0
   },
   "alerts": [],
   "latest": [
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "date": "Fri, 4 Dec 2026 21:30:00 GMT"
+    },
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "date": "Tue, 1 Dec 2026 21:00:00 GMT"
+    },
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
+    },
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
+    },
     {
       "source": "SEC",
       "cat": "gobierno",
@@ -33,34 +61,6 @@
       "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
       "date": "Mon, 07 Dec 2026 12:09:00 -0500"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "What Apple Knows About Its Users",
-      "link": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-      "date": "Tue, 08 Dec 2026 12:07:27 +0000"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "Privacy Violations in LLMs",
-      "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-      "date": "Mon, 07 Dec 2026 12:03:20 +0000"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
-      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
-      "date": "Fri, 04 Dec 2026 22:03:12 +0000"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
-      "link": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-      "date": "Fri, 04 Dec 2026 12:02:30 +0000"
     },
     {
       "source": "CISA",
@@ -91,32 +91,32 @@
       "date": "Mon, 02 Nov 26 12:00:00 +0000"
     },
     {
-      "source": "Reserva Federal",
-      "cat": "gobierno",
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-      "date": "Fri, 4 Dec 2026 21:30:00 GMT"
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "What Apple Knows About Its Users",
+      "link": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+      "date": "Tue, 08 Dec 2026 12:07:27 +0000"
     },
     {
-      "source": "Reserva Federal",
-      "cat": "gobierno",
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "date": "Tue, 1 Dec 2026 21:00:00 GMT"
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "Privacy Violations in LLMs",
+      "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "date": "Mon, 07 Dec 2026 12:03:20 +0000"
     },
     {
-      "source": "Reserva Federal",
-      "cat": "gobierno",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+      "date": "Fri, 04 Dec 2026 22:03:12 +0000"
     },
     {
-      "source": "Reserva Federal",
-      "cat": "gobierno",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+      "link": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+      "date": "Fri, 04 Dec 2026 12:02:30 +0000"
     },
     {
       "source": "Casa Blanca",
