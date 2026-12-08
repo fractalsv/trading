@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T21:24:11.001Z",
+  "updated": "2026-12-08T21:30:11.391Z",
   "feeds": {
     "ok": 7,
     "failed": 0
@@ -91,34 +91,6 @@
       "date": "Mon, 02 Nov 26 12:00:00 +0000"
     },
     {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
-      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/",
-      "date": "Tue, 08 Dec 2026 19:27:48 +0000"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.",
-      "link": "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/",
-      "date": "Tue, 08 Dec 2026 17:37:53 +0000"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary",
-      "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/",
-      "date": "Mon, 07 Dec 2026 21:49:31 +0000"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
-      "link": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
-      "date": "Sun, 06 Dec 2026 23:41:50 +0000"
-    },
-    {
       "source": "SEC",
       "cat": "gobierno",
       "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
@@ -145,6 +117,34 @@
       "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
       "date": "Mon, 07 Dec 2026 12:09:00 -0500"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
+      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/",
+      "date": "Tue, 08 Dec 2026 19:27:48 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.",
+      "link": "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/",
+      "date": "Tue, 08 Dec 2026 17:37:53 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary",
+      "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/",
+      "date": "Mon, 07 Dec 2026 21:49:31 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
+      "link": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
+      "date": "Sun, 06 Dec 2026 23:41:50 +0000"
     },
     {
       "source": "OpenAI",
