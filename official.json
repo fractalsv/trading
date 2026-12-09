@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T00:00:11.255Z",
+  "updated": "2026-12-09T00:06:11.156Z",
   "feeds": {
     "ok": 7,
     "failed": 0
@@ -63,34 +63,6 @@
       "date": "Mon, 07 Dec 2026 12:09:00 -0500"
     },
     {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "ICYMI: VP’s Task Force Exposes Another Massive Fraud Scheme Run by Illegal Aliens",
-      "link": "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens/",
-      "date": "Tue, 08 Dec 2026 22:40:12 +0000"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children’s National Hospital",
-      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/",
-      "date": "Tue, 08 Dec 2026 21:31:59 +0000"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
-      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/",
-      "date": "Tue, 08 Dec 2026 19:27:48 +0000"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.",
-      "link": "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/",
-      "date": "Tue, 08 Dec 2026 17:37:53 +0000"
-    },
-    {
       "source": "Bruce Schneier",
       "cat": "experto",
       "title": "What Apple Knows About Its Users",
@@ -119,34 +91,6 @@
       "date": "Fri, 04 Dec 2026 12:02:30 +0000"
     },
     {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "date": "Tue, 08 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "date": "Tue, 08 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "link": "https://openai.com/index/millennium-expands-openai-access",
-      "date": "Tue, 08 Dec 2026 05:00:00 GMT"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "date": "Sat, 05 Dec 2026 09:00:00 GMT"
-    },
-    {
       "source": "CISA",
       "cat": "gobierno",
       "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
@@ -173,6 +117,62 @@
       "title": "CISA Kicks Off Critical Infrastructure Security and Resilience Month 2026",
       "link": "https://www.cisa.gov/news-events/news/cisa-kicks-critical-infrastructure-security-and-resilience-month-2026",
       "date": "Mon, 02 Nov 26 12:00:00 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "ICYMI: VP’s Task Force Exposes Another Massive Fraud Scheme Run by Illegal Aliens",
+      "link": "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens/",
+      "date": "Tue, 08 Dec 2026 22:40:12 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children’s National Hospital",
+      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/",
+      "date": "Tue, 08 Dec 2026 21:31:59 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
+      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/",
+      "date": "Tue, 08 Dec 2026 19:27:48 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.",
+      "link": "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/",
+      "date": "Tue, 08 Dec 2026 17:37:53 +0000"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "date": "Tue, 08 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "date": "Tue, 08 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "date": "Tue, 08 Dec 2026 05:00:00 GMT"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "date": "Sat, 05 Dec 2026 09:00:00 GMT"
     },
     {
       "source": "Ethereum Foundation",
