@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-09T10:49:15.218Z",
-  "total": 754,
-  "alerts": 249,
+  "updated": "2026-12-09T11:05:15.482Z",
+  "total": 756,
+  "alerts": 258,
   "items": [
     {
       "title": "BTCUSD - GameStop empties Bitcoin holdings less than 18 months after first buy - mx.advfn.com",
@@ -161,7 +161,7 @@
     },
     {
       "title": "Robert Kiyosaki menciona un precio de compra de Bitcoin que los datos de mercado no respaldan - Yahoo",
-      "pub": "Sun, 06 Dec 2026 06:01:29 GMT",
+      "pub": "Sun, 06 Dec 2026 06:01:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNFRfYWczZ0hPdkZ0S0hCWWVSQjVxOEh6OGJwbUtpU092cW9fZUVyNkpkdk9GTmwwMVFWbDFURUswMGtZd1c1N0Mxd19OUUxYQ0dJY1J0ZmVZb09GeEl2cWJpUEt5bV9YTEIxVUtUcVhPWC1oXzI3V0lhdWdfS2d2Z1doeWJsdTh3c2w0Tm5WZ0FoS1o2NVE?oc=5",
       "query": "bitcoin"
     },
@@ -196,6 +196,12 @@
       "query": "bitcoin"
     },
     {
+      "title": "BlackRock, Fidelity y Coinbase respaldan las firmas poscuánticas para Bitcoin - https://fomoera.com/",
+      "pub": "Wed, 09 Dec 2026 06:32:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrRjVTUWN2T2ZnWGNsTWhwcEk2TXhvbUdkSFJXUTFlS3NGSWNkbkF6N0dUdGtLX0xPN0NVZGRTUmlwQTJMcHN3bEdoaF8zeTFUOTIteThtbGZpOXlzdTVINmRZcEdfN2JnWHNuQl9RRy1pamlEUWc?oc=5",
+      "query": "bitcoin"
+    },
+    {
       "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes - Decrypt",
       "pub": "Fri, 04 Dec 2026 20:06:06 GMT",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV2I1YTNmNFZWMmRSS3NuLWZhV2ozdWJYaHh2XzdzWUlkMDhzc2pJMGlsczV5NnFMV2U0enJESzRSR1dFc081Vlc3RWlWdlRDZHJSZkhXU1N0UkJITGtIMTl0V3dseVduMzVVanYtX1pGa21iN0F3ejhaYWh0NWJMeGZOV0NHTEdfYmZpTA?oc=5",
@@ -220,12 +226,6 @@
       "query": "bitcoin"
     },
     {
-      "title": "La actualización poscuántica de Bitcoin toma forma mientras los bancos se rezagan en la migración - CoinDesk",
-      "pub": "Tue, 08 Dec 2026 11:15:07 GMT",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSGJOVUE3Wl9jYW5UT0VQQTVQZ0dNOXVfeE55dS1QSXp3ZGhoUlMtLU1VU2pIaWNFUnkwTnBLVlNHWHJhZmxxQ1BJOFRUeHlHWHNUVUdFLVdkNGpCMXpjemtzb1VQbkRHYXRfdUZWMDBQeUVtbUtnS1VkS0pmOGxrNExtWVZ0aHUyRE55Zm92ZWNYUmoyamJIYm9xdlF4YVZVRTdRRmRHbzRKdVVFQ1dueFNGdFNFNmNUN0oyNHFuSWVyQ2tfelZMWG5RaTVLbWlCN2hN?oc=5",
-      "query": "bitcoin"
-    },
-    {
       "title": "Incluso Peter Schiff dice que la caída de Bitcoin no es una crisis - Yahoo",
       "pub": "Mon, 07 Dec 2026 03:15:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTHdMMHhMWkxQT2FFUHlFZGU5QzQ2SVJYSjd4eTQyd3JCVUxBb0N5cTRfRTloYXNmZm9jSDVhWDlLTEEtd1o2bUxMb2JaOWtwaHBuelQ4MFU1ZE41OU1mSzJnMzl2SGJzc0NXRms5MkZ5bFYxT0FzOFhjX0YzRVFONDRRcmxZenpJREUtbHJCaUhuTEw2clE?oc=5",
@@ -238,9 +238,9 @@
       "query": "bitcoin"
     },
     {
-      "title": "GameStop se deshace de bitcoin un 20% por debajo del costo, pero la afirmación viral de la \"pérdida de $300M\" es falsa - investingLive",
-      "pub": "Wed, 09 Dec 2026 01:37:22 GMT",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQjVWSUd3V2o2TUFOU2wzLWVmS2RRblIwdlAzQWJ2LWZwaW9fa3M5TDBWLS1lellSRm13TXowbGZXbG5fanBQWWh0LUtFREw0TzhZeTdRRFR6QTd0MHJFbGQ3Q2E2ekw0UzgyVWo2dnRhSEpQUXZtNWdtbGtCX3lWem05RWllbXJqSks0S0NzRDNXUWRSRUtyS2xXV2JjRVc2Tkl1R0ZiTTlvaTYxN05aNmNFaFVkeFRkWkJsNm1aWkRXdUc4ZHM3dV9jQXptc1BDZGZvMF90VVBmLTduUzNibUhFaU4zZ2xCMmdzaGpB?oc=5",
+      "title": "La actualización poscuántica de Bitcoin toma forma mientras los bancos se rezagan en la migración - CoinDesk",
+      "pub": "Tue, 08 Dec 2026 11:15:07 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSGJOVUE3Wl9jYW5UT0VQQTVQZ0dNOXVfeE55dS1QSXp3ZGhoUlMtLU1VU2pIaWNFUnkwTnBLVlNHWHJhZmxxQ1BJOFRUeHlHWHNUVUdFLVdkNGpCMXpjemtzb1VQbkRHYXRfdUZWMDBQeUVtbUtnS1VkS0pmOGxrNExtWVZ0aHUyRE55Zm92ZWNYUmoyamJIYm9xdlF4YVZVRTdRRmRHbzRKdVVFQ1dueFNGdFNFNmNUN0oyNHFuSWVyQ2tfelZMWG5RaTVLbWlCN2hN?oc=5",
       "query": "bitcoin"
     }
   ],
