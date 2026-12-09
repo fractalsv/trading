@@ -1,11 +1,39 @@
 {
-  "updated": "2026-12-09T16:11:13.499Z",
+  "updated": "2026-12-09T16:17:11.149Z",
   "feeds": {
-    "ok": 6,
-    "failed": 1
+    "ok": 7,
+    "failed": 0
   },
   "alerts": [],
   "latest": [
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "date": "Fri, 4 Dec 2026 21:30:00 GMT"
+    },
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "date": "Tue, 1 Dec 2026 21:00:00 GMT"
+    },
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
+    },
+    {
+      "source": "Reserva Federal",
+      "cat": "gobierno",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
+    },
     {
       "source": "Bruce Schneier",
       "cat": "experto",
@@ -91,34 +119,6 @@
       "date": "Tue, 08 Dec 2026 17:37:53 +0000"
     },
     {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "date": "Wed, 09 Dec 2026 16:00:00 GMT"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "date": "Tue, 08 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "date": "Tue, 08 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "link": "https://openai.com/index/millennium-expands-openai-access",
-      "date": "Tue, 08 Dec 2026 05:00:00 GMT"
-    },
-    {
       "source": "SEC",
       "cat": "gobierno",
       "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
@@ -145,6 +145,34 @@
       "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
       "date": "Mon, 07 Dec 2026 12:09:00 -0500"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "date": "Wed, 09 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "date": "Tue, 08 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "date": "Tue, 08 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "date": "Tue, 08 Dec 2026 05:00:00 GMT"
     },
     {
       "source": "Ethereum Foundation",
