@@ -1,12 +1,18 @@
 {
-  "updated": "2026-12-09T13:29:16.598Z",
-  "total": 757,
+  "updated": "2026-12-09T13:45:16.552Z",
+  "total": 758,
   "alerts": 254,
   "items": [
     {
       "title": "¿Estuvo Satoshi Nakamoto activo en días recientes? Las afirmaciones detrás de la especulación - Yahoo",
       "pub": "Wed, 09 Dec 2026 13:00:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd0JGREZpcTd5RGtEczZWY1IwQ0x1NFkxVHl2aVNQS2xiOW5YMTh4Q3o4QXB6RmhvVVhCYW01U0xaMldVb1I1STZfU0Ftc04zNGxSbDBRWjVwNW81ZVpFNVFRd1l4ZlBMUDV2T1JuRlp1OXI1RjVNOEhvMGprNkxEaFB2anZXd3VmR2d2Z05rSmI2aEVEUDJqWmdNcWs?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "¿Se vengó el cripto? Las acciones de Cloudflare caen más de 5% de repente - Yahoo",
+      "pub": "Wed, 09 Dec 2026 12:48:05 GMT",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSVZkbGxYQWJ0Wm1qU1B2VDkyc0N0X1ZLZ09tOGhjZU4zVjh4T0VRY0NrZWxQOTNpNE93akE2bHBjMEljNHNVd3dkUEppbUlLc3lKOVBPemgxQ05UZC1tdDZhX2hFMFNnbjV4UlNFeXByajdKQ285My1RcFZiblVMR2VadkRoOS1BSThmTTBteEpGeEpaTWZUZEFqbw?oc=5",
       "query": "bitcoin"
     },
     {
@@ -22,21 +28,9 @@
       "query": "bitcoin"
     },
     {
-      "title": "Si cae la criptografía, no cae solo Bitcoin - El Confidencial",
-      "pub": "Tue, 08 Dec 2026 04:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSEhLandMU0JaZGhlb2kyOWN3dFgxUjBIUjdpLVJLNWlhdkFZRXdGcWYyc3Z5RW8waEFGMlVVN3BUeVZoNnNCM2lCU2UyUnprTjF4dWRFZjAxMUZKQW9EdFRnOFRMWjdjOHdXWTJYb2diOXNxQ3lNbnVBZWtnc3paRnlHVU53Skx1UjlIWVhIbHB1eDJjZWpNU3lFNnJ3bG9ZWm5DVVo0UUFYdlRsYnFwelA5VnFBUQ?oc=5",
-      "query": "bitcoin"
-    },
-    {
-      "title": "Bitrue prevé que el precio mínimo del bitcoin se sitúe en 40 800 dólares y que alcance los 55 000 dólares en marzo de 2027 - Bitcoin News",
-      "pub": "Wed, 09 Dec 2026 02:20:56 GMT",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbE1Ba1h2MDRNQjBsODRQNHZrWjd2YmN1aHJBcmdZVDgwLUZCYkdzRnRvQS1YV1k4bzVqSzF4RDZacE9sOURPUi1EUktKUGhDUGJCSGFpRXBCWnJrb0R1TU96aktWUVZGSy1MMGVWNDBIMUJZMzByU0RyUHhHZmtRYm1RNXRjcTRXN2wydkg5VWwxcHVxQnpkbFpTUHlwQ3RmaDJIMUdteWRHY01iNVNLTS1POVZXNWp4Q2lka09RelM3dmp3ZkpiMmlFaXFaWFFmNXFUTERDV2E3ZzBlMDc1MkdYa1BUSnI2TWlaVmZhMGdDTVRuZzRwT2xNdw?oc=5",
-      "query": "bitcoin"
-    },
-    {
-      "title": "¿El precio del bitcoin ha tocado fondo en 41 000 dólares? Hayes dice que sí, mientras que Glassnode señala los 38 000 dólares - Bitcoin News",
-      "pub": "Wed, 09 Dec 2026 12:05:10 GMT",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTmZxN0VRYnd3XzVvaVJpZ1YxbDNOS0hXejJveGctRkhQWkp2UUlibl8xTWpIRlJhc2ZBWlNBdkdoRGtjeFlGdl9hX1lZbERucS1MU2NjNXpCYW1Lek1qaks5cEhMajczQnJEdGQ4R3dLQi1aY211M2xoZGNLbVhNOFpzZUpTel9fcmVuaTh3V3JXMUdqX3UwcW5PMEJLMkZlcHU3RDVkWVpVengzb0kzdTQ3Q0VqRzc4cnhfVHJkTVNBRlR3V0U3ejJiVmJ5YXcyRng0bHYwYmRFTzhBQ0VWMW1XWTFfNEVYWFh0UFJLcTl6Zw?oc=5",
+      "title": "El temor a una ruptura del cifrado amenaza el futuro del bitcoin - RFI",
+      "pub": "Tue, 08 Dec 2026 13:59:44 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdjdqSlppOHdtOUUxVGhmZ29xSGN4V0pqVFVwTVVWZXJVTGtJaEhHdUtwY01tVEhsWlBZQXZibU9wNHhnX3BrOGY2NXlUMkNIZVZ1d3BUOGFvX1paeXFhMV9IS0RfM3JiMm90d2FCd1lrR1FRY29kcDJrVHc2U1JqSmttRG5CeHNodHlYTmpBSkwtaHg3eXdoMS1NVF8xbGVhd0FlT2N6X3pJdWNkS09PZlFOVQ?oc=5",
       "query": "bitcoin"
     },
     {
@@ -52,27 +46,21 @@
       "query": "bitcoin"
     },
     {
-      "title": "Las «ballenas» de Bitcoin se embolsan 426 millones de dólares mientras una nueva cartera retira 3.738 BTC de Falconx - Bitcoin News",
-      "pub": "Wed, 09 Dec 2026 13:27:52 GMT",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX1BOdHN4YjZoaGpTZnVhU0FiR3hwenB6NU1DYjk2QWZrem9ETV9lOUVzSnZ5R1ZmOW1vaF9JWVIyeW0xc0oxa2ZLZFozemhHdk50aHBIQnNjT3FOdTFRdjJ4LTdIWmhoaXZ3WU5UQWhscHpUUC1CZE11RHZSOXBYUm5NS0RqelZ3NWNUTl9Mem5pRE9MRWF2QnAzS1Y0Q0g5cjl5QWlrdmVxVnVEWW9fU2E5TGFYcUFaeEZ3OVBCUUoyVDlQTHhFdEtVVzNVZTZjUnJfNVBBRmZuaHQ3aldCYw?oc=5",
-      "query": "bitcoin"
-    },
-    {
       "title": "Los partidarios del bitcoin se apresuran a reforzar sus defensas ante el temor a un ataque impulsado por inteligencia artificial - El Mundo",
       "pub": "Mon, 07 Dec 2026 21:30:45 GMT",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vbmlGcVJGRW01ODg5OHhrbE0yazBxTE5qaFZhQ2xCb1N0bEZTS0hGckwyR1FjcmYzRHdET3B0b05PWG5TZWs0Z1lMR1YweUpWd212bWd0a0FJUDRDSk1SaXg3ckdPa0YyUVBwcktWWDNrX1ZOalVRdnctUzPSAXxBVV95cUxOVEs4Zy1WRnlyTi1yOUpxeE1JMFNjU1owT2xsOU1scFRlODQ1ZHlpblZkREZycVU0N3ozRHZuNWp6dkN6V1AxaW12UG5QVkJqNlY5NlN0NDA5N0h1aGRFMmRmTnc1QndTbGxwQXB6N2NSSjdOOWFUai04UWxZ?oc=5",
       "query": "bitcoin"
     },
     {
-      "title": "Buscan 10.000 dólares en Bitcoin entre la basura durante la Semana del Arte de Miami - CiberCuba",
-      "pub": "Tue, 08 Dec 2026 13:51:14 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdHFSamQ1SWMyamZHbzl6ekVDSlVKNUs3UTZzQXR6UDlLSVNOX2lsamYwUllaX0VzeVMyM0J6b2dJeTFsOFVUWm8xa2lHUGZzSEdmWm1JNV9zVzFVRkNYRllwWlJ4S3RpbExsOWlSdVkwc3JzXzlZZjBSQWNxVkZNUnBHX0ktTjdiWlFJa09WZV9zYndDa1VfZ3JoUFJCN0tFVnVhUnJERG9OMm15QXVqc1F6ZG9EMElYNUN3VEVoZENseW_SAcMBQVVfeXFMT3RxUmpkNUljMmpmR285enpFQ0pVSjVLN1E2c0F0elA5S0lTTl9pbGpmMFJZWl9Fc3lTMjNCem9nSXkxbDhVVFpvMWtpR1Bmc0hHZlptSTVfc1cxVUZDWEZZcFpSeEt0aWxMbDlpUnVZMHNyc185WWYwUkFjcVZGTVJwR19JLU43YlpRSWtPVmVfc2J3Q2tVX2dyaFBSQjdLRVZ1YVJyRERvTjJteUF1anNRemRvRDBJWDVDd1RFaGRDbHlv?oc=5",
+      "title": "Si cae la criptografía, no cae solo Bitcoin - El Confidencial",
+      "pub": "Tue, 08 Dec 2026 04:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSEhLandMU0JaZGhlb2kyOWN3dFgxUjBIUjdpLVJLNWlhdkFZRXdGcWYyc3Z5RW8waEFGMlVVN3BUeVZoNnNCM2lCU2UyUnprTjF4dWRFZjAxMUZKQW9EdFRnOFRMWjdjOHdXWTJYb2diOXNxQ3lNbnVBZWtnc3paRnlHVU53Skx1UjlIWVhIbHB1eDJjZWpNU3lFNnJ3bG9ZWm5DVVo0UUFYdlRsYnFwelA5VnFBUQ?oc=5",
       "query": "bitcoin"
     },
     {
-      "title": "Más allá del bitcoin: cómo las mayores firmas de Wall Street perfilan sus planes cripto para 2027 - CoinDesk",
-      "pub": "Tue, 08 Dec 2026 15:30:25 GMT",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPazBhRk5hREJTZjBNMXBxR0szM18tVWtwbms0R2JDanBWQUFUd1JGaURkXzl2RllydWQ0S0F2ZG05M2xUaDhOMjhxaVpXUjM1ZE5QQ2NFUENiYnM4SzQxY0RacHZKRHUtMUxvVWE1MjhsVWo3LTlsb0hQWTZ0bV91U3M0VDhOcG5JUUo3c3ZZNzZZa3FTWmd0NDhaWHl3di1HeVBNX3NlZVhtRkdJbkIybExubWZ0YkFRWHl0VEZBdjFnNHBYa2w3OWVpTHF3NzA?oc=5",
+      "title": "Las «ballenas» de Bitcoin se embolsan 426 millones de dólares mientras una nueva cartera retira 3.738 BTC de Falconx - Bitcoin News",
+      "pub": "Wed, 09 Dec 2026 13:27:52 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX1BOdHN4YjZoaGpTZnVhU0FiR3hwenB6NU1DYjk2QWZrem9ETV9lOUVzSnZ5R1ZmOW1vaF9JWVIyeW0xc0oxa2ZLZFozemhHdk50aHBIQnNjT3FOdTFRdjJ4LTdIWmhoaXZ3WU5UQWhscHpUUC1CZE11RHZSOXBYUm5NS0RqelZ3NWNUTl9Mem5pRE9MRWF2QnAzS1Y0Q0g5cjl5QWlrdmVxVnVEWW9fU2E5TGFYcUFaeEZ3OVBCUUoyVDlQTHhFdEtVVzNVZTZjUnJfNVBBRmZuaHQ3aldCYw?oc=5",
       "query": "bitcoin"
     },
     {
@@ -94,15 +82,9 @@
       "query": "bitcoin"
     },
     {
-      "title": "Crypto Today: Bitcoin, Ethereum, XRP hold gains ahead of Fed rate decision - tmgm.com",
-      "pub": "Wed, 09 Dec 2026 10:35:33 GMT",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcXZ3bERyX3h4Z0laQy1ETndJV2RKeHlScmFLTWtZbGs5eDRHTjVDbG1lcENfRXlwYnIzQ1JjMWFqbjdzV0lzTDBua1R6RFY5NjloWmxFb2VrVThGSnQwclZ4MG1Fc0xJTTNSazE4bzZKNDdMWlpKbUNCNGNRX3YyZnVFenJLOE4tOE5rWmxrMERWMS0yWGdna2RMR3dLaVBpN2IzcXhnckdiemFINFlEdXBnelJUdFV6a1ZlZUlWWS1WT20yWUprWDZVaFFCQ2Vyc0Zn?oc=5",
-      "query": "bitcoin"
-    },
-    {
-      "title": "El precio del bitcoin se mantiene en 47 000 dólares mientras un asesor de Trump envía un correo electrónico a la Fed antes de la subida de tipos - Bitcoin News",
-      "pub": "Wed, 09 Dec 2026 12:05:11 GMT",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNVTgweUFPcWk2dFA2bmQxeHRDVlk5dXdZUlRkUHdJYzYteUxKcnVJb3VVQXVxQ293TGVTZVRPcjg1bENiVDRwMTJzcEpvZnRBT0ozUXlBQ0kwQ3VWQlJ3dU1wQ3lXM0M0N0RZM1dNRkt0ZnQ1YlRfSnNVWnl4WDlJSXd4UGpwR0pZZDlPZ05QdnJZRGhjTEM4djV4TkJfVEVSVjRGMkFsOTl2dnZiTXNGdUpSZ3NSb1VmSnFkLUxfNFBfUE41anNuU0xfNlBXZUR2OWcyNlZvRW0wTzJzTDdTbGdBT2FRMm9waFpRellRNDFPclM2UF9CWkdUSkZZUE5PcGtMRDFodDdOVWN6ZDlsLUJvQQ?oc=5",
+      "title": "Bitcoin Price Forecast: BTC consolidates as ETF inflows return ahead of FOMC decision - tmgm.com",
+      "pub": "Wed, 09 Dec 2026 08:38:53 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNR1ozMTdZaFU3UnJrcWZ3NFhPSWZycV9LLUdmaWJKcEV1LWFFY0MwWnY3dU13Z2h3d083bW11WG9EVlRDTTNQeXhUSkZ2bWRPVW50VmcwWGJmS2VrN01zOWJKNTh1cVNrY2NQZGQ1TlFPNG1DS0FqYTBjQjZIMmh6cm9HNzhBUHprZTV4dUtkbEpQRzJCaG9udnRLaWNqd1lwRGVUb2JMOFh0WEpra09kMVJBaFBGRHZVSnZsbzlubk9oWXRDNVVQZDdZYWVjenNjMXNQN29iQUdNZXU3UFk1aDJNX2I?oc=5",
       "query": "bitcoin"
     },
     {
@@ -130,15 +112,21 @@
       "query": "bitcoin"
     },
     {
-      "title": "Bitcoin Price Forecast: BTC consolidates as ETF inflows return ahead of FOMC decision - tmgm.com",
-      "pub": "Wed, 09 Dec 2026 08:38:53 GMT",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNR1ozMTdZaFU3UnJrcWZ3NFhPSWZycV9LLUdmaWJKcEV1LWFFY0MwWnY3dU13Z2h3d083bW11WG9EVlRDTTNQeXhUSkZ2bWRPVW50VmcwWGJmS2VrN01zOWJKNTh1cVNrY2NQZGQ1TlFPNG1DS0FqYTBjQjZIMmh6cm9HNzhBUHprZTV4dUtkbEpQRzJCaG9udnRLaWNqd1lwRGVUb2JMOFh0WEpra09kMVJBaFBGRHZVSnZsbzlubk9oWXRDNVVQZDdZYWVjenNjMXNQN29iQUdNZXU3UFk1aDJNX2I?oc=5",
-      "query": "bitcoin"
-    },
-    {
       "title": "GameStop se deshace de 329 millones de dólares en bitcoin tras comprar a precios mucho más altos - CoinDesk",
       "pub": "Tue, 08 Dec 2026 22:50:56 GMT",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ2pmRldKODlHUkhlcEV6cUtRQU10elR5TkgwZ1plck1wYVJvS0JPZFQyam45ODJRUUFoM2RUZmlhc0Q4dFZzNWlpb1I3YnpBbFNpbGRuTk1WX1hhRjQ3cFZpVWt6YUQ0S2haeXRZSlRvc2NKbGRuNE9STzM0TXNueGRjTVJaRkdsZURqaGJCVEFhRmV3OWhWcnI2UTZmQnlmWmNhbE1sTmNHUDNSdTI4TE5uVE9ZM1pvS2dWM01XcXo2Zw?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "Robert Kiyosaki revela su condición para volver a las criptomonedas mientras Bitcoin se prepara para otra venta - Yahoo",
+      "pub": "Tue, 08 Dec 2026 18:53:51 GMT",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVUtBN1I0VmU2RG1MTGc5dkRoZGxaSy1BbFVjZnZGN2JLZXY0OFM2cklMZGpjN0ctWENUbl9WNHlhaVo0bVg3R0VabnA4akZSa2tDeFFiZXRmWWJWNW5tUmJtUEdwUklFZW1oSUY3NUgwWF9QMWNDX3d4ZUdZT0JXNlNzei0yNU9TNzNFcWdMOUdnbzQ2YmRSZ29XV2Ixdw?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "Más allá del bitcoin: cómo las mayores firmas de Wall Street perfilan sus planes cripto para 2027 - CoinDesk",
+      "pub": "Tue, 08 Dec 2026 15:30:25 GMT",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPazBhRk5hREJTZjBNMXBxR0szM18tVWtwbms0R2JDanBWQUFUd1JGaURkXzl2RllydWQ0S0F2ZG05M2xUaDhOMjhxaVpXUjM1ZE5QQ2NFUENiYnM4SzQxY0RacHZKRHUtMUxvVWE1MjhsVWo3LTlsb0hQWTZ0bV91U3M0VDhOcG5JUUo3c3ZZNzZZa3FTWmd0NDhaWHl3di1HeVBNX3NlZVhtRkdJbkIybExubWZ0YkFRWHl0VEZBdjFnNHBYa2w3OWVpTHF3NzA?oc=5",
       "query": "bitcoin"
     },
     {
@@ -148,21 +136,15 @@
       "query": "bitcoin"
     },
     {
-      "title": "Bitcoin falls below $51,760 realized price as risk of $41,000 retest lingers - tmgm.com",
-      "pub": "Wed, 09 Dec 2026 02:26:30 GMT",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZjJLMUZBTTEzVmlBSWNnRjFhQTZZNWdJMEV4WE9nLTZVbzFrNjNqX1h4YUpqaTRfMXhkWURvblkxM29BWU5fWlR0c0o5SEQ3cWljVXlGTjBZTU9tQ0Z1b1VtZGFsRkpQamNSLTBrN1VwcGNRZ1dCRnlKWEJzSnFvRjRBdW9NRmt4S0lrVldYVDdLbVRkN3cyakRWaUV5b3hjY1RsVFlveFM2TDF4UjNDTFZqejdkWjVxb000X1lMdDFSTjVweGFYRnQ0RUFHWFFuY1AtTG9pYw?oc=5",
-      "query": "bitcoin"
-    },
-    {
       "title": "La solicitud del ETF spot de Bitcoin de BlackRock señala riesgo cuántico que su CFO no mencionó - Yahoo",
       "pub": "Wed, 09 Dec 2026 05:10:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQVB4VDdQQlZJRXR5QUJDRk4xMUlfWEpyNXhLQkFycl9rV1hHdHQzQTlkWUVBbmpQWEZnT2RlODVXd1gzSGRyNGswZ3BMeGFkTGFuVktxdDNrUlZsUE0yM1dtZnFZbHFzN3ZURTBlLVh1UU9iYzRZWjN1VGV6VzdIa0pTUmFLMjRod080emxCVloyOVk?oc=5",
       "query": "bitcoin"
     },
     {
-      "title": "Bitcoin may have hit cycle bottom as capitulation signals reach historic extremes — K33 - tmgm.com",
-      "pub": "Wed, 09 Dec 2026 03:06:41 GMT",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPM3A5ckN2VkxZNXJkTkJRZE5UWGRSVzNXRWZzUEdxeDJGeGszM09jY0U1SDFjLURGYTJ6ZW42OEtXT1hOYUx6RFoyM1liZ29waXVVQmREVXhWa3dvdHJxVEI3enFCWG5pdC1DWUlZZ3ZiNGJSTmhpN1QyODdHNUhxWU5VVlV1d2tBZllXaFdLV1kzczBrUXJVaEwzSDEzN0JzZkFfZnFBTS1oazJaRF9QQWtVejZUWkE4SXJaSnlmU1hzbF8tVlkxRjJadTkwYVhyY2tzWWJtV3paNXBfdnBqTkhDcktVdw?oc=5",
+      "title": "Cómo una transferencia de 50 BTC desató una disputa en torno a «Satoshi mueve bitcoin», la apuesta de 21 millones de dólares de Polymarket - CoinDesk",
+      "pub": "Wed, 09 Dec 2026 04:14:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ2FPQU9kbkNNU3F5VU1oTHhqdGF2a2ZTZkVzRHducHJpcnNvbUx5RjhxcTZLbzU4bnZfVkFkRlJXUEJMQkhoVFp3V1FYYVM5TTFOT1BES20zampyWHdrcVVCUmFYV2Z0UUVuZUIxR0Nfa2REQ1NxaGtPZU1KU21RdW5hWjg2dVRlZDBpNTF5Vm9FX1MwanJxX0o4VU5vRGI0cHNpTVZIcmVvUFk5UlJRU0kyRzlaNlI1MzJzR1lLdzhMUEJiVXBfc3RmMUowY251ZWJCaFNESVlRU3BR?oc=5",
       "query": "bitcoin"
     },
     {
@@ -172,21 +154,15 @@
       "query": "bitcoin"
     },
     {
+      "title": "Robert Kiyosaki menciona un precio de compra de Bitcoin que los datos de mercado no respaldan - Yahoo",
+      "pub": "Sun, 06 Dec 2026 06:01:29 GMT",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNFRfYWczZ0hPdkZ0S0hCWWVSQjVxOEh6OGJwbUtpU092cW9fZUVyNkpkdk9GTmwwMVFWbDFURUswMGtZd1c1N0Mxd19OUUxYQ0dJY1J0ZmVZb09GeEl2cWJpUEt5bV9YTEIxVUtUcVhPWC1oXzI3V0lhdWdfS2d2Z1doeWJsdTh3c2w0Tm5WZ0FoS1o2NVE?oc=5",
+      "query": "bitcoin"
+    },
+    {
       "title": "¿Es esta una fase de acumulación de Bitcoin? Las ballenas acumulan mientras Bitcoin prueba los 48 000 dólares - Yahoo",
       "pub": "Wed, 09 Dec 2026 04:03:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSEdGZmZ3MG1qT1FQQmd2dVI0VXRqQi02aXhJZ3ZXYVo4NU96dGstNEhKYmRQcFpjQzZjbURtRm9TRG5ZRkJnMFZZZlJrSzFwQXZleWd2RXhzLTZ2Qkc5cEVMYkdSZTNiNUU3NGRyWnlZaGgxYkZ3TzBJZklmQ0NhUEhreDhicTZCeG1mQlN2VkhDX2xJWHF5djJ6LVBoTS14Vnc?oc=5",
-      "query": "bitcoin"
-    },
-    {
-      "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP struggle to sustain recovery as Fed rate decision looms - tmgm.com",
-      "pub": "Wed, 09 Dec 2026 04:44:08 GMT",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPVXJDdjBxbEItcUI0U2VCTFBRSm1qNXNmQlRhV0dTVWVRSDBaR0hhM1E0WDV3TTBLVGFMdDZmdnBadWZhT21WVHRvbWRQUVZ1SFJ6Z2JKb3NtWWt6cmlUc3dtYkZhQTh0VHVpeHZJb1RkdVlHbkREdW5EWUtqUFV5SG5jMlNqVWFSUXZUWGktaUFSenpXTGRFcE92MFk1cDV2c3lrNlByMVVNS0Vha09sMzZmMzV6THQ0NTBkTE1yNk9RelBPMW1hZFNEdk9lYVRMelpWUHBZa01nUjMyUVFSRzQtZVNCWTRETEJTWjc0U2M4b0cxZ0pXTkJkLWExaUZEU1FJeWJjblBSWlNhOTgzaFBR?oc=5",
-      "query": "bitcoin"
-    },
-    {
-      "title": "Robert Kiyosaki revela su condición para volver a las criptomonedas mientras Bitcoin se prepara para otra venta - Yahoo",
-      "pub": "Tue, 08 Dec 2026 18:53:51 GMT",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVUtBN1I0VmU2RG1MTGc5dkRoZGxaSy1BbFVjZnZGN2JLZXY0OFM2cklMZGpjN0ctWENUbl9WNHlhaVo0bVg3R0VabnA4akZSa2tDeFFiZXRmWWJWNW5tUmJtUEdwUklFZW1oSUY3NUgwWF9QMWNDX3d4ZUdZT0JXNlNzei0yNU9TNzNFcWdMOUdnbzQ2YmRSZ29XV2Ixdw?oc=5",
       "query": "bitcoin"
     },
     {
@@ -208,21 +184,15 @@
       "query": "bitcoin"
     },
     {
-      "title": "GameStop ha liquidado por completo su reserva de Bitcoin - Incrypted",
-      "pub": "Wed, 09 Dec 2026 08:17:33 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcmpyUFBCZjVQaUhIR0x5ZHJ6bGtJcnRTT3lBVGwtVTlROUlwLXlxWV9oZWlNRTd2dW43bUI1QW4xbjl0aFNJMTJXc2QxZy1hX0w2c2ZzcDNKb09mdXZnMmQ3MnJDRE9UTkFFeGh2MUMyWnNKRERiMGhValVGcnd1TnFiTVNsamFYUlE?oc=5",
-      "query": "bitcoin"
-    },
-    {
       "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes - Decrypt",
       "pub": "Fri, 04 Dec 2026 20:06:06 GMT",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV2I1YTNmNFZWMmRSS3NuLWZhV2ozdWJYaHh2XzdzWUlkMDhzc2pJMGlsczV5NnFMV2U0enJESzRSR1dFc081Vlc3RWlWdlRDZHJSZkhXU1N0UkJITGtIMTl0V3dseVduMzVVanYtX1pGa21iN0F3ejhaYWh0NWJMeGZOV0NHTEdfYmZpTA?oc=5",
       "query": "bitcoin"
     },
     {
-      "title": "GameStop liquida su posición en bitcoin y obtiene 328.7 millones de dólares por la venta - https://fomoera.com/",
-      "pub": "Wed, 09 Dec 2026 05:15:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9heUxOVFc5a2VfQzEwMG9QODFfVUFNU1VIWXJPZHJnNEpYLTVSQlEtS0hSZzBKcW5DbXZ4bGFkWUgya3llVnpSZFdFSFFBS2pJaW9WMFlEUVBKNmF5Y1lTcjB3?oc=5",
+      "title": "GameStop ha liquidado por completo su reserva de Bitcoin - Incrypted",
+      "pub": "Wed, 09 Dec 2026 08:17:33 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcmpyUFBCZjVQaUhIR0x5ZHJ6bGtJcnRTT3lBVGwtVTlROUlwLXlxWV9oZWlNRTd2dW43bUI1QW4xbjl0aFNJMTJXc2QxZy1hX0w2c2ZzcDNKb09mdXZnMmQ3MnJDRE9UTkFFeGh2MUMyWnNKRERiMGhValVGcnd1TnFiTVNsamFYUlE?oc=5",
       "query": "bitcoin"
     },
     {
@@ -232,15 +202,45 @@
       "query": "bitcoin"
     },
     {
-      "title": "BlackRock, Fidelity y Coinbase respaldan las firmas poscuánticas para Bitcoin - https://fomoera.com/",
-      "pub": "Wed, 09 Dec 2026 06:32:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrRjVTUWN2T2ZnWGNsTWhwcEk2TXhvbUdkSFJXUTFlS3NGSWNkbkF6N0dUdGtLX0xPN0NVZGRTUmlwQTJMcHN3bEdoaF8zeTFUOTIteThtbGZpOXlzdTVINmRZcEdfN2JnWHNuQl9RRy1pamlEUWc?oc=5",
+      "title": "GameStop liquida su posición en bitcoin y obtiene 328.7 millones de dólares por la venta - https://fomoera.com/",
+      "pub": "Wed, 09 Dec 2026 05:15:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9heUxOVFc5a2VfQzEwMG9QODFfVUFNU1VIWXJPZHJnNEpYLTVSQlEtS0hSZzBKcW5DbXZ4bGFkWUgya3llVnpSZFdFSFFBS2pJaW9WMFlEUVBKNmF5Y1lTcjB3?oc=5",
       "query": "bitcoin"
     },
     {
       "title": "BTCUSD - Bitcoin consolidates near $47K as traders await Fed’s tone on rates - mx.advfn.com",
       "pub": "Tue, 08 Dec 2026 17:01:59 GMT",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc2ZCZGlXMmRuWmx0S0RDcmd1blp3Nm56Y2JRSFEzaHUxUlhmUkdLMWpHdmZQVXhhN3BpN3lTZ25uMFBfZ1BBS3EzdEhyb2NsUWpEc3BTM2VjSHM2SndyT2c1dlVWZFhDMzZFUE02Y1kxSjROOHY3aVI4REY4TEYyREtBZ1ljZW5ZN2dLZkdXRkJpd0ZUMTBpckhTdGlhMVIyUTlxS3NlTUZra3pGRmduOEZKMVVKRHFRZjVIcg?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "Bitcoin cae bajo el costo promedio de compra y revive el fantasma de otros mercados bajistas - Yahoo",
+      "pub": "Fri, 04 Dec 2026 15:24:09 GMT",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZzBZbmdZcFU1dWxrVTI4TEZ5MFhSRnM5d0lFdHJTV1l2alg1emNEVUVReGFfMjhfYnJUWkVxVG1DZXFHXzFyaGcwclZqbktNLVE3UC01SjJOSEVmaTJiWFQ0Rkd4Q2xkY1RtXzhaSG1hQjJoclJjQXdXbklaYkRuQTMzWnItZ3c5QXRLaWZlTQ?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "GameStop se deshace de bitcoin un 20% por debajo del costo, pero la afirmación viral de la \"pérdida de $300M\" es falsa - investingLive",
+      "pub": "Wed, 09 Dec 2026 01:37:22 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQjVWSUd3V2o2TUFOU2wzLWVmS2RRblIwdlAzQWJ2LWZwaW9fa3M5TDBWLS1lellSRm13TXowbGZXbG5fanBQWWh0LUtFREw0TzhZeTdRRFR6QTd0MHJFbGQ3Q2E2ekw0UzgyVWo2dnRhSEpQUXZtNWdtbGtCX3lWem05RWllbXJqSks0S0NzRDNXUWRSRUtyS2xXV2JjRVc2Tkl1R0ZiTTlvaTYxN05aNmNFaFVkeFRkWkJsNm1aWkRXdUc4ZHM3dV9jQXptc1BDZGZvMF90VVBmLTduUzNibUhFaU4zZ2xCMmdzaGpB?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "BlackRock, Fidelity y Coinbase respaldan las firmas poscuánticas para Bitcoin - https://fomoera.com/",
+      "pub": "Wed, 09 Dec 2026 06:32:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrRjVTUWN2T2ZnWGNsTWhwcEk2TXhvbUdkSFJXUTFlS3NGSWNkbkF6N0dUdGtLX0xPN0NVZGRTUmlwQTJMcHN3bEdoaF8zeTFUOTIteThtbGZpOXlzdTVINmRZcEdfN2JnWHNuQl9RRy1pamlEUWc?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "El ciclo de 4 años de Bitcoin parece intacto: ¿cuán bajo podría llegar BTC próximamente? - Yahoo",
+      "pub": "Sun, 06 Dec 2026 01:21:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPckpFOUlxdjBxZm5vaHFYR19VV0wwa3plRmJSSTRoSm5VcXBRTzJrRTdpZGl1bDhfbm9QVkVMVWE3cmxXaEotV2R1X1E3TVhMRUlIYzRYc1ktS3BKTDFxNGUyc0xFQjIwVE1id1h5VFFyWVhzcEt0dzZyN2trcDh2cXViZk9LSnVZSS1fWUIzcw?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "Incluso Peter Schiff dice que la caída de Bitcoin no es una crisis - Yahoo",
+      "pub": "Mon, 07 Dec 2026 03:15:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTHdMMHhMWkxQT2FFUHlFZGU5QzQ2SVJYSjd4eTQyd3JCVUxBb0N5cTRfRTloYXNmZm9jSDVhWDlLTEEtd1o2bUxMb2JaOWtwaHBuelQ4MFU1ZE41OU1mSzJnMzl2SGJzc0NXRms5MkZ5bFYxT0FzOFhjX0YzRVFONDRRcmxZenpJREUtbHJCaUhuTEw2clE?oc=5",
       "query": "bitcoin"
     }
   ],
@@ -261,6 +261,12 @@
       "title": "La solicitud del ETF spot de Bitcoin de BlackRock señala riesgo cuántico que su CFO no mencionó - Yahoo",
       "pub": "Wed, 09 Dec 2026 05:10:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQVB4VDdQQlZJRXR5QUJDRk4xMUlfWEpyNXhLQkFycl9rV1hHdHQzQTlkWUVBbmpQWEZnT2RlODVXd1gzSGRyNGswZ3BMeGFkTGFuVktxdDNrUlZsUE0yM1dtZnFZbHFzN3ZURTBlLVh1UU9iYzRZWjN1VGV6VzdIa0pTUmFLMjRod080emxCVloyOVk?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "Cómo una transferencia de 50 BTC desató una disputa en torno a «Satoshi mueve bitcoin», la apuesta de 21 millones de dólares de Polymarket - CoinDesk",
+      "pub": "Wed, 09 Dec 2026 04:14:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ2FPQU9kbkNNU3F5VU1oTHhqdGF2a2ZTZkVzRHducHJpcnNvbUx5RjhxcTZLbzU4bnZfVkFkRlJXUEJMQkhoVFp3V1FYYVM5TTFOT1BES20zampyWHdrcVVCUmFYV2Z0UUVuZUIxR0Nfa2REQ1NxaGtPZU1KU21RdW5hWjg2dVRlZDBpNTF5Vm9FX1MwanJxX0o4VU5vRGI0cHNpTVZIcmVvUFk5UlJRU0kyRzlaNlI1MzJzR1lLdzhMUEJiVXBfc3RmMUowY251ZWJCaFNESVlRU3BR?oc=5",
       "query": "bitcoin"
     },
     {
@@ -312,27 +318,21 @@
       "query": "bitcoin etf"
     },
     {
-      "title": "Las participaciones en el ETF de bitcoin de BlackRock reportadas por Wells Fargo se duplican a $2.35 mil millones - CoinDesk",
-      "pub": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWUdiRVF2b3BMdGZLVE1FNE9zVE5mTVEyMy00OWJteGxfYWVPRmtCOTBLckRHdVh2dlZNS2JaMC1MTzBfdUdkYkFSNUtEeF9yVHdPVjF2RWdEang2VVlybklTbmtraGw5RG5oNDI5bXlJUXplYVUxa1ZpSldtN19kUmNZaTVjN2h0RHR4QS1BaUZnU29IVHREU3d1VVJDcGJMdkdXblZnbHJhY0F4SGtGYWRDWEdoeGlmSjFiRWVYMGZMWXlM?oc=5",
+      "title": "ETFs de Bitcoin y Ethereum pierden 606M USD con BlackRock - FinanceFeeds",
+      "pub": "Mon, 07 Dec 2026 10:20:08 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMW9ySnVaRkNadGc1ekRTOElIQ3NjcGZnV3JUbjhGN29JNE5DaEtYUjd3UGNnZ2x2c2Jlbl93cklISEc5ZGFiVzF4Sk92YUJtbDJuRVVSY0xrYWZ4TVFOZzZ4QmhWcUUwRUxob3A2cXRKSkxHYWJqQ0k4bl9BaFprblQwZFRhZ2xW?oc=5",
+      "query": "bitcoin etf"
+    },
+    {
+      "title": "ETF Bitcoin EE.UU. atraen 190 millones tras retiros de BlackRock - FinanceFeeds",
+      "pub": "Thu, 03 Dec 2026 09:02:10 GMT",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT1ZUdlBHN2ZwZHlzNVlENVRWSVNxVTV1VmNnN2tFQlJuQV9pa05jNGs3ZzdDY0RKT05WcEdYcGFMVFhZR29fX3d1YmtCZnNwU1pBV0w0WVBCVlN1TFRFMzRsSWdqVmUwb0l5a0o2bU43cTZVUWNGWmdkUlNDZU94Z0JIaWN5S0E?oc=5",
       "query": "bitcoin etf"
     },
     {
       "title": "BTCUSD - BlackRock Bitcoin ETF outflows hit $2B over nine sessions - mx.advfn.com",
       "pub": "Thu, 12 Nov 2026 08:00:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMF8ydkF2ZFVURFplM2RoTWtHUkJ1cGJycXVweXVmTmdYbGFON293MjBIME1raGd0Z3pxcUhqbWJsMERPdHV4X2NvYW4yNVJ6U25hU3BzTWhFWXZrRGdsRW4zUGI0bVowQU9NOURLRDNtVE1sRXR5bGpqd1ZQOUZVY2ZWbDBmTTlpaGZwajlOd2lQQ2lDdUx2U1ZKMkdwR0xZS1QxN1pHUzJIS1ZGUEhSdnBvdHBBOU56MzNLLQ?oc=5",
-      "query": "bitcoin etf"
-    },
-    {
-      "title": "El ETF de bitcoin de BlackRock registra salidas de 128,92 millones de acciones, una reducción de 16,5 veces respecto al ETF de oro - KuCoin",
-      "pub": "Sun, 06 Dec 2026 12:38:14 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRE9oV0VpUUVTaFctQjN2clpXcmhNWHF3bTRZbl9jdFZpOThpM0VDM2JIUFU0cUxWT3pXallOaE1zLUtHUV8yanhWMmRZYmlCU05Iend6bFNqYl9sdkF1WXFJbjdRem5qRTlGeDU1ZFRLUmZVTEt1QWQtSUZoR1huNHhRX1h4MUVEN1BFcUNhLTN0bWs3eUNycDBXQ09rNXVwMTYyY1NoRDhiMktIVmVNcGxxbw?oc=5",
-      "query": "bitcoin etf"
-    },
-    {
-      "title": "BlackRock’s Bitcoin ETF snaps $2.35B outflow streak amid extreme fear - TradingView",
-      "pub": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRnhGRUoxdkFDUm5mZ2VLY3JQUkVvMTBBUS1TbUtzQVBPR2xtSG1lOWNnOXpxdERfY0d2TDZkOHNZSmJ4QklPWUJJQTFHQXp3MzROMDBCdGxkckRqb1dQN1M4SEtpRHFYeVlwdGFVWmxtdkxnV1dVdlM4UTliRFA2N3g5UUNVNnNfSWJfaGduN2s0Tm9aWHB4ckdCTkpIM1pKbWxKNzdIbjBlWE9iOVAxRmpfMFNNc3JqSUFBalVZQUota0RqdjNsLW9Qdlc4LXZxRHpOeGRuaE5oMXNSYWtwMEZid1Y?oc=5",
       "query": "bitcoin etf"
     }
   ]
