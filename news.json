@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-09T02:33:19.170Z",
-  "total": 763,
-  "alerts": 253,
+  "updated": "2026-12-09T02:49:17.221Z",
+  "total": 761,
+  "alerts": 254,
   "items": [
     {
       "title": "BTCUSD - GameStop empties Bitcoin holdings less than 18 months after first buy - mx.advfn.com",
@@ -178,15 +178,15 @@
       "query": "bitcoin"
     },
     {
-      "title": "El desplome de bitcoin llevó a cuatro empresas a vender o entregar 1.100 BTC para saldar sus préstamos - CoinDesk",
-      "pub": "Tue, 08 Dec 2026 05:21:11 GMT",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOThONks3R1JTRmItb0NWN2t4R3c0SmhCa0M4M1doeHlVN2NBdTJ5LWUwY2NINWhKMURoQVlIOVdrLU5NM0tnZUdDakFRZGJzS3VZZ2FDLVJDWGxhMW1STVRHanhwdzlGRHd2TG1vZHB5V0ttTXdLZnVBbW5pT25JYkdOMmxFOW14MHlaMThzaVduMlZ0QWplNlJPOW13dENFSGxUN3BqUU9nVWJUeUdRQVVMS3pYblBybnZYLVFvYVlMSHZR?oc=5",
-      "query": "bitcoin"
-    },
-    {
       "title": "BTCUSD - Should Bitcoin honor old keys if quantum computers can forge signatures? - mx.advfn.com",
       "pub": "Tue, 08 Dec 2026 15:43:28 GMT",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMXA3UDFmcVItQ3dXZHJvYldtUDdzUHJaUlV5UGE2VkhzNXBmQmlacTB2bHJUcDVhelNJQVhGVWdwdjhBeERNTmJBMlFRRFctTUJ2ZjdmR0s5UDkwQ0lBTjh3MjV4M3NrSzVtTXhjeHZtZ0xoYVNSYlptSXZENjdxcEhBOEYwQXhTOE5NbmQxOU91dlpXQjRvZ2IxUTdTbGxlaUwzTTMwT0lJYnpzRW0zWWVmenVDTWpKOERLb3Fn?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "El desplome de bitcoin llevó a cuatro empresas a vender o entregar 1.100 BTC para saldar sus préstamos - CoinDesk",
+      "pub": "Tue, 08 Dec 2026 05:21:11 GMT",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOThONks3R1JTRmItb0NWN2t4R3c0SmhCa0M4M1doeHlVN2NBdTJ5LWUwY2NINWhKMURoQVlIOVdrLU5NM0tnZUdDakFRZGJzS3VZZ2FDLVJDWGxhMW1STVRHanhwdzlGRHd2TG1vZHB5V0ttTXdLZnVBbW5pT25JYkdOMmxFOW14MHlaMThzaVduMlZ0QWplNlJPOW13dENFSGxUN3BqUU9nVWJUeUdRQVVMS3pYblBybnZYLVFvYVlMSHZR?oc=5",
       "query": "bitcoin"
     },
     {
@@ -226,21 +226,21 @@
       "query": "bitcoin"
     },
     {
-      "title": "Bitcoin (BTC) el 8 de diciembre de 2026: precio bajo presión y señales de sobreventa - DiarioBitcoin",
-      "pub": "Tue, 08 Dec 2026 05:11:15 GMT",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUUQ5ZzlhbWR2cEVadUd4amJ5bGJZcmNqTzdrbVY5a1M4NTVnSjJGTUJ4TURuZFV4WmhPcnQ1cWN4M3NVc01XSW84MW5sNWVNbDZDYW5zM0RKZVplVktUVUwxc0ktMHR6dGxzMjQ3RGhROVlrYVBiLXJRQlhJYjJXQ3F1UTRaTzBGNGRvV3BYS25BWGNtZlY3dnZybVVMMUNabldiTk5UdXJNTVpad1Q4bVZ5a1ZLbzlrNWtMRVBB?oc=5",
-      "query": "bitcoin"
-    },
-    {
       "title": "El ciclo de 4 años de Bitcoin parece intacto: ¿cuán bajo podría llegar BTC próximamente? - Yahoo",
       "pub": "Sun, 06 Dec 2026 01:21:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPckpFOUlxdjBxZm5vaHFYR19VV0wwa3plRmJSSTRoSm5VcXBRTzJrRTdpZGl1bDhfbm9QVkVMVWE3cmxXaEotV2R1X1E3TVhMRUlIYzRYc1ktS3BKTDFxNGUyc0xFQjIwVE1id1h5VFFyWVhzcEt0dzZyN2trcDh2cXViZk9LSnVZSS1fWUIzcw?oc=5",
       "query": "bitcoin"
     },
     {
-      "title": "BTCUSD - Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography - mx.advfn.com",
-      "pub": "Tue, 08 Dec 2026 04:57:35 GMT",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQXkwMDlyRlktZW9jMlUtd1k0SWlGZHZUWC14bjBQR2VWR19Zc29TTi1uTFdjZG9jOEdjR0FwRnB3WGU2Zkl5cG9odkgtRHhvcjNqT2l1VmhaMDZPOEZ4cFN3bXJOOXdacnZTN2twamlpcThUUVhPOXFhZzB2NUVCb3JEMWJDR1A3NmRVR3RCWEZGQVJnbk52Mnh0YUpaaWJ6NmROcWEzVHdxckRkODhIVnMyTnMwajhzUGlaOHd3?oc=5",
+      "title": "Bitcoin (BTC) el 8 de diciembre de 2026: precio bajo presión y señales de sobreventa - DiarioBitcoin",
+      "pub": "Tue, 08 Dec 2026 05:11:15 GMT",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUUQ5ZzlhbWR2cEVadUd4amJ5bGJZcmNqTzdrbVY5a1M4NTVnSjJGTUJ4TURuZFV4WmhPcnQ1cWN4M3NVc01XSW84MW5sNWVNbDZDYW5zM0RKZVplVktUVUwxc0ktMHR6dGxzMjQ3RGhROVlrYVBiLXJRQlhJYjJXQ3F1UTRaTzBGNGRvV3BYS25BWGNtZlY3dnZybVVMMUNabldiTk5UdXJNTVpad1Q4bVZ5a1ZLbzlrNWtMRVBB?oc=5",
+      "query": "bitcoin"
+    },
+    {
+      "title": "GameStop liquida sus tenencias de Bitcoin con casi 20% de pérdida en 18 meses - BitFinanzas",
+      "pub": "Wed, 09 Dec 2026 00:26:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ0RKeXhaTHVGVkFRel9YcW9XZkJjMXdKUy1YeFlEZWwwWWE4YTdRMVhjbnN3Z1VfenlIekxuYU9NZW5NeHdxclJGZVZhWnNyLThfd1hqS1FXVHdPQzZPN1pBVnNzaDdKTHRUS1VCbkUwRE1JOVZNRUdzZkplc2dhYTJ6Y0lYNW1OUmRPaVgxeW1hZFA5QXZGX0ViNjFva1FpS1NJ?oc=5",
       "query": "bitcoin"
     }
   ],
