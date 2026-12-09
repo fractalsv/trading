@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T02:05:11.257Z",
+  "updated": "2026-12-09T02:11:11.707Z",
   "feeds": {
     "ok": 7,
     "failed": 0
@@ -35,6 +35,34 @@
       "date": "Wed, 25 Nov 2026 20:00:00 GMT"
     },
     {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "ICYMI: VP’s Task Force Exposes Another Massive Fraud Scheme Run by Illegal Aliens",
+      "link": "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens/",
+      "date": "Tue, 08 Dec 2026 22:40:12 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children’s National Hospital",
+      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/",
+      "date": "Tue, 08 Dec 2026 21:31:59 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
+      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/",
+      "date": "Tue, 08 Dec 2026 19:27:48 +0000"
+    },
+    {
+      "source": "Casa Blanca",
+      "cat": "gobierno",
+      "title": "A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.",
+      "link": "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/",
+      "date": "Tue, 08 Dec 2026 17:37:53 +0000"
+    },
+    {
       "source": "CISA",
       "cat": "gobierno",
       "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
@@ -61,6 +89,62 @@
       "title": "CISA Kicks Off Critical Infrastructure Security and Resilience Month 2026",
       "link": "https://www.cisa.gov/news-events/news/cisa-kicks-critical-infrastructure-security-and-resilience-month-2026",
       "date": "Mon, 02 Nov 26 12:00:00 +0000"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "date": "Tue, 08 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "date": "Tue, 08 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "date": "Tue, 08 Dec 2026 05:00:00 GMT"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "IA",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "date": "Sat, 05 Dec 2026 09:00:00 GMT"
+    },
+    {
+      "source": "Ethereum Foundation",
+      "cat": "cripto",
+      "title": "PQAI #2: Cryptographic War Mode",
+      "link": "https://blog.ethereum.org/en/2026/12/08/pqai-2",
+      "date": "Tue, 08 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "source": "Ethereum Foundation",
+      "cat": "cripto",
+      "title": "A security warning about the BN254 curve",
+      "link": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
+      "date": "Sun, 06 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "source": "Ethereum Foundation",
+      "cat": "cripto",
+      "title": "Glamsterdam Hoodi Testnet Reschedule",
+      "link": "https://blog.ethereum.org/en/2026/12/01/glamsterdam-hoodi-reschedule",
+      "date": "Tue, 01 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "source": "Ethereum Foundation",
+      "cat": "cripto",
+      "title": "Devcon 8 India Recap: Four Days in Mumbai, and What's Next",
+      "link": "https://blog.ethereum.org/en/2026/11/25/devcon-mumbai-wrap",
+      "date": "Wed, 25 Nov 2026 00:00:00 GMT"
     },
     {
       "source": "SEC",
@@ -117,90 +201,6 @@
       "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
       "link": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
       "date": "Fri, 04 Dec 2026 12:02:30 +0000"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "date": "Tue, 08 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "date": "Tue, 08 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "link": "https://openai.com/index/millennium-expands-openai-access",
-      "date": "Tue, 08 Dec 2026 05:00:00 GMT"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "IA",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "date": "Sat, 05 Dec 2026 09:00:00 GMT"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "ICYMI: VP’s Task Force Exposes Another Massive Fraud Scheme Run by Illegal Aliens",
-      "link": "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens/",
-      "date": "Tue, 08 Dec 2026 22:40:12 +0000"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children’s National Hospital",
-      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/",
-      "date": "Tue, 08 Dec 2026 21:31:59 +0000"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
-      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/",
-      "date": "Tue, 08 Dec 2026 19:27:48 +0000"
-    },
-    {
-      "source": "Casa Blanca",
-      "cat": "gobierno",
-      "title": "A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.",
-      "link": "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/",
-      "date": "Tue, 08 Dec 2026 17:37:53 +0000"
-    },
-    {
-      "source": "Ethereum Foundation",
-      "cat": "cripto",
-      "title": "PQAI #2: Cryptographic War Mode",
-      "link": "https://blog.ethereum.org/en/2026/12/08/pqai-2",
-      "date": "Tue, 08 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "source": "Ethereum Foundation",
-      "cat": "cripto",
-      "title": "A security warning about the BN254 curve",
-      "link": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
-      "date": "Sun, 06 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "source": "Ethereum Foundation",
-      "cat": "cripto",
-      "title": "Glamsterdam Hoodi Testnet Reschedule",
-      "link": "https://blog.ethereum.org/en/2026/12/01/glamsterdam-hoodi-reschedule",
-      "date": "Tue, 01 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "source": "Ethereum Foundation",
-      "cat": "cripto",
-      "title": "Devcon 8 India Recap: Four Days in Mumbai, and What's Next",
-      "link": "https://blog.ethereum.org/en/2026/11/25/devcon-mumbai-wrap",
-      "date": "Wed, 25 Nov 2026 00:00:00 GMT"
     }
   ]
 }
