@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T12:53:11.337Z",
+  "updated": "2026-12-09T12:59:11.368Z",
   "feeds": {
     "ok": 7,
     "failed": 0
@@ -61,6 +61,34 @@
       "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
       "date": "Mon, 07 Dec 2026 12:09:00 -0500"
+    },
+    {
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
+      "link": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+      "date": "Wed, 09 Dec 2026 12:03:32 +0000"
+    },
+    {
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "What Apple Knows About Its Users",
+      "link": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+      "date": "Tue, 08 Dec 2026 12:07:27 +0000"
+    },
+    {
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "Privacy Violations in LLMs",
+      "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "date": "Mon, 07 Dec 2026 12:03:20 +0000"
+    },
+    {
+      "source": "Bruce Schneier",
+      "cat": "experto",
+      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+      "date": "Fri, 04 Dec 2026 22:03:12 +0000"
     },
     {
       "source": "CISA",
@@ -145,34 +173,6 @@
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "date": "Sat, 05 Dec 2026 09:00:00 GMT"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
-      "link": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-      "date": "Wed, 09 Dec 2026 12:03:32 +0000"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "What Apple Knows About Its Users",
-      "link": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-      "date": "Tue, 08 Dec 2026 12:07:27 +0000"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "Privacy Violations in LLMs",
-      "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-      "date": "Mon, 07 Dec 2026 12:03:20 +0000"
-    },
-    {
-      "source": "Bruce Schneier",
-      "cat": "experto",
-      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
-      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
-      "date": "Fri, 04 Dec 2026 22:03:12 +0000"
     },
     {
       "source": "Ethereum Foundation",
